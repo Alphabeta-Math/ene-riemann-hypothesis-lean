@@ -1,0 +1,22 @@
+{
+  "id": "GeometricLowerBound",
+  "exactTypeSha256": "e5da9dd06f798e0ae326a4ed1c41f196736e0b57b625208d67c2a647fff23abb",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "fef791727f153f96350132532486915d37eaf1e0701c9c6b324a337ca7ed931e"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6feede5ca754dec3ea9ad33526d0387031473107ae4c417ea3b1401f65799daf"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

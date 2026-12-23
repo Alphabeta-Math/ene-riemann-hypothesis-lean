@@ -1,0 +1,22 @@
+{
+  "id": "SubstitutedCellRankCut",
+  "exactTypeSha256": "bf300b18c09f5e3178f69edeeb5373f81ae5cd0366577c2dc5c885abb893f8ec",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "55086eecef4ec758c379dd98e09336eace41b0d468b63c076a0b6b4077f7feb5"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6fa4076ec8131814a6d73bd63e4390ca26b903e7d7dd8c1064e7900e9e219c07"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

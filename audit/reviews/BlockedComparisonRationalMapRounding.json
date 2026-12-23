@@ -1,0 +1,22 @@
+{
+  "id": "BlockedComparisonRationalMapRounding",
+  "exactTypeSha256": "3f82065d6dae0c8587122783185d2ea35fd1de6eae9ec5e6c422985479b0643d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "58ec0965b2d49a48940460003e2cc0d08d8419bf3bd7b50808bb5a2da7f89a8f"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2e218c96f9f10657a365653052e81ac991f34da5e28e3a3e27cb8a498ac5221a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

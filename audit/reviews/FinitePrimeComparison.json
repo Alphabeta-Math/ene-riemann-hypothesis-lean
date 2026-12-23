@@ -1,0 +1,22 @@
+{
+  "id": "FinitePrimeComparison",
+  "exactTypeSha256": "8e81992720eb0d845f5d566fe81db13d265c633b6f872dfe688845a0f6787919",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e5bbbee0925c5e0a06bcdc6272beea74158ca0760fb0d4d1ea17462da0453097"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "74e4ff971f6443d9624f22cd039ab2095c07acc4d6ecaee04714132ccee7b3f9"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

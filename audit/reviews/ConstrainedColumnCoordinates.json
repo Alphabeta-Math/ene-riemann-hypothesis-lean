@@ -1,0 +1,22 @@
+{
+  "id": "ConstrainedColumnCoordinates",
+  "exactTypeSha256": "b36783639a68ae3206bcfda00ebcd283344d3712478d00b29edee8d5bef7cda6",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "72233978befc9c462c650d9600dbe762ba187414f97fcaae3b34ee7d97b56daa"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "9685b0b3fc6d3e6a098c00e311d686ad2d94b3d670df430ad001c6cb113d032e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

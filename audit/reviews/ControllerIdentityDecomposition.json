@@ -1,0 +1,22 @@
+{
+  "id": "ControllerIdentityDecomposition",
+  "exactTypeSha256": "27b331abdd969a5c713fa41cd7819a32cc64e9f90a27af79a81d4be0f5bb7971",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7c536e048e3d0ed4221e9415869e99d3f5f3fc9f902aebb062bac72a2863a4d9"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "985f918592eeddfdd0f9db1cb2befcd6fde7a9ccd4b16abbb377a3ca88cd4243"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

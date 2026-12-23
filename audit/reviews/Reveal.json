@@ -1,0 +1,22 @@
+{
+  "id": "Reveal",
+  "exactTypeSha256": "6d675fa7a5fb27b74fd4ddf3bf4cb1a9e14aa6226c57b76d7e9b8a27fb26603a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "5d8dc1e7ff4598b432719d7a082bb4f7f46c0df44312fbefe788d63d63902aa5"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6c6270665c5ecdf8067fd4ef6f2a4322eb9c46b8bebb89536c5635552c1fcfc0"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

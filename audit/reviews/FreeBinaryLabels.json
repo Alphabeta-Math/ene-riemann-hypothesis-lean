@@ -1,0 +1,32 @@
+{
+  "id": "FreeBinaryLabels",
+  "exactTypeSha256": "57d0669843643696ebd5beba5023d14d20a22bfba6349588af42ef727c143bb5",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "f5e2719dd35ad13a00d64cdfda1cac4076d634b1a79c9f72455227616b70c116"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "feda5523c9edaddc9069eaa6a1b12d383f0a78cc6cad4e19879e2a9c8376c802"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "efa44f07aa714568f4c7fce43f4d741ce164a4ab10e53a01c34970ab04c57529"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "1bb473ab961360ed6f6340711091ba6d37993de748a314b14ce8777a47377c95"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

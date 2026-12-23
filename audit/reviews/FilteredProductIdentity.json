@@ -1,0 +1,22 @@
+{
+  "id": "FilteredProductIdentity",
+  "exactTypeSha256": "7a331e12f1ec426213b82c195da80015e2ee7671c2fcb8eb3a2102cf1015e7ee",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d541e3b4d625678fdff252655ab7f1fef4132fb31049ae58ede91b774005a255"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "732ed85e50b3182b167d0a3536504b8e10313879d60bea4b898a25354dbf1ffa"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

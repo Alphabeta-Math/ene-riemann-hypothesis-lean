@@ -1,0 +1,22 @@
+{
+  "id": "TwoCorrectionGhosts",
+  "exactTypeSha256": "586c8e6e281e297efef42d9ab2c2aea21128e1311a3fa06c58c37300fe8ddb62",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "8b588e66fb5f4f8ac339bf358a7a2684a0ea3e02d3446f165b9a85ec01503e66"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "1a6fbde78b43c68902528c0c29b94768279cc4e60625f21c5ed62f30aaed2f75"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

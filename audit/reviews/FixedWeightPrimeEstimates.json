@@ -1,0 +1,22 @@
+{
+  "id": "FixedWeightPrimeEstimates",
+  "exactTypeSha256": "43663954df859b2b73e7f0b9d729b0b938fc5c55095559f263767d49b0eb7162",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "66f314a103f09e8757a61e1d4f26cfaefd18b16c4621498ac258ec6fe686567c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b1633d01c8d8dba79df7fc6fc231569701b95c8ea9544afdf5d5123289b87b6b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

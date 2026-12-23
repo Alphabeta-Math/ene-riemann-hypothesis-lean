@@ -1,0 +1,22 @@
+{
+  "id": "ParallelLineDistanceIdentity",
+  "exactTypeSha256": "369f391d0321e81d9f9df84794415e2cbf8c2740ee54acf71f1c51295375b9a1",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "59bfdedbff1b3350ae573e45981a56388b92b24e8b3e4c6f8930343ddbd5f9b7"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "cb38c492f1e5ae65b0e7ad05012d1807e074050b338ced38d849a4d3da92d9b1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

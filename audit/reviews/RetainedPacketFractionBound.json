@@ -1,0 +1,22 @@
+{
+  "id": "RetainedPacketFractionBound",
+  "exactTypeSha256": "92466d9417fb6fd3d8936ad4c2940c84ad5aa44f7bfb0274b84d13bc435f1e0f",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7849de23a999aef4572962dd56d4d7ece36b45c78d84e6759cdf8d2ef619ad0c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b57024d0299b8fc6d82eb6aa0013d50661bf9176d920ca75e75b6cd5d643f1a2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

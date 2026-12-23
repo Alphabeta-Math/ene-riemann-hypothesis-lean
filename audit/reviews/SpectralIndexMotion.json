@@ -1,0 +1,22 @@
+{
+  "id": "SpectralIndexMotion",
+  "exactTypeSha256": "6ed5f673c0f1ee305090bf86e8d957de8a91ca87eb25dc79e184eb917c86f174",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "77931ec12d74eadc5258ce926117b89b5efdba909187c20fe1e707dc63bf2197"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b8eaeb9979c3d58d550a6c9ae12993f8c237b583a868e12aed25c36e7300e210"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "GeodesicDistanceConvexity",
+  "exactTypeSha256": "9633e269e6780fa3c8cb70b321b26c9e221c2f4694c40a3650fa70a1c142be42",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "09778dbd80476f2be40f27b2231a780cdb1005f17ccc7b83a3b33703aff49de3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b2e5aea50d13bbabf2eb920817a638f7fe9c1ebb34a8a41e9bac2fae46943995"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

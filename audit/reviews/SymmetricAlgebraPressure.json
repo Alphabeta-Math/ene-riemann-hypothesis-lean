@@ -1,0 +1,22 @@
+{
+  "id": "SymmetricAlgebraPressure",
+  "exactTypeSha256": "62d559d8b14ee31fea3480ca0975d6299720c2298255aeeefff9127801f14f13",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "c6e7c4263d4fdafdc669470245c9a9dbfdadc58f187881283e074d51245301c3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ae6b67f13222c5d6fe1f8c8540394c9ce1aa028785d09514314e053e16cd84f8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

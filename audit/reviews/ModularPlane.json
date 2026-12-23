@@ -1,0 +1,22 @@
+{
+  "id": "ModularPlane",
+  "exactTypeSha256": "9a3cb39e69df61474879b7a43ab217dc806a8a24c9b70a04e3929dd22c062a06",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9169a6d87ddf20db5fd109b7b4e821e2a988d00b7877fd92bc58a5f9890cb248"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3776e0c67a168f51fd197cf87723bdec6bae4eef19adc453450d56931d5fcaf7"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

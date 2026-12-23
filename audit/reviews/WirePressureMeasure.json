@@ -1,0 +1,22 @@
+{
+  "id": "WirePressureMeasure",
+  "exactTypeSha256": "4b7e657d0f0d9ba98ea645d5a9f9ae10f149b4607be79c70db24492a5446b277",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "218d5e985e039d7fe64b1eca36dfdf751c40e4090cc22729173283d371a79980"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fc7999e9933c5e8c65f6bedf06e7f67c54d13e4502dc6854b979daf3ff274cf1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

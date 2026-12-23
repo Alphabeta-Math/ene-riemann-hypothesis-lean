@@ -1,0 +1,22 @@
+{
+  "id": "RiemannHypothesisBoundOnPrimeExcess",
+  "exactTypeSha256": "98cbd56a725e8e80dec7d9c478e98494ea6524f785f9bd6bd63dd34d5aaa43bf",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "2c315970975ea097ef1dbbd97ae45d9c0f5be97858ee448f29b7504a179df85d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "410cf95360a838bdb73b8ac802193513c24e5fe0570c19a7d6134dbf4044ca48"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

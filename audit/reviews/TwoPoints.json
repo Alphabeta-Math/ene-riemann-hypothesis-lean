@@ -1,0 +1,22 @@
+{
+  "id": "TwoPoints",
+  "exactTypeSha256": "6632d1b5bfe6748922def66272ef25e8c38525e39d7ea0fd796f822bb6df26ea",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "157ce3d1e7c779eed87c2161d73ec46508a0db6278bd2c6603f4e855e97f8cdd"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7d2944bf83620868f03e923edd92c6a303989dcffccfcfac97fbc026d5fc3a73"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

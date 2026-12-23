@@ -1,0 +1,22 @@
+{
+  "id": "MaskBasisSeriesQuotient",
+  "exactTypeSha256": "a2f8698bf7c7753f18bd8288d0a1c33437a986630d23fb338bdbd88690408c8c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "f2a0669bc066d9db5bfb10c5c2dce550d46ad2e2f0ce2b0f56cd562bc07d969d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "c0576d478e59ba817969ed6a62f233f07f6492e31a6a09c49e4d1ebb313e384d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

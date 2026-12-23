@@ -1,0 +1,22 @@
+{
+  "id": "SimultaneousFanSplit",
+  "exactTypeSha256": "9a353cf356fcc97707e257c8dac469eb52cfb5fc9abaa673e78c634221b11524",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "14becef7ced374500d87abaa14749265960d2b8cd2717969a043f942b401ba1d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "da423bd96d7ca7cec012a897319e2a9e1e7220bfcfce004886069ede1d5a68b7"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

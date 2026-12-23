@@ -1,0 +1,22 @@
+{
+  "id": "ZetaContinuationAndFunctionalEquation",
+  "exactTypeSha256": "589d0ce0487bbfe786f44d7dda73b8a5819c1ade460b40989ed284365c6f181e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "814630e922f9645d6fcb6f033c4fad6b7e92514232013b253f07820b3fc64516"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3ae9bc8932fb848a800f170376ec7cd6064846c30dedcea3bfdcf1cc10d15268"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

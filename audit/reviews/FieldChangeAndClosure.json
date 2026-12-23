@@ -1,0 +1,22 @@
+{
+  "id": "FieldChangeAndClosure",
+  "exactTypeSha256": "cbac16d12ed53048db103a8885ea76f2bf990e41e2db11b63f3d28bb829bd6b5",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "857c14d48b90a7e06246308fef861e0f10958eb35bcb93a9fe0b94dda3381fac"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3d5d6a31bcf362d89cf1668b449a6238c9f107faaf95294df70ff29a208a7c57"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

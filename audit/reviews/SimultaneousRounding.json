@@ -1,0 +1,32 @@
+{
+  "id": "SimultaneousRounding",
+  "exactTypeSha256": "cf7141628ee89e9ffbb93ef23d8018437d0995f54adfbf84ef0dabaf0b83e521",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "043b4791f0a39c7763324579885a63c316a6c7c28ba7d65c3be09b580570a47a"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "f1492221bb939e331c02cef7f47d4265fe69e0a728dc307b1b22995cf47a70ee"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f88c5dfed8f3ecb594bfd263da82a99c7f1df9ece01c5fce03dd019a24299740"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e36d1eece9ea0343ae2efc6110dc0a4a7343e24c875ee09acfab27d2575a514d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

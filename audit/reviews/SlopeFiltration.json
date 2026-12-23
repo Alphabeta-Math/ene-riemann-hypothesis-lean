@@ -1,0 +1,22 @@
+{
+  "id": "SlopeFiltration",
+  "exactTypeSha256": "d15fce2e0e12d8e8fd210349326197de555ea7154c5649c5cf9c36fe4caeba8b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "75aa46793f9bd3f61928c7fdec5c97cff041000f65c312923bc9dfedb812620d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e4ac882499723c0e6198aafd4a3bc5c745bc4c61240aaa809a84afd1c16048dc"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SharingFormula",
+  "exactTypeSha256": "5de397f9db7e21be650557a10e9bbcbd7ed4995407bf6eb137b5a830bf7976f9",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1f94626c915013f552a2ac58ac4bfa3bb6e03f9d30fe20bbcba2d98f2253504b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fafa778d81e912b9b5a1f2e179298f1cda8de66ea9ebd3d92fa1d1cb6d14a581"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

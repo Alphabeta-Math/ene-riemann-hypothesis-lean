@@ -1,0 +1,22 @@
+{
+  "id": "BlockedComparison",
+  "exactTypeSha256": "89275f4f634bc1f842e99e5aef7749d61dae7e0372404d901ec444038969ff53",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b9735490265efce822c2661c5dfe4fdaa32243d6cee99a165bdc380f36d47a89"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "698cc8135e36894429ba68e5e13aef6fea9babbe6334c722cf3951008648e1d1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

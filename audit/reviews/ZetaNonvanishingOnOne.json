@@ -1,0 +1,22 @@
+{
+  "id": "ZetaNonvanishingOnOne",
+  "exactTypeSha256": "29272dd1a9993d3a9b3e1d9ac46cf7b5e971b06f5fe312aba8a41a2542dd412b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "4046bdea4c4ff62c4f907f1e3a344f2468555e6669ca2a70e2c44e2c061e5bdc"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "c51f7a0ba2001f39563ba4773c971f05b7037acbcf7f0af4475c2d767f9110cf"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

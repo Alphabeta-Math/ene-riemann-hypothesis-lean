@@ -1,0 +1,22 @@
+{
+  "id": "RevealCorollaries",
+  "exactTypeSha256": "eea68ca40ed813a121b6208cd273d3c012bab4c3f10857f547631b49e4e61086",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "c7084e2bda4ce41edb25ddaf0afa8894f587b9d8266b3903510e21c5a3211025"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "24dd34d089b3796b36e290aaf59723e45d30ff580da8e670a1eddf2e891262dd"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "Compression",
+  "exactTypeSha256": "fbe880cb48ff9c00b5ed1d8b0b608b8b5b8a50d8da7e635947b49f8634892e40",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9187f3ddf9da07f57be71baea6e2da0b2e1730f8da9029c7b185cab757f3fa5b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4c5ebdb491672dea5454d1e5d7babcad7974ed656e299c6a180f4098067b930f"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

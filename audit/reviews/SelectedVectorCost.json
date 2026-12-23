@@ -1,0 +1,22 @@
+{
+  "id": "SelectedVectorCost",
+  "exactTypeSha256": "65fd0db39f5ef25bae934644fe0fe6ae246f867499dee77764d0e00ffca6274f",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "f772200962729de12cd03ecb092e26ec59abddadc8f73c49bc2d6ff7cafba03b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "883200e306ab2fc41261d781d5d776166bdb2c81ca0c5b53049407e040ea72b8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

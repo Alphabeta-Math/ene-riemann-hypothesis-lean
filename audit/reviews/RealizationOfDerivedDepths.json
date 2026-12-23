@@ -1,0 +1,22 @@
+{
+  "id": "RealizationOfDerivedDepths",
+  "exactTypeSha256": "db707371b342e8f293ebf2b5d5e9ab7a5c7546121fb1db61285f3def7caecf28",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a62d543473be8fa525748a9d5117cb14338f4ec352f80837f5cf778deb631661"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f062eb985d27d44aa4b88aaaa017345791d13a1600b23a00dbde44674b95f3fb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

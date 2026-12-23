@@ -1,0 +1,22 @@
+{
+  "id": "CarryInvisibleToGhosts",
+  "exactTypeSha256": "9c73312573add1553791a88624d703a5640dda98621db60dbc98fea49a93862e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "eb0996ab34402a38363e9468369d30a8eadd562b183f9174a922070731679f6e"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "50acf67729d1c9b28cecd4b58b56fd16684a617a56478fa752f8d120624dabb2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

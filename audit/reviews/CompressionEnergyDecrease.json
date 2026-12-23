@@ -1,0 +1,22 @@
+{
+  "id": "CompressionEnergyDecrease",
+  "exactTypeSha256": "4b132e7f1d96d9c0943a42ac99fec07d302f9912035bbf49900a1f7b4c33569a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "de662662f4d9784e329231d6752446f35422bf673c0251994142e958847c4740"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "554e6537eccf10a33671c4be0aec3cb10609e4df0eb4e2e0be4c89f041ffa461"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

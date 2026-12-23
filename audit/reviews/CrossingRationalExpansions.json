@@ -1,0 +1,22 @@
+{
+  "id": "CrossingRationalExpansions",
+  "exactTypeSha256": "27a1e8213cefdd196945154b77a7202a99e0e092ab1d438fb5bf1f48ca03bd8e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "328f5968ff40a0ee78cd9251a56b1e572d622ebc34b53815a9293b3fa67384de"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ef003243ac0a0ef8a8802bc9dad27e516ffd5a8b6d6ad25ba0b5dd1bcfd326ec"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

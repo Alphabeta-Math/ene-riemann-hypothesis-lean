@@ -1,0 +1,22 @@
+{
+  "id": "ControllerReplacementErrorBound",
+  "exactTypeSha256": "e36fc5d15a05b12485e032e5e84e9ee6faff24450a890795de4894d0defc809b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "6b68a29beaff1470db9cf4bcf5bfff6ce01256e153bd626077891d656b7de6a4"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "1ec357ef81188f62df5d35f3483db76c1c2c3f540eeab5a102a0a49750fd7243"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

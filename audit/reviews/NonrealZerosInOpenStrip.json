@@ -1,0 +1,22 @@
+{
+  "id": "NonrealZerosInOpenStrip",
+  "exactTypeSha256": "273a83d5ed190cecaf479c68b866f6efaf123ebb9ac048c4d2691450f22b94f1",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0363e57cd358ad2cca306419a2ccb1417bc9a25181008e4062a756651ed9c45c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "befffaec4da79758223523154c62b6d3e678dfc99a9196682be2b9110d6bfb25"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

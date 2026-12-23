@@ -1,0 +1,22 @@
+{
+  "id": "MarkedRowExchange",
+  "exactTypeSha256": "b9e2f3ddebefce39dea8528d61414ea3eb341e16432323a6f143b93c2cf94757",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "047f96e161d7c9129262a4356f7e3d7e526bd0adc1b6ab9ec0eaf3b22809aba3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4a33077263f3c50a0e5d49bd1dd5fa1705de762195d8913aed715c1b220b8607"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

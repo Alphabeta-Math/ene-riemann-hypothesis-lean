@@ -1,0 +1,22 @@
+{
+  "id": "TranslationOfIndependentVariables",
+  "exactTypeSha256": "6b54c8476bf9a872294a02b41ecdcd3dec6618981c454c53a7409c74430f7066",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "faecee3f7e454944116efb2bf0ba5262433737ad9ddd06fe27ed15da2e052a7a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4f678b842d2cbfeb8de731031e49bc54492b5703afadde83a1a81d2e4fec3e55"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

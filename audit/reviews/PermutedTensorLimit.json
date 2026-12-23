@@ -1,0 +1,22 @@
+{
+  "id": "PermutedTensorLimit",
+  "exactTypeSha256": "a288b277874e0724421ee31b331c59ad0c61ea0ab90bc0d0737e91e5e245ba25",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ca4ac38fc57fbcc6ba5aded9b73377adb7330a1460dd0b43e145b7cbf8b4cec3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "95c448007182621c968f6e712109b80e769198dd823e7b362b36b8e5a195562b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

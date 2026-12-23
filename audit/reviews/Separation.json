@@ -1,0 +1,22 @@
+{
+  "id": "Separation",
+  "exactTypeSha256": "5a918a656d97b05666e8cfe869e9dccafc4e2cdc87e272c2b6a269d9446db5bf",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "f0c0de6302d0b4b1a47d8cf1d3795e1197004c618a202f6841bec5f43452db16"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "250b153ee632f8f969557422fb52a3ecd72dbe90cfec4312aa1bb9bf457629ec"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

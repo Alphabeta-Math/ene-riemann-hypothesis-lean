@@ -1,0 +1,22 @@
+{
+  "id": "EneRingOverArbitraryBase",
+  "exactTypeSha256": "f9a602a8bb24158bb1d99c6cdca70545bd087cb58fc2b5f511d64ca631de4c28",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9b8396142e090ddf7d5584e43b585933b024d4fedc95e865e09df770b1034c76"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3a1a01573957448e37f173916a862b8fddbbde4d9ba0848c66e4c985b6425eb5"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

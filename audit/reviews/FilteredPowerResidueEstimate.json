@@ -1,0 +1,22 @@
+{
+  "id": "FilteredPowerResidueEstimate",
+  "exactTypeSha256": "6de5f066a271e79ac92c5b026d68bcd7fba873e1840fa15a1ada71a9a90faf2a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a57638d4f53c1ed63f1a8e030e82c97e28b62578cc9d2e59b7199a58359c25e5"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fe3e7192628c882cea9bbc5d50b52ef0dfc2b6b54d00368b6dd0af542376e559"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

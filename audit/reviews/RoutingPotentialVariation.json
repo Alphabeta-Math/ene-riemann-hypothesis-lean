@@ -1,0 +1,22 @@
+{
+  "id": "RoutingPotentialVariation",
+  "exactTypeSha256": "000a667468860cdc646df89fad349856c3b2d1261b6f65ff774b9818e754a139",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1edee74aa4de3b73aa00a8859789f0bee1b87a2e1e5e4be93c905850d1a22217"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "00d297f148ea392cfdb8d3df628cbebe4cc22712f44776c2d245c37b1e036fef"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

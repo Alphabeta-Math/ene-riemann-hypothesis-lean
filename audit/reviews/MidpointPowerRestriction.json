@@ -1,0 +1,22 @@
+{
+  "id": "MidpointPowerRestriction",
+  "exactTypeSha256": "78c81549f34e818275fb598408f83d5a6a5ffa3bf07cbb5d6a805fad93e80f80",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b85cad052b0fd35913530e2434e9740d731d5cd63ffbbd949420ce06f9ab20f0"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f9b0378c5e6e0f4a7c50f10487201c2dbe08887bd3fed6a9e7b60af735ea9564"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

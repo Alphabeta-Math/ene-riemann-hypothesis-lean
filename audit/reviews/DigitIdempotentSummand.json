@@ -1,0 +1,22 @@
+{
+  "id": "DigitIdempotentSummand",
+  "exactTypeSha256": "8e1e9bf2c6c63473103ec3bbde9ba08cefcf8e0b27e4db9358057dabcd122d2b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "bc7025819df586550933254151f6619a2a7544f35eb4acda32d2650d5c5bbc32"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "9aab322f2066d660eac9f55fd48e8f3212a3f6706ae48f8be1bbe04b053d5028"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

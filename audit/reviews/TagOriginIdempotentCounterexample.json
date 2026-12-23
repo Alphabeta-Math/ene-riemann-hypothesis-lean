@@ -1,0 +1,22 @@
+{
+  "id": "TagOriginIdempotentCounterexample",
+  "exactTypeSha256": "42d68bb84c4bb0cac5e873c6728e7fea1bf600b21c8e87a1727f2a26c1385252",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "af0849e380cc7bca390d0458604bdc89363c8463639a3a6c06db52e88a54c744"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ae5df1108e474c0e069954486fa63d75ec2e58fa65a81d68d1e78ca316b643e0"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

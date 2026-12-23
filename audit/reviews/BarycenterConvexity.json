@@ -1,0 +1,22 @@
+{
+  "id": "BarycenterConvexity",
+  "exactTypeSha256": "54bce72d5a4eaeec666679bb3fac8ccf83d120f35d07effcc15dd185be782716",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e3b333e86fe212d94478d3101fa39dfbab6a7b057df6d09aa5ba7adf0091fff2"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "0b6aa2f059a7d5f7cc084a577fde36970a7d757b5d0200947fb22da12b3025ca"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

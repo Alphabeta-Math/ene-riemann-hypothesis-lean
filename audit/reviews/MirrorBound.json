@@ -1,0 +1,22 @@
+{
+  "id": "MirrorBound",
+  "exactTypeSha256": "23bb23f64b7401a58b039db203d85ea08359fb89352892c15bf1ed436da66936",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9bbdaa1f83667f2258b363dd9ae523126ab98d4cb8b325a32ba8770f6ef099b3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3d2c12f1c6db79d18f166c6827f7978756fedc70280dee4eb535a11433117c88"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

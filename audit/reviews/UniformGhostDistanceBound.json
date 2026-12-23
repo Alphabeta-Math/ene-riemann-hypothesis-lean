@@ -1,0 +1,22 @@
+{
+  "id": "UniformGhostDistanceBound",
+  "exactTypeSha256": "48d8ba72a3b29392229d6435d1d6a90950fcfcc5595ab774cfc3b55fa8108618",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "cbcb55405f1b68cfffc3f0dd7328433594cb6811e729f2883d846c6c5ceae181"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "5f96f27c7ca8ce928248e339301956d581e928a835e60eb27381242fd7fff47d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

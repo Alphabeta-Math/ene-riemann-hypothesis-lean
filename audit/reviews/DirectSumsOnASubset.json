@@ -1,0 +1,22 @@
+{
+  "id": "DirectSumsOnASubset",
+  "exactTypeSha256": "7c34523d78405161f2ea5919ced2ad96da536c3421b8da094397e3e9491f02ce",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "4641029de2bb520f3105f272b5c7af3c5a566eca8f9d7430efea2029cf26cf0a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "a678b0796f52f0a97a7ab590b220f926637f971e2481c700e1842f2f9c4beb3f"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

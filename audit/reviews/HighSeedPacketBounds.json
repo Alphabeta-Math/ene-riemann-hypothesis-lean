@@ -1,0 +1,22 @@
+{
+  "id": "HighSeedPacketBounds",
+  "exactTypeSha256": "39ea456b7f4a3545f087bbcb981bdb33a71e7c81d736a39525a9d8ed1cd62d5a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "838849f4dd1c92262611830a940020a0c504183fc8b2c319d0f2315016609eed"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "3ef110d087e77daaf19ce9cc18c36b064a01b91e94e154fd1974ed1562b857dd"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

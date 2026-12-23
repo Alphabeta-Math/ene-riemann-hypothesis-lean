@@ -1,0 +1,22 @@
+{
+  "id": "FirstGhostSummandForMultiplicity",
+  "exactTypeSha256": "74a466d4c7392853935d9a8e9bfeff0ef49ec7b0ffe638dc62e831e826e95fa0",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "580cc2a70964d8960722e08f0d74fb1197541c77d7e07d650289905ee79f44d4"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "18eba1aeaf302399f02b8e6a0038be28baeb1723c35cb5a843fc4af6dea91d87"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

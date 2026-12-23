@@ -1,0 +1,8 @@
+{
+  "type": "∀ (weights : List Real) (hne : weights ≠ []),\n  let B : PowerSeries Real :=\n    List.prod (List.map (fun a => 1 - PowerSeries.C (Real.exp a) * PowerSeries.X) weights)\n  let ghost (n : Nat) : Real :=\n    PowerSeries.coeff n\n      (-PowerSeries.X (R := Real) * PowerSeries.derivative B * PowerSeries.invOfUnit B 1)\n  let scaledGhost (n : Nat) : Real := Real.log (ghost n) / (n : Real)\n  (∀ (n : Nat), 0 < n →\n    scaledGhost n =\n      Real.log (List.sum (List.map (fun a => Real.exp ((n : Real) * a)) weights)) / (n : Real)) ∧\n  Filter.Tendsto scaledGhost Filter.atTop (nhds (List.max weights hne))",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Original article, § 1.3, p. 4, “From a list of bases to its largest weight” (https://hexagonmath.org/pdf/2612.02867v1#page=4), verified in the local LaTeX source. The defect report (https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects) redirected to Hexagon sign-in, so any entry for this endpoint remains unverified. The owner request (https://hexagonmath.org/2612.02867v1) identifies the original article as the source and reports no known separate Alphabeta item. The task context supplies no correction. The equality is stated for positive natural ghost indices and the limit is taken as the index tends to infinity. The Lean type elaborated against the pinned mathlib.",
+  "typeSha256": "0d648101906dd9e560435d192fea40635fc251c29bf1a60e1eccdde15cc236f4",
+  "nativeTranslationSha256": "7db2d42485fae10ed5a29b317626fff1f33d615c045fa7839c23b46657e496cc"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SortingLongerLists",
+  "exactTypeSha256": "1bccc6696a5a2f5061d9e7ddda0ca8521e9e609dd02205ceb9371b9516e1a691",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "02091014bec8def03734f6eb1092da2953a7c0a8b23f36b401ee79a2015b5325"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ccd5b2e35e95ed7ffea26615f33118c1caabbf6807546f3f9208957d1934e489"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

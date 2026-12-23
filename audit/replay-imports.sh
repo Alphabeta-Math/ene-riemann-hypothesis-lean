@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+lake build Personal.AnalyticEndpoints
+lake build Personal.ControllerPlannerComposition
+lake build Personal.FixedContext
+lake build Personal.GlobalCompressionReportDomain
+lake build Personal.HighDigitFanPolicyDefinitions
+lake build Personal.HighDigitPacketDefinitions
+lake build Personal.PackedVerifierMachine
+lake build Personal.ReadCertificateGroupDefinitions
+lake build Personal.ReadCertificates
+lake build Personal.ReadQuotientDefinitions
+lake build Personal.RegisteredSeedContextDefinitions
+lake build Personal.RetainedCellSourceDomain
+lake build Personal.SeedViewBridgeDefinitions
+lake build Personal.SourceCalibrationSelection
+lake build Personal.SourceCircuitObservation
+lake build Personal.SourceFanConstructionDefinitions
+lake build Personal.SourceIssuedRoundDomain
+lake build Personal.SourceSeedPriceDefinitions
+lake build Personal.UniversalControllerSourceInterface
+lake build Personal.WideTraceCompiler

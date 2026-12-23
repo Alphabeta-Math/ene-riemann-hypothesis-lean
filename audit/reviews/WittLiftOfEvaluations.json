@@ -1,0 +1,22 @@
+{
+  "id": "WittLiftOfEvaluations",
+  "exactTypeSha256": "19aa3b927041293fbe2b58f921157c9f18fd44c00cd5c69b5876ded6645cafc3",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "44ec64dad5bba55b86d3efd98b26baeddc8ecbab4361dfb783fe5125dcec14dc"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2d70e95fd8a582ac640d2cc4f12c640bc774dad097e2c981a00ed4f71ef585a3"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

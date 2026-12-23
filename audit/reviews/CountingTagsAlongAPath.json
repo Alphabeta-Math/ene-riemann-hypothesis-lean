@@ -1,0 +1,22 @@
+{
+  "id": "CountingTagsAlongAPath",
+  "exactTypeSha256": "0d472501b102c5440f873fd297f96fc30ce5fb180256c97b1a8dee67ca0d6f53",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "52285ba941bcb57ef424cb6a55e3278b12815d84e00c7efaa168f2cce1e7b0d9"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "00556d590fedcc8d83881d36bb3d579cf9ff51cc160068c0482cedcf1ccc5468"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

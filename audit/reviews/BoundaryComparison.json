@@ -1,0 +1,22 @@
+{
+  "id": "BoundaryComparison",
+  "exactTypeSha256": "23b0d7494ef16e6bf4a42c8de4f5101393c7461e27aba62fbf700c6b8574d946",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "bd0e2345900f3b54d76d67319b21c10dc5cd5d402fdd2b509db9917decdabbee"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "850bb32fe60465f64ea6c141493da464989fadaeb41a1e88a4dc9a12b44b6ff5"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

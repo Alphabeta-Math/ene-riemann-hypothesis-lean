@@ -1,0 +1,22 @@
+{
+  "id": "ReflectedSpectralStrip",
+  "exactTypeSha256": "1188c43c59cb116bac61738140ddd6ef2a289f008a2de50e335a1bf1ed7fa924",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "437ed90aeb665125510cedd8bb6cfad6b2997ac9b3ab20a8a8c9fc754d96ebe7"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "55d62b893cd61be097348bf56234086ae862a6ae20ba1229e9f45c9f4723bc49"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

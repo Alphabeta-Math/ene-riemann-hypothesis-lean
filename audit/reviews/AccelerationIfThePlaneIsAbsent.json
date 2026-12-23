@@ -1,0 +1,22 @@
+{
+  "id": "AccelerationIfThePlaneIsAbsent",
+  "exactTypeSha256": "c17ddc310306ed8b8d50721f5b528caf6ae2e12c34f8e6c5d1d3b5186824098d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "62041a90f251d27f753bd3cec80820f727ea7c499329915239abe7c20615e588"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "63414f67f99b6d20b777b1d7fdbd1aeeea387e4f88a8cfe5b4cea2417d2341b2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

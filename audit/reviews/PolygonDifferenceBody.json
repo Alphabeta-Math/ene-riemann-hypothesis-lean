@@ -1,0 +1,22 @@
+{
+  "id": "PolygonDifferenceBody",
+  "exactTypeSha256": "e4d64ff2f39dc2723647b39b3ed69a31be96f2f32e5751a1eb597fe853d4b6ab",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "28c00a9563a4d1588da61f2babf3ca651b849f007d8df17021d37fbe01538236"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6a4001bfbc3898d490741fbc3b90a1a6d76aadd7b7fa4850c5666db5a448995e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "EvenRadixModularComparison",
+  "exactTypeSha256": "7d2dcd44562b0a05b644c2307fc943b8192335570608f2d2e472c886cf5de4df",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b7c940cd62f164727b6aa918e87d01b6ff8bc6cc96f8e3dca3c25f5d6a4cc999"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "0d6d47bc92a7f65adfe9c596a761d1b41cb3833273b9d77a9ccfb2eaef88861a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

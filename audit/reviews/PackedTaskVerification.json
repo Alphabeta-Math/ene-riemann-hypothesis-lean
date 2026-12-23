@@ -1,0 +1,22 @@
+{
+  "id": "PackedTaskVerification",
+  "exactTypeSha256": "028f9aad4fa05f378a28f2ad73299f2731cf24f65864f99c9ba5367846a25a7d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "08528130ebac78508d830382ac19601d806fb06eb0bbab941a21acf2c732f952"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "75e8b973661e31e278e0e0d1343d85a0ac16f0287fbb771b9edeaa9f982f4bec"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

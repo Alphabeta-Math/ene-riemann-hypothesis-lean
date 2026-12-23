@@ -1,0 +1,22 @@
+{
+  "id": "TensorMoveFoldAndCoincidence",
+  "exactTypeSha256": "5af8e79508bc0fc625f026dc3556c081cbd68d7afdcee53671aca773f654024d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ebb17a9bd22274c99d870d98477f1cbfb86ea0e7372825094569ff31a18c0f47"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b3bb6aa9b72ddd519370847b656b70dcd9e12d2e708b5f55f482b0e394a19abf"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "TreePortGraph",
+  "exactTypeSha256": "7078a062af22c7ef104bac734018d17f6b439c75698ef7de3152e2c139b2ab87",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "6f59a72e6fa21e73ef30ebd2d665ecbda7715facd87a3e684e728e8161620c68"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "adf3aca0ffed503e38f55b221fae0ae19c4cb0b0ebc33bf57848ea00c86ec2f8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

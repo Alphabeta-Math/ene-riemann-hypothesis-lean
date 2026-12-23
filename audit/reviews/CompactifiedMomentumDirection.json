@@ -1,0 +1,22 @@
+{
+  "id": "CompactifiedMomentumDirection",
+  "exactTypeSha256": "c6b78bcabeb642b6ea72ab4a49ab58e1a2c0510fa87c7ff3f2cf8ec34050f192",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b45ffb167345230169ffeafc5209a9f5bf83b88bc0f5277eaf43f80d9b1e2ed8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e145a68579e270e3b7206f755d73077ebc515c2c6efa184ddf0ead923d8d42d8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

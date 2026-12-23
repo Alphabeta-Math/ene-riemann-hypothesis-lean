@@ -1,0 +1,22 @@
+{
+  "id": "ExteriorGradingAsymptotic",
+  "exactTypeSha256": "2a035eac669cc68fe2055368795607a9c12334c180d7ef3e40e357e3578209f5",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a2c6ffea2411c9ac542cfb244c92598acb666329384102809c453ff6d5fda035"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "d6da8042e69b4a2893bcc467e07cded3eae4f1afc34c336b3a9295130eb3279a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

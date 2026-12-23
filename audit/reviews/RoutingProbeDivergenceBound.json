@@ -1,0 +1,22 @@
+{
+  "id": "RoutingProbeDivergenceBound",
+  "exactTypeSha256": "66948379b9acd2fdddf14cf0f05421d5238627d1aef8f779ecea38c1b21ef638",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1956af49e041eb7d2f61ac583cf5f412b9d4167121a814dd3a5fe84004b41470"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "61dda30c5e1268eeedd13030352f1cbf15fc7fade566389c5d291a12f9112287"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

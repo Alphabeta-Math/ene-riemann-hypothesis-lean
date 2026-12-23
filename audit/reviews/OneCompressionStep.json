@@ -1,0 +1,32 @@
+{
+  "id": "OneCompressionStep",
+  "exactTypeSha256": "0fd60aaa60c5753ae44082fa2ec69b3c0b4064faf94ae569225370da191ea08a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "8d6f33e1c5019991a315142cd4c61a43251d457efd8e03922ee634ee1d70e273"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d546174b5600d4e486681b73906b6a51e2c4eefd6ac118d2d61a1e8af23bd1fc"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2fec49de120c54e255be89433c58c29a038e0f1d5af69c4ecbc31540cf08d6e8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "49f1c16df839d6d0725767eb669c528308ca32b2c6181a6f8ff28fc6192b2a54"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

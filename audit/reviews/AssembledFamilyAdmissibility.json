@@ -1,0 +1,22 @@
+{
+  "id": "AssembledFamilyAdmissibility",
+  "exactTypeSha256": "f554de8faee9eccbcf348c367f8c4dba1d8845ce488af87328e16eb345207914",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "5c0efce7ba6bf54dd9e20d31c1805ac99ec2482f578035b2937a92c1827339c9"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b7d1b51f873893ab7caec1b7b5590e3fd9129a55d51d192663da52ea2c65e68b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

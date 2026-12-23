@@ -1,0 +1,22 @@
+{
+  "id": "PrimeWeightFirstGhost",
+  "exactTypeSha256": "ecc652703f5b4f5ad3cbb24ea981df47bf967fdaf92e95c3ac1493264982ead0",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ee2ba776c6ac61cee98937c8a61c3dc652b222fb18e9e37e8745c9562fe688ee"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7043f9cda04473cad193058c23cdf2a246ed99e1b0cf12c91c657e05ba7113f1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "OrderedSlopeFactorization",
+  "exactTypeSha256": "6acf74c12e6c2e4f37b4a1d603132dba75a06fc70cde60557a83991c4c3c7c1c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "aa815fce6a205919f97cfb116ce6afc7e721cf1b66ae53ce8013ad1738b9aecd"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b7fe76a76d68c0229ce50df160f42b5e684121898957c87d79de9805a4ccf54c"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

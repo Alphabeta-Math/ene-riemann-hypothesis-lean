@@ -1,0 +1,22 @@
+{
+  "id": "PolynomialFirstTruncationAndFrobenius",
+  "exactTypeSha256": "2487cf2cf6c2f7e795a5fe62c0ae2213873399143b61a7656b1776676cdc3367",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "547ddc0dff20e0c0aa045e69f4b9737f98c0e4c6cf8adf3d7e9e04b0e8d73ba8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "080529e4ed6db9e6366fcb8cb091fb1586e1efcc1ab8350e0990f16fea2441f4"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

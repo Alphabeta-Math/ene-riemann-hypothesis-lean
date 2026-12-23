@@ -1,0 +1,21 @@
+{
+  "title": "The e\u00f1e product and the Riemann hypothesis",
+  "author": "Antoine-Auguste Le Blanc",
+  "version": "2612.02867v1",
+  "license": "CC BY 4.0",
+  "record": "https://hexagonmath.org/2612.02867v1",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "url": "https://hexagonmath.org/pdf/2612.02867v1",
+      "sha256": "a2b2e19024cc902a01f55ab391376f20347d42408995321b85e243721f6561e9",
+      "bytes": 1304163
+    },
+    {
+      "file": "paper.tex",
+      "url": "https://hexagonmath.org/api/v1/works/2612.02867v1/source?path=Le-Blanc-RH-Ene-Product-v7.tex",
+      "sha256": "8ba5227a64136e792215193898be60aed3aa95508ab023db2fd59dbc416903e3",
+      "bytes": 517528
+    }
+  ]
+}

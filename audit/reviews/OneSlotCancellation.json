@@ -1,0 +1,22 @@
+{
+  "id": "OneSlotCancellation",
+  "exactTypeSha256": "570d52c1622864343abdc0399327086f5e57b998443ceb45237d75cb71d49f2e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "082c3351e903a509aa960a6dba5d6dc8102f64d36ee84a4af40470e7548e03f4"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "c49511d434b20222ae4bd29773608e899e79d1cea125a0610465663d4792d714"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

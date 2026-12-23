@@ -1,0 +1,32 @@
+{
+  "id": "LocalDecompositionEnvelope",
+  "exactTypeSha256": "8458e10f56ad5dc6305a1e94c57bf766b40b32b041b8fb339a1189dd8a52b08c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7f1a6f49a63eceb71c3d88964e4e6d553e30a916f8db1113754adb716edc6c18"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ff0655749606fed373091c3036ae7bf29b5d5a4e787a99ee29e166145a81f721"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "602828ecea085dc7ade6f3d861f50b5ade2f8b9033171dae13e89477da782473"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6992b113a2d186b6897727cf6b37ca5cc9ac31f0fa6aa7dc72d2f3a77aba883f"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

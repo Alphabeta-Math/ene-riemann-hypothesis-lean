@@ -1,0 +1,22 @@
+{
+  "id": "WittAdelicComparison",
+  "exactTypeSha256": "38d774dc60decdcae4e958eeef760771cdabe859b9d56923b7e741cf98a48ef2",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "29cc04c5d4620744cf70a3bd0d4c3b12e568fa3d339602d0e77493114c3accf3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "791ee29790c72db2b359df6c0bdabab17e5dc89ef53382971ed97b617ebe7776"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

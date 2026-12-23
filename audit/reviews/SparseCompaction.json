@@ -1,0 +1,22 @@
+{
+  "id": "SparseCompaction",
+  "exactTypeSha256": "bec634ca47889ac308c1ec8be714365ef4f23be54f46e8fbc16bdc0c294a2022",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0926226476ea0b8982505eca1ba5318a35b9f7f1e4eef723d166653bcc20b5c4"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "9d3db8e5ba0c6753a4a4069c0c4da715c0a20fd3e56010127e0c98c6071ccdf3"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SixVertexEnergyInequality",
+  "exactTypeSha256": "d6ef7e7c78800f346e32dbcc9069e1bfd506abad65d3c07f9c6f0e7d6e01e88d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "dda137e0e821f0e068d12656673798e92a08fb8a50a3dc17a1f28c37b2be6afe"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "48a22e7ea24b46ec0d970501f4c86325cfd1ef01ec0dbf6f5f469789fc77a8b1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

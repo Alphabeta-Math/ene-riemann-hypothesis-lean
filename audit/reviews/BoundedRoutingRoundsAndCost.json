@@ -1,0 +1,22 @@
+{
+  "id": "BoundedRoutingRoundsAndCost",
+  "exactTypeSha256": "0a12f828bbe9efa12906d57e3df5d65068387447de576b293d53daee0070f657",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "bb234962b1c2688155b40335a6356c3ea41d31f28615df8b3cbd5ae7839667ff"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "33a4dd6fb19f009772bbf6d30da4fe5429faab3d99a7de34bb8e297779e73e24"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

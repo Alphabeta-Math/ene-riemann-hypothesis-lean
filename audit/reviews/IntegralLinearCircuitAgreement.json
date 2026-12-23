@@ -1,0 +1,22 @@
+{
+  "id": "IntegralLinearCircuitAgreement",
+  "exactTypeSha256": "eaac6803ae5e0c898f81c47897490a52184534f4e0b256935d6120b7e36b144c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1f556df7102178531d9bfacd31fccf7df9f8be59b05ff8d7147f471f176f95c9"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "43124efca39ae6dfb2b39133f2dd700fb01303a1e803d119121d00dc6950b102"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

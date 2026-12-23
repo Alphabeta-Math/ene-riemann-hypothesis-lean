@@ -1,0 +1,22 @@
+{
+  "id": "ActivationOnAnInterval",
+  "exactTypeSha256": "695403e55a819eb80522a320a54770dbe42e4a4f793e6cb1392754546781f524",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d5c5e3f191d1af53219bf2903edccea2b41d1c298b68b6290e475cd987279ab3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e0b72f4de7a3f7d18790043d516d2c1a3445652629803a02b851fdccfeafe37b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

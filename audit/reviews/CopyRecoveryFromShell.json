@@ -1,0 +1,22 @@
+{
+  "id": "CopyRecoveryFromShell",
+  "exactTypeSha256": "95dcc40cd06e9ba8d678e5dd15ba4a7fc16754cd9395eadbf02f521dd8ba812d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0aa3692dfc383df5d4c5f219f8c516b163dd55834b77b2053c4192aaa4d13a85"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f6db878cc7ea1eeba3442bdd23deb9aaf21d71a0be3626487fae6ece23434a11"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

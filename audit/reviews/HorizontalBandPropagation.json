@@ -1,0 +1,22 @@
+{
+  "id": "HorizontalBandPropagation",
+  "exactTypeSha256": "033676dd8cb40576764c0906ee49571d16229e4fca49bfa9a1750db494d7fb1d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b0a32c45561ea711737ff46956079c54ffc05b7b4a318f69aea3aba5cea24d9a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fac583b84b6b98a8418916c92507667ef60b05acfbdb36a9f14c22b9c2a68e62"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

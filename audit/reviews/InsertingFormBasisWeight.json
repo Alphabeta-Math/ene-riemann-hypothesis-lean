@@ -1,0 +1,22 @@
+{
+  "id": "InsertingFormBasisWeight",
+  "exactTypeSha256": "68d08982353afcc2d3553cf77261047e9a56cc688d1e77a270f4d04657377312",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e67fd8c0dee2e5fcda7a53f0d1cf3afad9c975e7adfab80c5bd6cee06f3bfe57"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2b762567b5a9369b67a3a52da87fa587c2d2823e38ecf690d9c9c9b9c3942a36"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

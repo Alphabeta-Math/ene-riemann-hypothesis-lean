@@ -1,0 +1,22 @@
+{
+  "id": "OneDescent",
+  "exactTypeSha256": "b1af72b6d488262623e1c822b41bde33df7226ad6f7aed2051636b9bc76b82e4",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b0f175eb1bb7ddd4d05f7147e53c346ce326b26c68bb90bc255832b7056b79d8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b1dc398e13aa001e81cd2536a9c205b801326ce82b4b34d938784b05bd7e1e63"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

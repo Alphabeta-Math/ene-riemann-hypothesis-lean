@@ -1,0 +1,22 @@
+{
+  "id": "BlockedGeodesicExtension",
+  "exactTypeSha256": "5d186f8547ebf67a66a1483d935e172ea00e49632e3caf0d0178d9aab74bc4b0",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9fa0ab1a1145b7ac73991f6d7d9bf435a179a0a9808756215889db0ee0f078e1"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b19c9cfe2c05078cde4c8bc403fd440cd63c2bcc8d7aa4e76ab89ce306736da6"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "WittProductAndGhostLaws",
+  "exactTypeSha256": "5c365cda40b36ef5d5059b9e6645edddb4da6eb0af6ca13f14b738ee4d7942d9",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "90a20648ed0aa0d74885b56c37f3c7bb6caec18d7430b4b802ebca0a5f1b29d8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ef031d9ac0ea4387d59482e2d32eccf5074240c1ef42ab62734e7b35f3b613bf"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

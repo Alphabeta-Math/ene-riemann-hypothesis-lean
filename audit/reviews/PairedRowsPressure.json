@@ -1,0 +1,22 @@
+{
+  "id": "PairedRowsPressure",
+  "exactTypeSha256": "3704a78da2e983f9a6d5f802ad6ca9d31560be6011c6cfb1b02f9a2496979b05",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "84c9605c2c58410237862a6ea8714ebea7a71879275b9035ae61c131e55be003"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e6cd640b8c394c17dec46fe7080dd9ab2a46aba61923de4fe0d10a93585a7ea5"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

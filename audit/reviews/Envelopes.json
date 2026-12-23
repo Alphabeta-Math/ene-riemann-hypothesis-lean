@@ -1,0 +1,22 @@
+{
+  "id": "Envelopes",
+  "exactTypeSha256": "5d50a32107eaac777a45cc8b658ac9bb61cddd3c3a283f4a45bbd2310c5f70ee",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "c1d64055b8a1d74c77a764eb7fbeee62d9c39a54931b220ec872fa2664694572"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ca52747d1f15d33eaa4f22e45edf402bd6c04dc493ec1b2146cf4fe6bb185dfb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AdmissibleLocalSupremumBound",
+  "exactTypeSha256": "80211b09e9431d7826bb8e783f68d7230543e486d47fea9d8bb0fedc76d02964",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b003dfaf637d45856c7f8c3af981175d85bf62ccd5fb39f13283215c8a6b11ec"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "514de464345b78a2c995c3ed22d24f61d605965ddf0699c32195a5224f6e1239"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

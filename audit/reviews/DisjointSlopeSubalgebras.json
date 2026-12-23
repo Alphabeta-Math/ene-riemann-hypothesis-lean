@@ -1,0 +1,22 @@
+{
+  "id": "DisjointSlopeSubalgebras",
+  "exactTypeSha256": "9ea4da8bb484c3f0abb94afe9024c37c6c0459f33aa2d3c6b2460d97775bfe11",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "2c9d3f5bd8561f88686423328526bd942a33968409be2ddb70789bc85696b7e6"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4675903e9dfe066ef7fd6f47617fa2242b8d34777c23a9825ad7fc2b877cfec0"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

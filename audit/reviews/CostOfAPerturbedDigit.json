@@ -1,0 +1,22 @@
+{
+  "id": "CostOfAPerturbedDigit",
+  "exactTypeSha256": "d600c3fb17b08956e0fce49d8629e18c3955b7ae1a442811f2434c788035266f",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7f899b335b7fc01b11729888b5ded6eaff5a0f42326ae88de58b26a8ac0aefce"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "619b7310b33e2fc7297a8beaf8441d5513b15e0af619d8cd425c5e0370a84f92"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

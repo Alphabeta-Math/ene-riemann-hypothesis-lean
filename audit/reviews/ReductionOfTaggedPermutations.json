@@ -1,0 +1,22 @@
+{
+  "id": "ReductionOfTaggedPermutations",
+  "exactTypeSha256": "cb87d8deedee3f1fc3df002f0d172c552cfb23305942124027b6a55830e13b34",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "c9a225e47c2d11aacc20c90eddd017517bd1e3935a1391b13cde2a1c5331ce45"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "83107d2563eec72d25262d18b48ab1cb633fc5c27fe8d6dee5be45398c82502b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "DividedPowerExponentialLaw",
+  "exactTypeSha256": "624b4662f73fe249b7d4e7d5746d862bc3932055428583404f95523960996e53",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7bf1336c8c6278553ae4dae0f522d927cc62fdee0a782ba2a36dcb590d2afe2c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b5149699942b6700be191009c3fadbc81d6972713c767b5e35a61bbbfd4f0978"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

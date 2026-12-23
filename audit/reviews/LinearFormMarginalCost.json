@@ -1,0 +1,22 @@
+{
+  "id": "LinearFormMarginalCost",
+  "exactTypeSha256": "9b8024fc46a05a7ef1cd05f8f948bc674e24f4e14c02f6aa203390170cb9f139",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "59fc70fec59127d60a146f50c48057c3a20461f86a603613d6534f2dc836565c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "80ec1130a5f34a77e5b4db98d02c2a59b3a9b937e4e9e69577f18253261929c3"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

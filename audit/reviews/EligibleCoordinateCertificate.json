@@ -1,0 +1,22 @@
+{
+  "id": "EligibleCoordinateCertificate",
+  "exactTypeSha256": "ff3d24e1244939ff0aab79a09abd272605caa5f6967060e6fc44691e3964bcff",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1ce6f09f34c5411294de6b97e3f3f5c029cae8fb9b26a735e3cfde313950a7ce"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e152cc18858ba42aa9548b748e46e4190d051ad4da26833970d4f1b4122e1c2c"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "TaggedCallTraceVerification",
+  "exactTypeSha256": "3184721e6da6603e802b39a2c07d6a8de1a40786ee29abad3d8b42cf870c2ea2",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "c24b5fe955804012978d4ed6ca4f0744da5363ea98b4840dfa000620d7bcc867"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "bcc083218e63d5dcd38a19270378ad804f669b64fbef0682efe7cbdbbc3e763d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

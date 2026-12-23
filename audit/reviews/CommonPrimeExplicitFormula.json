@@ -1,0 +1,22 @@
+{
+  "id": "CommonPrimeExplicitFormula",
+  "exactTypeSha256": "a274d19a1cf82f10843367c32a0e1326c6bb2e945688a23856f6dfb934dd00f9",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e31f70e36cdbafd6a4ffae9d8149e6717dfad8e9e456b27f3fd2391b02f2b88a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "005864761ebb05d33fbe68c5c372eb4d50a793b9d75e32ac0536065ecfeb65b2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

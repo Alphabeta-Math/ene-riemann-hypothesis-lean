@@ -1,0 +1,22 @@
+{
+  "id": "ShiftedCrossingIdentity",
+  "exactTypeSha256": "51234e9e7e817fa8693915da2a7b90954dbdc8a56f12ab9b54847e27db3e0c60",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ba6227d287283e6d777f5c66e44cd89041d331417b34eedd19a502380f35b37b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e516d558cab9701d80c49d54fd5d2512744fe003f49d3ff4e96c63bd8b4716eb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

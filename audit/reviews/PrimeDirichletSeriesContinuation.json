@@ -1,0 +1,22 @@
+{
+  "id": "PrimeDirichletSeriesContinuation",
+  "exactTypeSha256": "275d2873d97681eedecd225d5393cd50b7c49bcc02ea002c2e0b86579ac66adb",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "47bb539b16373ab2c10a1444f07ab1cf988b65c719c548684a398a88df830312"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e553ab9cb5977cb3a2bd7a9ec53a57bf70351e7ffddc0dda242e3b532e1dd7f6"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

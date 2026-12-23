@@ -1,0 +1,32 @@
+{
+  "id": "SimultaneousLocalWidthCalibration",
+  "exactTypeSha256": "8240ce033efdc5d51e63f4b7a6acc231bdec744aa1c75bc6eea56becfeb392e4",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d935881a4d3d637c15d37826437f114e426a9ff7ec3f5ffb6a22fb41bd165c50"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ee0bf65f0826e5a1e2687bdc8dcc2e334079096021206b5434d8f0aa87e6c8cf"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "13f94a9e7fe99313a2f0e2e8ec0797581b57093f99f1032fc4c3bbe5e77c9c40"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2d29e77c819d6f94320b3aa507f21bb8acbdc57dfaf6c353d4973140d50d83f7"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

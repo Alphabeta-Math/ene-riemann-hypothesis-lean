@@ -1,0 +1,22 @@
+{
+  "id": "ShortDisplacementEstimates",
+  "exactTypeSha256": "98adc4014d510f518b27a05e25682c9b16611baab3ce32cb2f818c98eb63835e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b9474548100825adc0b66ff07debd49ad5b0f83cdfe40830b318507598aa4088"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fb6a91da4e64a063cfb1a026ca74f7523bc61bd59f965d888fb9ff8ac9b9bb04"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

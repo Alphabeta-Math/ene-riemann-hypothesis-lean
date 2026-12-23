@@ -1,0 +1,8 @@
+{
+  "type": "∀ s : _root_.Complex, _root_.Complex.re s = 1 → s ≠ 1 → _root_.riemannZeta s ≠ 0",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Original article § 3.3, p. 11, verified against the PDF and local LaTeX (https://hexagonmath.org/pdf/2612.02867v1#page=11). The hypothesis s ≠ 1 preserves the article’s simple-pole convention at 1 when using Mathlib’s totalized riemannZeta. The type elaborated against the owner-pinned Mathlib revision. The specified defect-report URL redirected to Hexagon’s access page, so any correction remains unverified (https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects). The owner identified no known separate Alphabeta report or portal endpoint (https://hexagonmath.org/2612.02867v1).",
+  "typeSha256": "29272dd1a9993d3a9b3e1d9ac46cf7b5e971b06f5fe312aba8a41a2542dd412b",
+  "nativeTranslationSha256": "fc38899d4a3e0cf9cb5ac0d6d6e699199ee3999f4395ca26039c8c1a666986ac"
+}

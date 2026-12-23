@@ -1,0 +1,22 @@
+{
+  "id": "ReadIncrementChangeOfOrder",
+  "exactTypeSha256": "07d2d8b4d0be868e5c64dd452b12ef98b23cc12513d29188dabd24a74e04400c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "827c0cbe9d82db59a90c113f4fb16f9da92a487ce87707001a9aa6ebccc27320"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "090373c6bf04d87a2595deac19d79e42ab3afabab60c500aef005ccc8c92ef30"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

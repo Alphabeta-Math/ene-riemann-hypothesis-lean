@@ -1,0 +1,22 @@
+{
+  "id": "GeodesicSpectralExtension",
+  "exactTypeSha256": "202649e95298961d26c9e6f5b1155db41d2f63e4dedef9c06d8b8021fd722521",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1c5ccff1a514fcbc152ed92cd8b2c54a9f6c3ff99adc7a2a7da9de584cd4eac7"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7bdfd0abe117f4fd28a3f3f259192f48cfa4fa59f7e718ebcacd2a5fb2ee9727"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ConfinedGateQuotientVanishing",
+  "exactTypeSha256": "20c0952d1f7cd5b83e298332b15b24f4167ad54f70181ff2e5a56d7f1467ed9b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "2604a8d3009baac82eb6216faf9a105821c744e3f46b4a51fe71b81b30b45023"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "dd1729a0231e03abae3f0c3d02dbacb713a50241c48743bdd3adaaaa5b62e13e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

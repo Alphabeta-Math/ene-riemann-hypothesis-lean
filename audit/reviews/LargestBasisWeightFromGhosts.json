@@ -1,0 +1,22 @@
+{
+  "id": "LargestBasisWeightFromGhosts",
+  "exactTypeSha256": "0d648101906dd9e560435d192fea40635fc251c29bf1a60e1eccdde15cc236f4",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a8c4a7a042e9dd8b1aa86d336e2a1b970b6c20f0b26ccbdd88a2b11125de4d01"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e3b1bd78575dae0e5bcd1903c79c771e697a64eb665ca9bf986cc7b81bd73614"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,1514 @@
+{
+  "APrimeFieldRead": {
+    "typeSha256": "3fff3609cb9e916fb30e0891ae41d0a0d159119813c6bbbf8513bad5ea18702c",
+    "publicTranslationSha256": "8dda6425bfc40841f4685554ef644b66a378b3984f1170247a7485451ccc8ba7",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "AccelerationIfThePlaneIsAbsent": {
+    "typeSha256": "c17ddc310306ed8b8d50721f5b528caf6ae2e12c34f8e6c5d1d3b5186824098d",
+    "publicTranslationSha256": "d2e09df528a0ae6a3d3c901ed8c81519384bb945cff29987e78afd5b9a385039",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ActivationOnAnInterval": {
+    "typeSha256": "695403e55a819eb80522a320a54770dbe42e4a4f793e6cb1392754546781f524",
+    "publicTranslationSha256": "a39736bdfe5d9a5d5eb66d5a14201c2adfe877d0045d0524e094b7ac91a2be3a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "AdmissibleLocalSupremumBound": {
+    "typeSha256": "80211b09e9431d7826bb8e783f68d7230543e486d47fea9d8bb0fedc76d02964",
+    "publicTranslationSha256": "e22711f15306cf66009e88436f9c13f94bfb0532c53533e502c1a21827ca49fd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ArbitraryMaskEnvelopeComparison": {
+    "typeSha256": "a904c7ef5c30abbc3c3548d408bcc2fb4019a87ab00ef6d4626da8b300aa48bc",
+    "publicTranslationSha256": "4f7c4fb56ab00bae9a578987f913b37576a1c139d9b31fea395ef29aa45dd921",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ArithmeticUpperBound": {
+    "typeSha256": "b2e7bfacfc2cd26f2f25513ca8ec240e5a816096537046f56454a3db13afc4f4",
+    "publicTranslationSha256": "24d9e7c97bacb112e03196665885817578d536a227ebd0bcfb2797835f285679",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ArtinHasseEneProjector": {
+    "typeSha256": "9acc89961d217287a5c994ee184b69cbc1f8d57448020aade8aab05b87d55bd5",
+    "publicTranslationSha256": "5474bb5d13e36591e24449f59021eba8bbdc7a9d97836e93d8fd50e8c6acad41",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "AssembledFamilyAdmissibility": {
+    "typeSha256": "f554de8faee9eccbcf348c367f8c4dba1d8845ce488af87328e16eb345207914",
+    "publicTranslationSha256": "00896b54550c0e821f783ce6805be2a5560f8322e20f3c4e42596f47b63cbe04",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BarycenterConvexity": {
+    "typeSha256": "54bce72d5a4eaeec666679bb3fac8ccf83d120f35d07effcc15dd185be782716",
+    "publicTranslationSha256": "8e56cd7b3a087f91a79f8f07dd470673fb1b9ccadecac1eeffa074d9b6b02758",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BenesSlotPermutationNetwork": {
+    "typeSha256": "66d6717343102dd948d753991f72bfbf687e028a2821cc44f1952e5ca5af09f2",
+    "publicTranslationSha256": "e8e4faa5e02e5a89b2198506d5454a72cf52fc4e94b89ba11ed7c7e263eed235",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BinarySplit": {
+    "typeSha256": "4c6b0dfed5ba072ea0071a52511b50fb38556f3973ad8686a17fc5b8236b78ed",
+    "publicTranslationSha256": "72a51c4111abe9ac4f826ecf630799364143ff37de1aafb112535c63ca96026b",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BitPolynomialIdentity": {
+    "typeSha256": "9f16816d2a55add26e4e25371677c26b44be27f0aeeea5b6037c4ca69c02d001",
+    "publicTranslationSha256": "44f3662e0aebfd9cd189757775301e75eaa888911b1e8b16be1efb253604dcdd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BlockedComparison": {
+    "typeSha256": "89275f4f634bc1f842e99e5aef7749d61dae7e0372404d901ec444038969ff53",
+    "publicTranslationSha256": "6984bc435450ad6a8aee991c4164b41e75a30a8f857dfe41507d3a8c11984259",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BlockedComparisonBatching": {
+    "typeSha256": "b10bbd553e4a7959a55bc6705a36f11e9818586c54ce011d9d48cde4578b0479",
+    "publicTranslationSha256": "1c43cc29268363e81eb074e7b838efc79a0dcfd8efa1169bb90e0c63f7993e7f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BlockedComparisonRationalMapRounding": {
+    "typeSha256": "3f82065d6dae0c8587122783185d2ea35fd1de6eae9ec5e6c422985479b0643d",
+    "publicTranslationSha256": "3faa7d025889a5a6ab168ecd5e9d90040a6ddc32b6ce6c8c05ac16f1cb3d3061",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BlockedGeodesicExtension": {
+    "typeSha256": "5d186f8547ebf67a66a1483d935e172ea00e49632e3caf0d0178d9aab74bc4b0",
+    "publicTranslationSha256": "46bb1f6a7ebeee09ede385b6ae6ccf8c9e1972008fafa5850cb77e6ea7d1011d",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BlockedSemiringPreorder": {
+    "typeSha256": "93ed8f8df8c6bbc473d7b9ffe4d96a369483a559fc522d6ea5c4321b22ad9db6",
+    "publicTranslationSha256": "87411639958f53d7e3e49a5dbc3f57862722d46f0149c903fc07fd9afb74b6e5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BoundaryComparison": {
+    "typeSha256": "23b0d7494ef16e6bf4a42c8de4f5101393c7461e27aba62fbf700c6b8574d946",
+    "publicTranslationSha256": "16a99e7dd73a873895a2e3cd1eda6bbe1329661782325125206d7ff532d63fdf",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BoundedExactCarry": {
+    "typeSha256": "427152bdb53c6452d49a69c1bc7e1de79d93e24900e4e8e4cfe681f3f39ea52d",
+    "publicTranslationSha256": "f0db9d99857cf97a7842576305187e69eb958e0a452bbb5af0ca26b818e77b4d",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "BoundedRoutingRoundsAndCost": {
+    "typeSha256": "0a12f828bbe9efa12906d57e3df5d65068387447de576b293d53daee0070f657",
+    "publicTranslationSha256": "f28b1a73f79de3e359bbf490df57a070d883fa1d7d626866b0c976399a49e6aa",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CancellationWithoutAuxiliarySplits": {
+    "typeSha256": "ac68b3dc3a988494bf047af4305bb7673600911ea47fbb45bd8341c736a1becd",
+    "publicTranslationSha256": "4108dc0bbed18477277b39a2a82d482b717262603f19a10ffbf2b231a49e3032",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CarryInvisibleToGhosts": {
+    "typeSha256": "9c73312573add1553791a88624d703a5640dda98621db60dbc98fea49a93862e",
+    "publicTranslationSha256": "b7a0cb031f7e05f3741c2222bba23e4470ff7dcb17c5818971fa676e40361ea8",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CommonPrimeExplicitFormula": {
+    "typeSha256": "a274d19a1cf82f10843367c32a0e1326c6bb2e945688a23856f6dfb934dd00f9",
+    "publicTranslationSha256": "ea57fee75980d94cfe9ba9e099647582fe6dc9e44654ce67538fcaa1ad05a5a1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CommonTranslateBasisAndPressure": {
+    "typeSha256": "da89b624fc48ec75fa694bfaab0e259bd1d1ea400f41349553d15f13b47cc368",
+    "publicTranslationSha256": "27e201811751318d515210f7a544cf970d9aabf5319aef1161b43a1fc8cef581",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CompactifiedMomentumDirection": {
+    "typeSha256": "c6b78bcabeb642b6ea72ab4a49ab58e1a2c0510fa87c7ff3f2cf8ec34050f192",
+    "publicTranslationSha256": "71cec3d2d52ac114d9f3bd58d43ad9f5fb5d4dca0c66d53f21432c52ae6183a7",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Compression": {
+    "typeSha256": "fbe880cb48ff9c00b5ed1d8b0b608b8b5b8a50d8da7e635947b49f8634892e40",
+    "publicTranslationSha256": "acc4a11284e5d62dd36d0a13abf10d43326cb6db4638dbfa66fa39c7e91b1a64",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CompressionEnergyDecrease": {
+    "typeSha256": "4b132e7f1d96d9c0943a42ac99fec07d302f9912035bbf49900a1f7b4c33569a",
+    "publicTranslationSha256": "cf46b3bcb121bbe53f7aa84e053f14e8244690a94effc35690399bdb8fc9a95f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CompressionLoadHalving": {
+    "typeSha256": "53e2a7d645ac5ae6e905942cd6ea25e0f4740a0fe284467d3bc4300bb6440c86",
+    "publicTranslationSha256": "e06ac0a5ad146d4bfdf4e98bf065a86119ef0fc720b5299fe7db48521943c377",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ConfinedGateQuotientVanishing": {
+    "typeSha256": "20c0952d1f7cd5b83e298332b15b24f4167ad54f70181ff2e5a56d7f1467ed9b",
+    "publicTranslationSha256": "b802758f7438d51420faaecc9eab8e5b57fbb53961eced90ac48ed80a3d054b5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ConstrainedColumnCoordinates": {
+    "typeSha256": "b36783639a68ae3206bcfda00ebcd283344d3712478d00b29edee8d5bef7cda6",
+    "publicTranslationSha256": "acf4f64213663ee24720404fb1aaaf7687c24fdd07d85e0b007789f0bac9dd91",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ControllerIdentityDecomposition": {
+    "typeSha256": "27b331abdd969a5c713fa41cd7819a32cc64e9f90a27af79a81d4be0f5bb7971",
+    "publicTranslationSha256": "f8d1e8ded80f8bbdec138a2c6703208765eb8b7e3e6ac2be8e33a8b87a72ddab",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ControllerReplacementErrorBound": {
+    "typeSha256": "e36fc5d15a05b12485e032e5e84e9ee6faff24450a890795de4894d0defc809b",
+    "publicTranslationSha256": "f8d2ea082ae1a2e342e03dec92f546fd7dd78bfac3642ccb2c0416a0f9676f7a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CopyRecoveryFromShell": {
+    "typeSha256": "95dcc40cd06e9ba8d678e5dd15ba4a7fc16754cd9395eadbf02f521dd8ba812d",
+    "publicTranslationSha256": "cb1470e9fc25bedffdd591cd8cf29027f20a24cbf79ab11a680cfb52e1618ecf",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CostOfAPerturbedDigit": {
+    "typeSha256": "d600c3fb17b08956e0fce49d8629e18c3955b7ae1a442811f2434c788035266f",
+    "publicTranslationSha256": "64fd9463188c7b03a7b225dbe5de85e2837693cc27128212294732468ae9d135",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CountingTagsAlongAPath": {
+    "typeSha256": "0d472501b102c5440f873fd297f96fc30ce5fb180256c97b1a8dee67ca0d6f53",
+    "publicTranslationSha256": "72588eb97bd2208f81d7a0e7dd9aa9e22f0c6c098f3e79a2321cd897b3b804d4",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "CrossingRationalExpansions": {
+    "typeSha256": "27a1e8213cefdd196945154b77a7202a99e0e092ab1d438fb5bf1f48ca03bd8e",
+    "publicTranslationSha256": "e24afc5bc6588fd539ed3a5f3e2e446fb7102140007c565a61851ab4d4edbca2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DelayedTaggedCallVolume": {
+    "typeSha256": "32e07a6bd780d3be8755f6114711ada89b39f06465e1c48c20678e48de5f7f2a",
+    "publicTranslationSha256": "8d0d01c920e2e9a24562034da8a8f376e9c5d9261ab5d08e15a9220f02be7316",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DigitIdempotentSummand": {
+    "typeSha256": "8e1e9bf2c6c63473103ec3bbde9ba08cefcf8e0b27e4db9358057dabcd122d2b",
+    "publicTranslationSha256": "552a8338ec037c36163c37c1e247a9e045b1ac9cbc1d0a6255086cff0e67be7f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DigitMomentBasis": {
+    "typeSha256": "d1c19d0ebcf5691842a1535b495f37e70765e851042a240949c709857e08507b",
+    "publicTranslationSha256": "1d250aaa3301873534a5886fd7644e9ab3bf323016cce5e1aa799281ccf9b4f1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DigitSummandCoefficientDetermination": {
+    "typeSha256": "5eb797b483b7332eca63eb1dd8c45f46fa21de20f8077331a1693ee033e3dd89",
+    "publicTranslationSha256": "60c9e92cc97d4428a54c4d745126d1ff22fa324f068d9db07ba99750242a65a3",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DirectSumsOnASubset": {
+    "typeSha256": "7c34523d78405161f2ea5919ced2ad96da536c3421b8da094397e3e9491f02ce",
+    "publicTranslationSha256": "40af6a2fee69cb766feef0b7240f52b253f6c050a6115f2064f0d6c4d6f45037",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DirectionalBinaryCodeBound": {
+    "typeSha256": "7f152eeb018f4268cb7a1beba31bd97696f9ccc8dc40db9aaec5f0a36c292204",
+    "publicTranslationSha256": "d1c1785e4a53b93ccf7ac9a63c328a8de1d713a21feeb23693755cab748916a2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DisjointSlopeSubalgebras": {
+    "typeSha256": "9ea4da8bb484c3f0abb94afe9024c37c6c0459f33aa2d3c6b2460d97775bfe11",
+    "publicTranslationSha256": "9c69c99ff2b583358dd17e23ace6133d4e074bcb4436121785f20684edba5fc1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DistanceToWireWidthSubstitution": {
+    "typeSha256": "e31cccbb46f2418180369e652dc0cbf1ba8aaef9fcd756a6a51068e6952e30a1",
+    "publicTranslationSha256": "3fd73b02b14c2d6b6f541883ce0516aa96cb6a15785f95fa654d5eac7c0b258c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "DividedPowerExponentialLaw": {
+    "typeSha256": "624b4662f73fe249b7d4e7d5746d862bc3932055428583404f95523960996e53",
+    "publicTranslationSha256": "e3d0fc22be4baaaaa8c2690bbbcf6f21fbc46ba4f4a73310525b2b1c05492734",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EligibleCoordinateCertificate": {
+    "typeSha256": "ff3d24e1244939ff0aab79a09abd272605caa5f6967060e6fc44691e3964bcff",
+    "publicTranslationSha256": "f1d6cc2ed1d4e844826902731d6d85a048a29d00e408aa83541d14148fd56f66",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EneExactValueAndDistanceTest": {
+    "typeSha256": "93bf0f32e1f271d9d92ae825220a1d925f4ca106ca9a2a6fcea44b6e0e2ab4b2",
+    "publicTranslationSha256": "198188dca64c3a4359cb7fad7188ae63c33dc3925810ddbc9746303162666407",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EnePaperRiemannHypothesis": {
+    "typeSha256": "981063fd98d8350e81f989f222f1b60496eb85827f66fcee20bb57dac737af10",
+    "publicTranslationSha256": "5442408d4b4f5715b3e833e3e3ac67d4d3f35adac57a5f0a9646d539dcd46202",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EneRingOverArbitraryBase": {
+    "typeSha256": "f9a602a8bb24158bb1d99c6cdca70545bd087cb58fc2b5f511d64ca631de4c28",
+    "publicTranslationSha256": "e52b10ba4a7178e8410a2634dc750c39d4df5b03dce7461c63a7f0b7790d5d5b",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Envelopes": {
+    "typeSha256": "5d50a32107eaac777a45cc8b658ac9bb61cddd3c3a283f4a45bbd2310c5f70ee",
+    "publicTranslationSha256": "ee13d48b89a3caeb0b73488a49fe2fe5a933cff53b722fb3f20662421572f617",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EuclideanNormObstruction": {
+    "typeSha256": "b38ecd10d0c138d481e36a0afa8de39d7c7e961e2b34c0377d5b1a8ef0d50fff",
+    "publicTranslationSha256": "f17a42f03faa13a59a301ea480e34ea1ffd5fd9129719c17cc3984c7a39be5ad",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "EvenRadixModularComparison": {
+    "typeSha256": "7d2dcd44562b0a05b644c2307fc943b8192335570608f2d2e472c886cf5de4df",
+    "publicTranslationSha256": "a14d1f241b25e6adb1d50b5096fc42d3677921e142111c6bf9d15becdada4954",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ExactCostForOneIndependentLabel": {
+    "typeSha256": "1131b7ad0dc1997513cbaceca589e4619ec109ed6406a44ac687ed4b900a19a7",
+    "publicTranslationSha256": "86520abf8c3aa3fcedc0a4feecc8c3a6a8f00411a2920a140d23a36ce536f32f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ExteriorGradingAsymptotic": {
+    "typeSha256": "2a035eac669cc68fe2055368795607a9c12334c180d7ef3e40e357e3578209f5",
+    "publicTranslationSha256": "02e20242656538895a5df4ecd338470e5e9254e410cd5e455f68b045fb1f282e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FailingBallWireSubstitution": {
+    "typeSha256": "b046ba97142124ca6155449593018b787e728f3a8d8f76697b05ae49fe89eb86",
+    "publicTranslationSha256": "f5d9e482bfee35caf0837175cbfefd80dbdd0e418ae1dc686cce1fb1b4a11c95",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FewerThanMPadsTagBound": {
+    "typeSha256": "75820378f39cb098a0685764a7a6d18484d2d78fd7bb4a488ca30e810db8ec86",
+    "publicTranslationSha256": "6d6bc0f074159f932467c072e80ded5239cbd4b876be314bc30e49306d3ee5b3",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FieldChangeAndClosure": {
+    "typeSha256": "cbac16d12ed53048db103a8885ea76f2bf990e41e2db11b63f3d28bb829bd6b5",
+    "publicTranslationSha256": "45899740593f8e4447f14beec3f51cf80178792fa036215354279878cca45041",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FilteredCircuitWidthAndError": {
+    "typeSha256": "942b225db3a0ef92b2153f01aff992d7416be9a0d66b4f1e821acda1897f36e9",
+    "publicTranslationSha256": "005678b80ac557fa07c2e5f527d389169862133f63bbe648cce44201ef4bdee9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FilteredPowerResidueEstimate": {
+    "typeSha256": "6de5f066a271e79ac92c5b026d68bcd7fba873e1840fa15a1ada71a9a90faf2a",
+    "publicTranslationSha256": "9b794bddd2873b68b3a96bc74d140dd188666f92b32315fa309e968fe96461ff",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FilteredPowerTangentDepth": {
+    "typeSha256": "580e781f37f055264b49c0ca425d4ecd02889ff6a76b08e14eb29ad049c16a03",
+    "publicTranslationSha256": "d896b0500a5c6567f3d3431dac6e16d672d305c4263890aac945a69833142d38",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FilteredProductIdentity": {
+    "typeSha256": "7a331e12f1ec426213b82c195da80015e2ee7671c2fcb8eb3a2102cf1015e7ee",
+    "publicTranslationSha256": "386ed65caeb8974a58410ff5cb63eef4b58dcc5e62c1eace78e8b1a2e55b4a8b",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FinitePrimeComparison": {
+    "typeSha256": "8e81992720eb0d845f5d566fe81db13d265c633b6f872dfe688845a0f6787919",
+    "publicTranslationSha256": "8050e0c5abba31396bcdf454d81fecbb23689d94b66f0febfe3c1081c6de06e7",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FinitePrimeHeightBound": {
+    "typeSha256": "5177c1eefdbae0d29f58ef5ce7043d056a7e27215b69e4c18505cb89df3e84f6",
+    "publicTranslationSha256": "83fe9693310ba98001582958c34665543f28b2ce7fe1b0e944585f49c9f121e9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FirstGhostSummandForMultiplicity": {
+    "typeSha256": "74a466d4c7392853935d9a8e9bfeff0ef49ec7b0ffe638dc62e831e826e95fa0",
+    "publicTranslationSha256": "adfd698ae354a24b6a466253f2e0e3fd7a84d34b9af36eaa9a30c6b6d2dd6b52",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FixedWeightPrimeEstimates": {
+    "typeSha256": "43663954df859b2b73e7f0b9d729b0b938fc5c55095559f263767d49b0eb7162",
+    "publicTranslationSha256": "d22d01068f5145a3243fa94827013ae6ea807d9fbc30af7ae6cf55cc833c7dba",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FreeBinaryLabels": {
+    "typeSha256": "57d0669843643696ebd5beba5023d14d20a22bfba6349588af42ef727c143bb5",
+    "publicTranslationSha256": "caea2bce24df37e62b405fd6c3e57b3108a923a38b9fa3829789f3a86b6e6fe2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "FreeOperationsOnFiniteReads": {
+    "typeSha256": "fcd620f8631ac18e12d410d0e23243a7d7ea914cfa830f218176b487267079d6",
+    "publicTranslationSha256": "82af25e2b3d42426eb14003160887bfd1e16d2fd9f48d1aac40941eb99cea7b8",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "GeodesicDistanceConvexity": {
+    "typeSha256": "9633e269e6780fa3c8cb70b321b26c9e221c2f4694c40a3650fa70a1c142be42",
+    "publicTranslationSha256": "013396bf078de60c10579fe5b6a3b586341ca3feb31ff384e57d4bcf35f209b5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "GeodesicSpectralExtension": {
+    "typeSha256": "202649e95298961d26c9e6f5b1155db41d2f63e4dedef9c06d8b8021fd722521",
+    "publicTranslationSha256": "ec701a3a43eb62d20d344119d65496be25b88aea4cb27bcdcd8ee4289f853b0b",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "GeometricLowerBound": {
+    "typeSha256": "e5da9dd06f798e0ae326a4ed1c41f196736e0b57b625208d67c2a647fff23abb",
+    "publicTranslationSha256": "82d24583770991d24ca8eac686eed04f227b560df4debab6014090f4072070b9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HighDigitCorrectionKnown": {
+    "typeSha256": "46dbe84507cbe3c4ce9a9899255389fee6fca9658ba3ffa8f5160ff680ecdada",
+    "publicTranslationSha256": "0c8f59e8739d74799885cb5b0f72abb370d95c9c64db10abe6243a10c40eaa13",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HighDigitCorrectionSize": {
+    "typeSha256": "9d31e246b1230b7ed0211a298bd0bf50c35473bf4fba5e889fc7a8dce71cc2e0",
+    "publicTranslationSha256": "8c038e12cae33e887b08f8ef1c1f4ad8389720311fb2f9009451a68b35988302",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HighDigitSplitCount": {
+    "typeSha256": "daab64335be0559909259f5457969b39f846b54c862db723c0cada8d0d3ef5c9",
+    "publicTranslationSha256": "34e22ce506b10b9def5683a7c5b96b618882512cd90a034d6ee800be4bdf00c1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HighSeedPacketBounds": {
+    "typeSha256": "39ea456b7f4a3545f087bbcb981bdb33a71e7c81d736a39525a9d8ed1cd62d5a",
+    "publicTranslationSha256": "52939a0626aeadd2a851bc778714b4ffe26fab09b440e2b73d46bf1723b26542",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HorizontalBandPropagation": {
+    "typeSha256": "033676dd8cb40576764c0906ee49571d16229e4fca49bfa9a1750db494d7fb1d",
+    "publicTranslationSha256": "941d93b8eb51767b8c1cc06dc91a7a4966a359e0b8faa0e2390f264508dfc367",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "HowAProductAccumulatesTags": {
+    "typeSha256": "704cba17057bef4ece9de20fe697bd5de45030880f299ea02f8e48382ae44182",
+    "publicTranslationSha256": "3f9a5d20826a51283b659ca2fc58e4dea19b676cfd1acfeda7741256e2d074aa",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "IndividualDigitAtReducedPrecision": {
+    "typeSha256": "91144238762e7abe6098a83475c9082e1e74a8c1b652e6e9f780e7ef83f598f9",
+    "publicTranslationSha256": "fb6d5603d690e4823eedfa3171a4a2d9e7dabfc8804d42ec200dd10b0f4cb574",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "InsertingFormBasisWeight": {
+    "typeSha256": "68d08982353afcc2d3553cf77261047e9a56cc688d1e77a270f4d04657377312",
+    "publicTranslationSha256": "dc6ab0bee3a5af25c6c484459477e977c2a6361875f05472b546d8ec9ed8a174",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "IntegralLinearCircuitAgreement": {
+    "typeSha256": "eaac6803ae5e0c898f81c47897490a52184534f4e0b256935d6120b7e36b144c",
+    "publicTranslationSha256": "12cf75020b8034dfe24aabcb8c0641a7ada2045911c29f2f4c3d6c07e4381b88",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "IteratedCompressionBlock": {
+    "typeSha256": "f5858be72fd123f5d92e9b2c2a88b311b5b5fd17be869aa95ddfcc305c363e48",
+    "publicTranslationSha256": "377d94afaa9d14384e2e861b3ff690b48c85d4dfc49f90fb2b4922f2d6651fd9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "JointMotion": {
+    "typeSha256": "d2290c3eb1f7c95c6ef9fdd6b7556c666378827c5547c71cac712585a2394e45",
+    "publicTranslationSha256": "90746717074365abf5eed8caedbf01bceef8f7e19d9328121901e014a1b18fbc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "JointTaskLoadBalancing": {
+    "typeSha256": "92bbe8b5b2011bbecdd4e2454a8614f9e3256c8d2d808062e997ad7bf3a10b46",
+    "publicTranslationSha256": "ed589bdee3503e8f6957ea3908c74b5bdc261e4fd7bf32e0fed76cf52076b6c2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LabelledHeightInequality": {
+    "typeSha256": "753109c92f43249e83b5b62456f95e665a6ff2f3f3cf06d0fc446f97d7fc2e5d",
+    "publicTranslationSha256": "099cec8574b989f1df8def296b68d46f23bdc9a3b39bb2b8aaf2789eddc65d54",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LargestBasisWeightFromGhosts": {
+    "typeSha256": "0d648101906dd9e560435d192fea40635fc251c29bf1a60e1eccdde15cc236f4",
+    "publicTranslationSha256": "189ec326d9cbe1eca3461d7b6da70cddf196b247cc07902d5fe3e925bdb3b46d",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LinearControlRoutingLayout": {
+    "typeSha256": "2a7703acfa959740888f9765d932c6fe434a3f3edbef57ab0c58584f2697d520",
+    "publicTranslationSha256": "515707311df62ed4796b66a4d4b15095918decc91e403c1381b03087048ea129",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LinearFormMarginalCost": {
+    "typeSha256": "9b8024fc46a05a7ef1cd05f8f948bc674e24f4e14c02f6aa203390170cb9f139",
+    "publicTranslationSha256": "e9f1540eb7e21418cd2b5162b9ae81de04ff47744e8804b8d838adb756e53e94",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LinearSelectedPortRouter": {
+    "typeSha256": "beb50d1f9c49cbc4e5c02a17e18b5a1b198003cda4933b6cff11d36b42adde11",
+    "publicTranslationSha256": "1385d17e0aff37d373fd38645e83a743049b465587a455371bf346d606dbf965",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LocalDecompositionEnvelope": {
+    "typeSha256": "8458e10f56ad5dc6305a1e94c57bf766b40b32b041b8fb339a1189dd8a52b08c",
+    "publicTranslationSha256": "5f5cdaa4c3de0908d07cab5d1b822f38d11b477925179798a9f289c4857a3231",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "LocalUniqueness": {
+    "typeSha256": "431580727966e26386173430f31773df9cb462df1421970ab2c7dec4596b4470",
+    "publicTranslationSha256": "94e7c7769881eb017f522c9f3c45e51a3b4d02776b869fbbfd3954eda49b143a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MarkedRowExchange": {
+    "typeSha256": "b9e2f3ddebefce39dea8528d61414ea3eb341e16432323a6f143b93c2cf94757",
+    "publicTranslationSha256": "8ebf42592b872a46a3f8477aecc66b054ba2f6ccc09a31cc0368e139c97d81f7",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MaskBasisSeriesQuotient": {
+    "typeSha256": "a2f8698bf7c7753f18bd8288d0a1c33437a986630d23fb338bdbd88690408c8c",
+    "publicTranslationSha256": "1053ae88ed734335f0b49b1efdf6ecaf7be926a6e8d66c3294fbacc463b6e88e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MaskEstimate": {
+    "typeSha256": "c750cce947920155ca2cc66df1a18af070f9ec372cc23d179d423dec4855bdcc",
+    "publicTranslationSha256": "fe6e20f613b536719dcd711e1ea028dd634ebd7e154c22e516f63708e64851c6",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MatrixDirectSumTensorProductAndGhostTrace": {
+    "typeSha256": "b9ce983a0585e33de0050d84f4fa7e64448f20d65434070ecb1276b2538c8b74",
+    "publicTranslationSha256": "c97cbc8d58a3471b32abe5393a10a819e980f04b3692559bb00d99f82c289abd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MaximumOfTwoReadProfiles": {
+    "typeSha256": "73e000aef1aae86f67e2c10639ecc558974bc37a0750261a459ab05c75d36582",
+    "publicTranslationSha256": "284c3b4642d2c11f715946f1a17c0322ae71d6747155108ff5eeb6418399bbcf",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MidpointInsertionCriterion": {
+    "typeSha256": "76b14088a2f4f5225eeea3a93d9e8a2bfc89ef108ffb73aec13708353ee87141",
+    "publicTranslationSha256": "85b8751169903f4f44d2cfd6c4b6a130617805a9ffda3a943222b2e73b6d6326",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MidpointPowerRestriction": {
+    "typeSha256": "78c81549f34e818275fb598408f83d5a6a5ffa3bf07cbb5d6a805fad93e80f80",
+    "publicTranslationSha256": "a2df202671ca938a2b89285227de6b29170ef7e05940f195b9a8142d398cc5b6",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MinimalHomogeneousBlockedPlane": {
+    "typeSha256": "8205be3853aa89508eac489313459b9ddb8abe885c973375af12db6ef7a39b36",
+    "publicTranslationSha256": "a1b9719b9d8f778aabdf04620d6f625ae70570ca88ee6e57efbbbc1a51d83477",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "MirrorBound": {
+    "typeSha256": "23bb23f64b7401a58b039db203d85ea08359fb89352892c15bf1ed436da66936",
+    "publicTranslationSha256": "c76b9686f0660b06f5511a8d34292fb8bebb6abfff8711f7782c49469954be5a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ModularComparison": {
+    "typeSha256": "80f0cdd130faf8bfd8e46107fe9bf47ed53c7c6b281c61c7f992fc8e852d8e3c",
+    "publicTranslationSha256": "3339af7d325f0cb4606ac5cb7931792c761d7bf53f86ec5206fb682c08991511",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ModularGeodesicExtension": {
+    "typeSha256": "01c4fde54bbf6bdca39d1d4b6ec82eea9233f711f891f24b72925bc7be0d8232",
+    "publicTranslationSha256": "705e12adc862a6834601f12fa5753c4b2499874b78c2369667e8a3ac329beddd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ModularIdentityRankObstruction": {
+    "typeSha256": "14a9bfde06c2c79cd67a139fc34067c655c31f0697b4efa172eb25ef7c21df8b",
+    "publicTranslationSha256": "d90a15b7b394c0f707b1ee7b9416f66f72eebe7477c980992e977e8895dd4fb5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ModularPlane": {
+    "typeSha256": "9a3cb39e69df61474879b7a43ab217dc806a8a24c9b70a04e3929dd22c062a06",
+    "publicTranslationSha256": "2de13e1c88563955aa38196a92f792be526535ada960b8cb1f5958dd13fe5539",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ModularTreeObstruction": {
+    "typeSha256": "61e20e4bdf255d69263404117e501521da96c3d626de059521d265275e291352",
+    "publicTranslationSha256": "8e6d52c52c23e1d8e4eb0a5a5c5ae7e024be9a8b45562bd452004b12796865f2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "NonrealZerosInOpenStrip": {
+    "typeSha256": "273a83d5ed190cecaf479c68b866f6efaf123ebb9ac048c4d2691450f22b94f1",
+    "publicTranslationSha256": "ef8eea2dc77c518eaeb8035a3375cb79f5583b3ec9ae42a59f898b86126120b8",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OneCompressionStep": {
+    "typeSha256": "0fd60aaa60c5753ae44082fa2ec69b3c0b4064faf94ae569225370da191ea08a",
+    "publicTranslationSha256": "9e467fbab9b2981f75b9e1ceecc05b727ce2311d08a708ae2ed4a0403b4e928b",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OneDescent": {
+    "typeSha256": "b1af72b6d488262623e1c822b41bde33df7226ad6f7aed2051636b9bc76b82e4",
+    "publicTranslationSha256": "ea0d885f70242346f83031c1b2d332a87bff78e75feaf33ac8965d92ba91e8d1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OneSlotCancellation": {
+    "typeSha256": "570d52c1622864343abdc0399327086f5e57b998443ceb45237d75cb71d49f2e",
+    "publicTranslationSha256": "677c86dac17a9916de9d245fb5b1264e603bfec159d495d554096006bf52479a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OneWirePressure": {
+    "typeSha256": "8d7fc73227468c231e70cc1e2bcdee149ca63f63e645e9d26a5ac4c7193c4d69",
+    "publicTranslationSha256": "7c3b4c824a99ebc6eed85b01e7087f70a0a799fa9126070aa4efed4ed54adda6",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OptimalSlopeAndLeastLogarithmicDegree": {
+    "typeSha256": "f7d2af14e4a9ad5f02ab4e8aa9aa0e1c0c5ef31d0bbc065a94f85885123d5587",
+    "publicTranslationSha256": "cec4eaffc4f96ccad9e4e7639680abf6cdfb86a5c2d26ddad86faccffb86ebff",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "OrderedSlopeFactorization": {
+    "typeSha256": "6acf74c12e6c2e4f37b4a1d603132dba75a06fc70cde60557a83991c4c3c7c1c",
+    "publicTranslationSha256": "920f1a9b9c44aebd5200590d4464529e96f49fae87c78a0cb9000c5aebdcb22f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PackedTaskVerification": {
+    "typeSha256": "028f9aad4fa05f378a28f2ad73299f2731cf24f65864f99c9ba5367846a25a7d",
+    "publicTranslationSha256": "cb53b28193bf551f4d8ab8c017c70145825a0cf2a4f428da473140d37c585fcc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PadDisplacementBound": {
+    "typeSha256": "ae82cc7fda2eb01fe9366fd90e7beb3464a1f0ff17915368c3a113c11c617b77",
+    "publicTranslationSha256": "ac333c341a005695ed1529fb1e04282a3f186d29a6402a83da6cff5bfc473882",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PairedRowsPressure": {
+    "typeSha256": "3704a78da2e983f9a6d5f802ad6ca9d31560be6011c6cfb1b02f9a2496979b05",
+    "publicTranslationSha256": "ae16dd718eca5cc191b8299a9f400839288b31eb99c13ddaa81c55d8cdb6469e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ParallelLineDistanceIdentity": {
+    "typeSha256": "369f391d0321e81d9f9df84794415e2cbf8c2740ee54acf71f1c51295375b9a1",
+    "publicTranslationSha256": "658847532f726b7d1ed1e203dec3e6660b0d4b5d368c1399592e8a1bd02d6c44",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ParityCodeExactPrice": {
+    "typeSha256": "d31a8ca92e2e87d5a3009d269e26fb95e39a87dca9820b402feb279dd1588ff9",
+    "publicTranslationSha256": "9a3296845a41ed72ccc3dc82c8792720694096ad6a7a51aba2e615f036a16e06",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PermutedTensorLimit": {
+    "typeSha256": "a288b277874e0724421ee31b331c59ad0c61ea0ab90bc0d0737e91e5e245ba25",
+    "publicTranslationSha256": "e4a0460bf60fc185e88d8d133af2a88ff09dcb22246bb179fffcda0aaf4d5a76",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PermutedWireCost": {
+    "typeSha256": "39867caabab949c5218572bf652ff2ce9da52e74cc6bce9be91c6f2cc64e7984",
+    "publicTranslationSha256": "6d1026024d38d28e14352fa4dc4dc003faea0270ef35abe197158ff8b2296922",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PlanarWidthFormula": {
+    "typeSha256": "c0866de578b7d90bb2e90e7537664fb31521d9bc328eb3e6a2428c09097a56e8",
+    "publicTranslationSha256": "998abe33cddb426f5bea2f6e0bb88887abd76557684f7a6c00535e7470ad56be",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PolygonDifferenceBody": {
+    "typeSha256": "e4d64ff2f39dc2723647b39b3ed69a31be96f2f32e5751a1eb597fe853d4b6ab",
+    "publicTranslationSha256": "466016b61876c20367c36bf6257a6926eff371ef3c9c369c44d1b30b737157ea",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PolynomialFirstTruncationAndFrobenius": {
+    "typeSha256": "2487cf2cf6c2f7e795a5fe62c0ae2213873399143b61a7656b1776676cdc3367",
+    "publicTranslationSha256": "9b73a14fee3747e932930b07d4ba41aba9684036f289ee352aef9146ec510fc1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PrecisionForASimultaneousSubstitution": {
+    "typeSha256": "3880be39bd21a6cdd9a3561b6b2c8effaaf7874ed4173da79d2d26fcc5a38e06",
+    "publicTranslationSha256": "387978acf10e27574bc1bbef1bf9cab701fe6a6e2a401049072828369a1d58ce",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PressureAtTheFullSlope": {
+    "typeSha256": "acd0f055ec438532974c941b92515938245eb8157f40bf3794327debf89e4339",
+    "publicTranslationSha256": "3d0b2b8faf4fba37924ed19422bb8eefaa57db036b8c4301e3953df40b8e9959",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PrimeDirichletSeriesContinuation": {
+    "typeSha256": "275d2873d97681eedecd225d5393cd50b7c49bcc02ea002c2e0b86579ac66adb",
+    "publicTranslationSha256": "ab910240d8891efc90daa5741d3a0d14d8b6963e4700463c7e413b32da1cd0fc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PrimeExcess": {
+    "typeSha256": "8e23cd25f034a98dc32950657163ae5fced8f1bf2cdea719d2ffd49d172d8130",
+    "publicTranslationSha256": "2cffa823e0352e33d28dd04de2ba7b64e11cce0c009eb845a84230b079b17d11",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "PrimeWeightFirstGhost": {
+    "typeSha256": "ecc652703f5b4f5ad3cbb24ea981df47bf967fdaf92e95c3ac1493264982ead0",
+    "publicTranslationSha256": "311d2c7473a9ca1e13d49b98814cb2494f89e83d9b9784b3d8d7b5bf69322f91",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ProbeComparisons": {
+    "typeSha256": "39827a6dd154c54d6d90f8179e0b0997a3fe34f9b445d1ace9dd83ac9be3924f",
+    "publicTranslationSha256": "d69be9ab774df483a29cee1e0022dcef7c8abd65e01d5854bb94e2e498e4a587",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ReadIncrementChangeOfOrder": {
+    "typeSha256": "07d2d8b4d0be868e5c64dd452b12ef98b23cc12513d29188dabd24a74e04400c",
+    "publicTranslationSha256": "3e47fbb38db4d9a9a8b39f30f52c54608971e991e5b54526872fc68660227d4a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RealizationOfDerivedDepths": {
+    "typeSha256": "db707371b342e8f293ebf2b5d5e9ab7a5c7546121fb1db61285f3def7caecf28",
+    "publicTranslationSha256": "f5f39412d82b4959b5475b051767cf8962650110a38c548dce1dec365eb9b83c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Reduction": {
+    "typeSha256": "1281a020b4c2ae2a29d31018860c2a805663e7fd4396814af8d5ad2517e9d452",
+    "publicTranslationSha256": "c22f9235f2f60c3bf66155f9763f25c7c50a6f394e4c3756413711c6039c23d9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ReductionOfTaggedPermutations": {
+    "typeSha256": "cb87d8deedee3f1fc3df002f0d172c552cfb23305942124027b6a55830e13b34",
+    "publicTranslationSha256": "cfa1ecaea6e777f146a190480f9f9176936439bbd2e24d4cecfa7e645a6ee864",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ReflectedSpectralStrip": {
+    "typeSha256": "1188c43c59cb116bac61738140ddd6ef2a289f008a2de50e335a1bf1ed7fa924",
+    "publicTranslationSha256": "72501170aeadb556be107c9544734e41edf577d323643eab86981b53420dfffc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RetainedPacketFractionBound": {
+    "typeSha256": "92466d9417fb6fd3d8936ad4c2940c84ad5aa44f7bfb0274b84d13bc435f1e0f",
+    "publicTranslationSha256": "d13ba840cd0429889f03776e7b24a3bea6f47f7766ba927de3faedf7a2a8a45e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Reveal": {
+    "typeSha256": "6d675fa7a5fb27b74fd4ddf3bf4cb1a9e14aa6226c57b76d7e9b8a27fb26603a",
+    "publicTranslationSha256": "e7ff043fbe75001acbb27d4a1a3c3e280f8bae8c334a7324c1b61f9bddafde1c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RevealCorollaries": {
+    "typeSha256": "eea68ca40ed813a121b6208cd273d3c012bab4c3f10857f547631b49e4e61086",
+    "publicTranslationSha256": "9b64593698d992231ce1bb08b3915a3b21631288d6df32d0df568e3916438636",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RiemannHypothesisBoundOnPrimeExcess": {
+    "typeSha256": "98cbd56a725e8e80dec7d9c478e98494ea6524f785f9bd6bd63dd34d5aaa43bf",
+    "publicTranslationSha256": "9fd4524bea3a69c385cec281627761f6e1b33e1e56b3f363017755d0e674e786",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RoutingPotentialVariation": {
+    "typeSha256": "000a667468860cdc646df89fad349856c3b2d1261b6f65ff774b9818e754a139",
+    "publicTranslationSha256": "bca92f9e999945c0b54c36475dfd4faeaeb51c01953b3176f57811db945d9e57",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RoutingProbeDivergenceBound": {
+    "typeSha256": "66948379b9acd2fdddf14cf0f05421d5238627d1aef8f779ecea38c1b21ef638",
+    "publicTranslationSha256": "69f73527c52673c21429404aa9972f554c46c147acd21ded94309815965abc5f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "RoutingProbeRoundSaving": {
+    "typeSha256": "fb75fe346689b668a416c09c447780e57190f92c2de6e0cb3fd6339ce9cecdd8",
+    "publicTranslationSha256": "6d2821020a8510ec969959685b3e9d8bedf908f97f6e9225d87bfcf0ca98a07d",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SectorComparison": {
+    "typeSha256": "90d1c9d19fb6d567eddbe6b820777da64a4d11754b2621fc814c8631d3a9d9b1",
+    "publicTranslationSha256": "f92f24f0a34335b7612cd2fabcbb51b2be728a1962c4ba11e1c28165e1e4f833",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SectorPressureRepetitionAndAdditivity": {
+    "typeSha256": "81e4714ac66653b2b4d1c967fd27ad6c2cdbd36b10a9e61529a3aee3ab305ba5",
+    "publicTranslationSha256": "a7de9fbbdbb1dde680f7959ae1efa057aa02a226012445f8f5e40428c9d5f3ad",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SectorsAndCurvature": {
+    "typeSha256": "5a9ff6aa48d9e6282864f5f511508be691260b696867034f6b1f7d927455b848",
+    "publicTranslationSha256": "a895a83cd92a04017916e494100c0dc8c9466ebc6e48046208ecf06365a12e28",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SeedComparisonAndMirrorEstimate": {
+    "typeSha256": "a4fdc7cb04b7159e4fc06d91185d163b43c9b4c5f50b65256ba717798d4cebd0",
+    "publicTranslationSha256": "3431c1340cbd9dd539879c59f2f065be47e27131b4403a66c4e014018a83e10e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SelectedVectorCost": {
+    "typeSha256": "65fd0db39f5ef25bae934644fe0fe6ae246f867499dee77764d0e00ffca6274f",
+    "publicTranslationSha256": "0986ba8a23fe83b4ee0f330371234a0955c181fef35333fdf407b27600c49176",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Selection": {
+    "typeSha256": "42d574e081d631dea2fe91e99c22ef63462234c7518f24f4f226c7bbc6394579",
+    "publicTranslationSha256": "58c88a1dc7cdc8314d7ce67f2c39a01420a3a8ed7fd0de46e4ca9d21bdca86a6",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SensorActivationHeight": {
+    "typeSha256": "4665f3d75810c8f9c56e27eb3e36cbce2ca6310aa22e4bbb723cbd5bafc043ac",
+    "publicTranslationSha256": "d82555639309d248627b797717c5e55378f0e627f45f59027d84e339b3538f09",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Separation": {
+    "typeSha256": "5a918a656d97b05666e8cfe869e9dccafc4e2cdc87e272c2b6a269d9446db5bf",
+    "publicTranslationSha256": "92fead96586e134e177fc31d30c348fb4d6a5e5842d829301285247b9bf64fad",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SharingFormula": {
+    "typeSha256": "5de397f9db7e21be650557a10e9bbcbd7ed4995407bf6eb137b5a830bf7976f9",
+    "publicTranslationSha256": "732e3645cc88e9c56c9b21276cfccf3422c49dde50b7fdf20e3eb8f8fce722dc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ShiftedCrossingIdentity": {
+    "typeSha256": "51234e9e7e817fa8693915da2a7b90954dbdc8a56f12ab9b54847e27db3e0c60",
+    "publicTranslationSha256": "703a3e9cb1202d52c5042765153958024e8b0155fd98e90ccacc5a414fdb38a2",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ShortDisplacementEstimates": {
+    "typeSha256": "98adc4014d510f518b27a05e25682c9b16611baab3ce32cb2f818c98eb63835e",
+    "publicTranslationSha256": "73d972004827926bfc9076d489fb299bd25b520717ceb5304ea05596e18c8636",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SignedTraceVerification": {
+    "typeSha256": "8a7881afe30d2dd70ec55f5dea5a29424340e73925f1af55afa8e5d392a72f20",
+    "publicTranslationSha256": "72a3dd007543e50502d232ab1ab637658efb868daf9ff05007c74151704b3940",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimulationOnBoundedBlocks": {
+    "typeSha256": "3ee9a569705015f9ad193232ffed6881b3d67eddbfc416f471ebc105f04f1c27",
+    "publicTranslationSha256": "746120b64841e4cc53a54fb26c398c400541b91fac21c38463ada704304ff40d",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimultaneousFanSplit": {
+    "typeSha256": "9a353cf356fcc97707e257c8dac469eb52cfb5fc9abaa673e78c634221b11524",
+    "publicTranslationSha256": "24a8aa53d1c1812e866bdc48083e73654f968d0035e946c7b7671725b4032262",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimultaneousLocalWidthCalibration": {
+    "typeSha256": "8240ce033efdc5d51e63f4b7a6acc231bdec744aa1c75bc6eea56becfeb392e4",
+    "publicTranslationSha256": "1df29e5c9d4162a190b5d959db1fc4f109f9da3a3bf1887e3f17434f66c8238f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimultaneousRounding": {
+    "typeSha256": "cf7141628ee89e9ffbb93ef23d8018437d0995f54adfbf84ef0dabaf0b83e521",
+    "publicTranslationSha256": "284a606468bfce561b3d88476c0cab7f85296163144b1d1bd998ac71b78ca260",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimultaneousSelection": {
+    "typeSha256": "f052c57c88c849f2b749aed57c9782d7192446f3b25145ae6dc8449ba6f431b2",
+    "publicTranslationSha256": "ec46a8d32e5fccc63f7d563c6d9b6a4330044cfa0ee2c8d2209d14f92da56a2c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SimultaneousTransfer": {
+    "typeSha256": "f83bcde4674bc54eb8087f80981670f426af5460bb8cab46417a3725dc7f732c",
+    "publicTranslationSha256": "9e5e219232bf46800e803971d97566e3a5454376f6f1c73b755665b2bc9dc109",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SixVertexEnergyInequality": {
+    "typeSha256": "d6ef7e7c78800f346e32dbcc9069e1bfd506abad65d3c07f9c6f0e7d6e01e88d",
+    "publicTranslationSha256": "79e76a4ab05df3b17403113b8ac1ecb1dd986252b88d5f0f7dab99605f5552cc",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SlopeFiltration": {
+    "typeSha256": "d15fce2e0e12d8e8fd210349326197de555ea7154c5649c5cf9c36fe4caeba8b",
+    "publicTranslationSha256": "40ffe48bb3cef1be37d7dc65c93276415b5f5e85b11279f8fb97047ee9e4b7bd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SmallTileTermNormBound": {
+    "typeSha256": "17092c46048dfb5a210490423477f2d1449b616c306328b0e3eb25751600f6dc",
+    "publicTranslationSha256": "2816a622f671c86901927e27987270b0d73977b8a3bd26ba511b92e56ab70e06",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SmoothedPlacementConvergence": {
+    "typeSha256": "734006351e7114618ec935d00cd3b3b07662d7b2d8239b368a340e26d2a72159",
+    "publicTranslationSha256": "e72309afa73f22416c682538b7437d6df86e6306237cf967a099b87a2e403ec1",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SortingLongerLists": {
+    "typeSha256": "1bccc6696a5a2f5061d9e7ddda0ca8521e9e609dd02205ceb9371b9516e1a691",
+    "publicTranslationSha256": "801f28e52da14bd5a1e6b63fde18cb8f031984c59010eeec5652812d4cba68c3",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SparseCompaction": {
+    "typeSha256": "bec634ca47889ac308c1ec8be714365ef4f23be54f46e8fbc16bdc0c294a2022",
+    "publicTranslationSha256": "f76c4fe0eebc5ddb9232e1e5d3c71cc6a0c13da727add15760e096a19f3554df",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SpectralCompactnessAndFlattenings": {
+    "typeSha256": "1e79c9e64c0ac3c0f1076f719a76968b8510d86fdc02b47f966adcba36b776a9",
+    "publicTranslationSha256": "2f82b9468cc119d7344185306f9548aa2a038d5c0786fbfb99ba3f96d2e1c48c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SpectralIndexMotion": {
+    "typeSha256": "6ed5f673c0f1ee305090bf86e8d957de8a91ca87eb25dc79e184eb917c86f174",
+    "publicTranslationSha256": "250dfe2ea2b1caeadb8b667f4ebeb6978264386f605286e9c2ff37e9ae088194",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SpectralMetricLimits": {
+    "typeSha256": "d0df07edf69619d72ffbbedf1d5448daec4397d9b4eb62457a31f8a72b13d0e8",
+    "publicTranslationSha256": "356151a873a8ab016cb67232c3be9d2d51babf65e2fbf207d6ca5c6119519d8f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SpectralSubsetWidths": {
+    "typeSha256": "ab062cea592eda147afa315da0860848f8af2f768dff94d8be2e9b6aacce402e",
+    "publicTranslationSha256": "e7e2afbe9caba32157593a50246a48c7ea0416b1139d22292706da933c00014e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SquareEstimates": {
+    "typeSha256": "aee62e83f6acf3559e993a79bc16f832c1f35e37b87ba5633dbcb317cb65d4ea",
+    "publicTranslationSha256": "e411550e3ab709a258036255bb7884ed3b6248637b51517cfbe87c5e2d6e5365",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "StrictComparison": {
+    "typeSha256": "53bc5c67891c57f61730dbbf62b3abe2ab8efb4b6509f9c03fa7e22c8bcc4db5",
+    "publicTranslationSha256": "858a9866a5724a2cb4ec6c8d5ff5ab6a447db41fde28035f72b614e66326a7b8",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SubstitutedCellRankCut": {
+    "typeSha256": "bf300b18c09f5e3178f69edeeb5373f81ae5cd0366577c2dc5c885abb893f8ec",
+    "publicTranslationSha256": "be6bc0044246ecd158decd4d8d96a63ef63838badf4ac27c61ee07e9ed33218c",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SuccessiveCarryReadEquivalence": {
+    "typeSha256": "b37b374e6b46364732723ebf2543c588663e7455190f69d018391f8720650914",
+    "publicTranslationSha256": "baeb0ea74ca84c7447c6346d1269b335c05e5ad527375a3faf819238bb795cc5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "SymmetricAlgebraPressure": {
+    "typeSha256": "62d559d8b14ee31fea3480ca0975d6299720c2298255aeeefff9127801f14f13",
+    "publicTranslationSha256": "48f5cc380f3b6615b1d0ae54fcc914ccddb48c22dbd98df0f667c06315156f21",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TagOriginIdempotentCounterexample": {
+    "typeSha256": "42d68bb84c4bb0cac5e873c6728e7fea1bf600b21c8e87a1727f2a26c1385252",
+    "publicTranslationSha256": "8aef7094cc98fe114c01a09760517ade45de03dbf6bde783094cc3ad434482e5",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TaggedCallTraceVerification": {
+    "typeSha256": "3184721e6da6603e802b39a2c07d6a8de1a40786ee29abad3d8b42cf870c2ea2",
+    "publicTranslationSha256": "a11a512c95feb3f52ff2c7225433d7cf4115cf4b4405bfb02e160ae535a54b2f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TapsAndProfiles": {
+    "typeSha256": "bf0becad5482c24c77809e7c6cf6042e597cb544ad53cda639d4805aa4ba2b6f",
+    "publicTranslationSha256": "47fecb94642479efdefdf79bbc54f1b3738b1202eec2f919136794f22b5ddf18",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TensorMoveFoldAndCoincidence": {
+    "typeSha256": "5af8e79508bc0fc625f026dc3556c081cbd68d7afdcee53671aca773f654024d",
+    "publicTranslationSha256": "0aa82ab3d55c6648c8568177a65aa9be33c79cf6f7a10cd046d5825aed92653e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "Transfer": {
+    "typeSha256": "dfe5c0fdf7fb271d93b7ee5ddf1b4a0010f33c965d41f020998bb9ea730a012c",
+    "publicTranslationSha256": "b32e41336555498021f7590a91384ae4e1f0da22e6116cba0e835b9adec29ebd",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TranslationOfIndependentVariables": {
+    "typeSha256": "6b54c8476bf9a872294a02b41ecdcd3dec6618981c454c53a7409c74430f7066",
+    "publicTranslationSha256": "7551f85012592a16150c35a8ad11e0dfaedb25f74900e11feabda936e73aaa83",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TreePortGraph": {
+    "typeSha256": "7078a062af22c7ef104bac734018d17f6b439c75698ef7de3152e2c139b2ab87",
+    "publicTranslationSha256": "a42a9a302923266d6c01bd61e2559942dc2f24e720c9b0276a727e401648ebba",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TwoCorrectionGhosts": {
+    "typeSha256": "586c8e6e281e297efef42d9ab2c2aea21128e1311a3fa06c58c37300fe8ddb62",
+    "publicTranslationSha256": "ae26b714e16011ad955256d9e48c12b5bb884cc59679893454bcc15995fd930f",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "TwoPoints": {
+    "typeSha256": "6632d1b5bfe6748922def66272ef25e8c38525e39d7ea0fd796f822bb6df26ea",
+    "publicTranslationSha256": "1b70dc7c9556d87711094740b379cc2248e03de7889eb87b84f5e45dcd590d9e",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "UniformGhostDistanceBound": {
+    "typeSha256": "48d8ba72a3b29392229d6435d1d6a90950fcfcc5595ab774cfc3b55fa8108618",
+    "publicTranslationSha256": "63d1075d2cfe3aadd875ea628d0a8b998f475b040c08b353e20e7ab9a3f7a152",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "WirePressureMeasure": {
+    "typeSha256": "4b7e657d0f0d9ba98ea645d5a9f9ae10f149b4607be79c70db24492a5446b277",
+    "publicTranslationSha256": "5ddd1f1ef1e76f7f3f346498c1aa116a8aca4d13e6c65d28bf476126a6ac35e9",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "WireSubstitutions": {
+    "typeSha256": "0fe71a24add319ab6fb1b292e69e4536339e180f607580a4ac6e0c9717c0571c",
+    "publicTranslationSha256": "d878343e11950ac217586174b21707a727070ef4b20032a02edecd21d6bb70ec",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "WittAdelicComparison": {
+    "typeSha256": "38d774dc60decdcae4e958eeef760771cdabe859b9d56923b7e741cf98a48ef2",
+    "publicTranslationSha256": "8e0e964e15271236a05a66ea3d580855d49ec834cb4cbd6ef00e9ff26cea5caa",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "WittLiftOfEvaluations": {
+    "typeSha256": "19aa3b927041293fbe2b58f921157c9f18fd44c00cd5c69b5876ded6645cafc3",
+    "publicTranslationSha256": "c8279dab9885f62b14daf678ebfa84096bec7226a96630778e830c811cdcd518",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "WittProductAndGhostLaws": {
+    "typeSha256": "5c365cda40b36ef5d5059b9e6645edddb4da6eb0af6ca13f14b738ee4d7942d9",
+    "publicTranslationSha256": "b713d1ec94176bbf0a7ccc5c3b209e2240703b74fbab3ab0025dd41ed9eba799",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ZetaContinuationAndFunctionalEquation": {
+    "typeSha256": "589d0ce0487bbfe786f44d7dda73b8a5819c1ade460b40989ed284365c6f181e",
+    "publicTranslationSha256": "dccfe188f8255399526a183fd211603618d5aab1ed35b5470801bb2ac2c50c3a",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ZetaContourBounds": {
+    "typeSha256": "08e6821e2cd76f510a7bcd9403bd51714ecace1300ad265e01975f3a54f797f6",
+    "publicTranslationSha256": "fe4a69c186913f60c88750a9d59fb68c4e107f179943962f36f925e8f1acb3da",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  },
+  "ZetaNonvanishingOnOne": {
+    "typeSha256": "29272dd1a9993d3a9b3e1d9ac46cf7b5e971b06f5fe312aba8a41a2542dd412b",
+    "publicTranslationSha256": "e2c82df4ca57cabb8c0ea7b9dfd209b9684c071dcfc1bd3c4ff232a5b58dcf66",
+    "matchedIndependentAcceptedRoles": [
+      "reviewer-1",
+      "reviewer-2"
+    ]
+  }
+}

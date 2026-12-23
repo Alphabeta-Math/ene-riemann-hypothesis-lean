@@ -1,0 +1,22 @@
+{
+  "id": "MidpointInsertionCriterion",
+  "exactTypeSha256": "76b14088a2f4f5225eeea3a93d9e8a2bfc89ef108ffb73aec13708353ee87141",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "01364ab2bc186846d59458d428952f191934fdcea067206b829f41cbbf7496b2"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "fd9aa12fadcb46ed96930344cb5809fab5d52a3bbb9747d27af39bebf9b1bf60"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

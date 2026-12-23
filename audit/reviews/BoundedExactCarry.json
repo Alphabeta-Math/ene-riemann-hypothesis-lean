@@ -1,0 +1,22 @@
+{
+  "id": "BoundedExactCarry",
+  "exactTypeSha256": "427152bdb53c6452d49a69c1bc7e1de79d93e24900e4e8e4cfe681f3f39ea52d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "36e4d5bd50c345b0e44afb489737c942202428e43aac5f574be50d9a40ac7747"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "af0741cb5ce41c6f8c8f3a5b7404ff6b944d427afca370be6ca52c3adca26800"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

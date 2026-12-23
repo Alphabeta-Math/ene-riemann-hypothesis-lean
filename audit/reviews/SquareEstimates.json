@@ -1,0 +1,22 @@
+{
+  "id": "SquareEstimates",
+  "exactTypeSha256": "aee62e83f6acf3559e993a79bc16f832c1f35e37b87ba5633dbcb317cb65d4ea",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "893eedd6d6e0f003aef80374c9ab2a9fe3f084f20cf95e102eaec21be477605e"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "60bc84143e49389d2170536938d6a1f4fd43e15bbf173427ac2bbaaf9a2ab4b8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

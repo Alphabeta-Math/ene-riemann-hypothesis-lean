@@ -1,0 +1,22 @@
+{
+  "id": "FilteredPowerTangentDepth",
+  "exactTypeSha256": "580e781f37f055264b49c0ca425d4ecd02889ff6a76b08e14eb29ad049c16a03",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d8c716315eb69058402cd8e6c945d23437fc44d7872b49776ee106d27732c1ac"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "2ae3bd06ef1c65b004f77756fa9d101339bf12042f5202dde215a8f39a9b549e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

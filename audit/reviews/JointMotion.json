@@ -1,0 +1,22 @@
+{
+  "id": "JointMotion",
+  "exactTypeSha256": "d2290c3eb1f7c95c6ef9fdd6b7556c666378827c5547c71cac712585a2394e45",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "40379f9552f0a9a6ab4d382f7125c0f71eb5a09e921367287b75fe71f4687046"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "097bd0c56ed8ed5d62f7992f60909582ab25107416c43ccafc1c69157923dd13"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

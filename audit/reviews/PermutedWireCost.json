@@ -1,0 +1,22 @@
+{
+  "id": "PermutedWireCost",
+  "exactTypeSha256": "39867caabab949c5218572bf652ff2ce9da52e74cc6bce9be91c6f2cc64e7984",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "1111d92800c7ff1c40bd38941a47e4cb23d6465d23e5b58439c7e5b2f1f16f23"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "cf7cebd28ddb4d77d96900489ee1ad1590c9902839c2f33fee8b1bb0045767b2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

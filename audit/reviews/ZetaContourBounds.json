@@ -1,0 +1,22 @@
+{
+  "id": "ZetaContourBounds",
+  "exactTypeSha256": "08e6821e2cd76f510a7bcd9403bd51714ecace1300ad265e01975f3a54f797f6",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "3f8f09b52cf8e9d14c820ae556ef3e94baf4b2075ab73ed4813e6931b4a6f5d3"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7819946232c79580dc0bacdd8699b40827b2c2a2f2025bd44c04b79ea37b9426"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

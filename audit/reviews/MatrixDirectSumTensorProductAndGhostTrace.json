@@ -1,0 +1,22 @@
+{
+  "id": "MatrixDirectSumTensorProductAndGhostTrace",
+  "exactTypeSha256": "b9ce983a0585e33de0050d84f4fa7e64448f20d65434070ecb1276b2538c8b74",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d0c75285010828e1d66619bfb4a6d9e6d064f8633662ff9dbf64d8763f448580"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "40a4d1148b0e34b2de5a24dd457aaf8f6d50dda46b90865570b4d9e310cf38eb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

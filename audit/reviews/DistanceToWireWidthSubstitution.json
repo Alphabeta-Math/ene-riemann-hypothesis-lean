@@ -1,0 +1,22 @@
+{
+  "id": "DistanceToWireWidthSubstitution",
+  "exactTypeSha256": "e31cccbb46f2418180369e652dc0cbf1ba8aaef9fcd756a6a51068e6952e30a1",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d02121e631e447c5445107e074ea0ca8c48e9e865a3a38dd5bd99faded33f02d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "389cb5ee2ac032e3803fd830f4198238cb397e90c546d3b34efa831e0bebf525"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

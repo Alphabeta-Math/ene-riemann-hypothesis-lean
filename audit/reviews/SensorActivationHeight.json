@@ -1,0 +1,22 @@
+{
+  "id": "SensorActivationHeight",
+  "exactTypeSha256": "4665f3d75810c8f9c56e27eb3e36cbce2ca6310aa22e4bbb723cbd5bafc043ac",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "dcd0be7c6ce2383137e7d2a4067d972129d0e71250dc14cbd474d779d1d46ccb"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "648dcc5b92cab196e11b10648765f1f668f3c09d3cec5ec3ddd8e685a104b06b"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

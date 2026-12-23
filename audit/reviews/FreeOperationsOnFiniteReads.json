@@ -1,0 +1,22 @@
+{
+  "id": "FreeOperationsOnFiniteReads",
+  "exactTypeSha256": "fcd620f8631ac18e12d410d0e23243a7d7ea914cfa830f218176b487267079d6",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "274b50286828e7e37e1f78e9e2606fc1c40039cf62061f666af4130e587fe351"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "d1f2c9ad4b532b8f5e411061ef89635bfc97f29b143b8db45f626794ee5383ae"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

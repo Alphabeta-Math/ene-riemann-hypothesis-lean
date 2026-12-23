@@ -1,0 +1,22 @@
+{
+  "id": "ModularTreeObstruction",
+  "exactTypeSha256": "61e20e4bdf255d69263404117e501521da96c3d626de059521d265275e291352",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "27f927ca3ed36890d14326c08c453aeb306b50e76d196c1fe6a7af1de0045602"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "0e1d4d38fce6660cfc58a4bb5419e4c97537c9dd0682157a923d15c0c732d109"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ParityCodeExactPrice",
+  "exactTypeSha256": "d31a8ca92e2e87d5a3009d269e26fb95e39a87dca9820b402feb279dd1588ff9",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "027bbb600f165542738498b0c6edaa8f3e2f295fdf5842a91364fd3ba430531a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8800df60d3e3071ffd3014af006f1b41b40d92eefb074988d68aabe4c1c855ad"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

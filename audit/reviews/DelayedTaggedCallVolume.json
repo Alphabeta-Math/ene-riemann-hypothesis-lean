@@ -1,0 +1,22 @@
+{
+  "id": "DelayedTaggedCallVolume",
+  "exactTypeSha256": "32e07a6bd780d3be8755f6114711ada89b39f06465e1c48c20678e48de5f7f2a",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e966d2508399ef9969cd39c85467c91195d56103470ccb4de92c286350bf7906"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "11afbe2a342f34bf02914ff4b51cb37d08e3c9b148228cdc53a6530ca230d2cd"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

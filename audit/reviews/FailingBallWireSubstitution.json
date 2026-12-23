@@ -1,0 +1,22 @@
+{
+  "id": "FailingBallWireSubstitution",
+  "exactTypeSha256": "b046ba97142124ca6155449593018b787e728f3a8d8f76697b05ae49fe89eb86",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "aaceac760ff38437a227c8bb2634479725309731ce755cbe6e23bb34809486cf"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "0ac512534781dc857c6e2f71c01f53bc0443b3cf7f902183f0ef68027809112a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

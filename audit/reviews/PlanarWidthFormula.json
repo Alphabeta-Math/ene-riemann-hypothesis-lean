@@ -1,0 +1,22 @@
+{
+  "id": "PlanarWidthFormula",
+  "exactTypeSha256": "c0866de578b7d90bb2e90e7537664fb31521d9bc328eb3e6a2428c09097a56e8",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9924f0da8210299e41336e70846de813505ec16244bac868db0dfc26f13d00c0"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "a5b8adb9751abdb50e2e65a953bf57f9d41e52de5fa57e8be7ad595d5dfbf779"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

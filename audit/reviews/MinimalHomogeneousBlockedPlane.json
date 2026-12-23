@@ -1,0 +1,32 @@
+{
+  "id": "MinimalHomogeneousBlockedPlane",
+  "exactTypeSha256": "8205be3853aa89508eac489313459b9ddb8abe885c973375af12db6ef7a39b36",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b49a0c02bfdd5979ff1fcec6b50ffbf5624591925b4f6e37cbeadba12513f15b"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "e676ccaa3573a05fa252ee8ccf528759d79e95ae1d5640c6be1c639b7fb290a6"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "84d728f3dfa273b716b1a27ae53c480498445c30d7d5cfc68200bf2b3f902543"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "e71d3cbafd18fbca1ed2b49873eb3a360724b6b7ba4a56242e032dcbbdba5c95"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

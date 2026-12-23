@@ -1,0 +1,22 @@
+{
+  "id": "DirectionalBinaryCodeBound",
+  "exactTypeSha256": "7f152eeb018f4268cb7a1beba31bd97696f9ccc8dc40db9aaec5f0a36c292204",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "00951ccd4094f976d5ce798c6db9fb6a2ec06196e625c88a3f9bdac2b048641a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "dc791284d67137a2f29e4c2cf0fde93629732c43dfe65e29e61b595292350dff"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

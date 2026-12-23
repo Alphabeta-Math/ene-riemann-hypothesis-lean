@@ -1,0 +1,22 @@
+{
+  "id": "SmallTileTermNormBound",
+  "exactTypeSha256": "17092c46048dfb5a210490423477f2d1449b616c306328b0e3eb25751600f6dc",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0eb9cd5730dffea8d49998dc130886e500b7f4dfe2d33632bb3e28ccddd795fd"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "929dbbe11bd537aec08cac2fe6d103cfeea8f8e36593899c2c5fecab93a67255"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

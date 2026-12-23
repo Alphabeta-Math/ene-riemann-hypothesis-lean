@@ -1,0 +1,22 @@
+{
+  "id": "SectorPressureRepetitionAndAdditivity",
+  "exactTypeSha256": "81e4714ac66653b2b4d1c967fd27ad6c2cdbd36b10a9e61529a3aee3ab305ba5",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "8cb5f0ca079646d83a88b4a89d950062d0a1036fdaa1e900a212718c6fedf23b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8bed0b320767cac9016205c809c8efc944d83053f96b117267078edf32e87082"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

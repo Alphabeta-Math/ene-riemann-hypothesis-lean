@@ -1,0 +1,22 @@
+{
+  "id": "IteratedCompressionBlock",
+  "exactTypeSha256": "f5858be72fd123f5d92e9b2c2a88b311b5b5fd17be869aa95ddfcc305c363e48",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "3668b29a44f9869447a8237b409fb4e1e8b78016365d33e26a2722c612b94e17"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "44b3e94cd1c7f24387b94fd393288c7b79507e4cfcf936ef773fae35dfbbf7c5"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

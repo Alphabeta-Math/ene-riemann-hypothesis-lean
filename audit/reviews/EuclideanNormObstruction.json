@@ -1,0 +1,22 @@
+{
+  "id": "EuclideanNormObstruction",
+  "exactTypeSha256": "b38ecd10d0c138d481e36a0afa8de39d7c7e961e2b34c0377d5b1a8ef0d50fff",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "19b8483c673cf8da07296fedeb038c104c24349ccdd78b59eda43a18b904f8e0"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "edb950a1c159591318e21a9ad60e3afb60e4d50a241dbd4795435fdc067d6716"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

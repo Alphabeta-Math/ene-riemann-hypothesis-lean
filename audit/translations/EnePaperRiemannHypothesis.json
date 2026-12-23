@@ -1,0 +1,8 @@
+{
+  "type": "∀ (ρ : _root_.Complex), _root_.riemannZeta ρ = 0 → 0 < _root_.Complex.re ρ → _root_.Complex.re ρ < 1 → _root_.Complex.re ρ = 1 / 2",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Theorem 1.1, p. 2, LaTeX label th:main, explicitly restricts the zeros to the open critical strip. The owner clarified that EnePaperRiemannHypothesis is the internal declaration name and the original statement is unchanged. The type compiled using pinned Mathlib’s riemannZeta. [Original article](https://hexagonmath.org/pdf/2612.02867v1#page=2) The specified defect-report URL redirected to Hexagon sign-in, so no correction could be verified. [Defect-report URL](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects)",
+  "typeSha256": "981063fd98d8350e81f989f222f1b60496eb85827f66fcee20bb57dac737af10",
+  "nativeTranslationSha256": "4d22c9e4b5df237dbc6223ae33c2794e651cde30cc3898049afd48ffea147bed"
+}

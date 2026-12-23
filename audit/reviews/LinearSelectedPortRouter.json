@@ -1,0 +1,22 @@
+{
+  "id": "LinearSelectedPortRouter",
+  "exactTypeSha256": "beb50d1f9c49cbc4e5c02a17e18b5a1b198003cda4933b6cff11d36b42adde11",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "15bf199722bb514f15cd64b3c9f8bfb7fe341efdad59121700ac18d54b109c4d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8604be211ddc04b978f2360fafe25ea1cb4a2068cb406ce6bc58094d3a2f3776"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

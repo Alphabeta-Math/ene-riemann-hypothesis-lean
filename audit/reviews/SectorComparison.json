@@ -1,0 +1,22 @@
+{
+  "id": "SectorComparison",
+  "exactTypeSha256": "90d1c9d19fb6d567eddbe6b820777da64a4d11754b2621fc814c8631d3a9d9b1",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "69b5bdb62203f23d63467c1c83844fcd5d7e017a6a42d09f09af9bab1db168b9"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "a5086c07f2a10ebbdec4d0c3e4841df5d9c3b89b80c69bc9f244131246833af4"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

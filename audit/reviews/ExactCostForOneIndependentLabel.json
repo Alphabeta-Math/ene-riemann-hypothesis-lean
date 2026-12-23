@@ -1,0 +1,22 @@
+{
+  "id": "ExactCostForOneIndependentLabel",
+  "exactTypeSha256": "1131b7ad0dc1997513cbaceca589e4619ec109ed6406a44ac687ed4b900a19a7",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "17016b0889b49358c4f88013a06ef9514d2464838bdeba04668f28688d365a7a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "826a449114cf40d5851277f4d9105aac754a1d8295c0de7e7d1b151221ea344e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

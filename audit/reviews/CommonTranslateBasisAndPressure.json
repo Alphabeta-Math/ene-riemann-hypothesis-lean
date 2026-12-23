@@ -1,0 +1,22 @@
+{
+  "id": "CommonTranslateBasisAndPressure",
+  "exactTypeSha256": "da89b624fc48ec75fa694bfaab0e259bd1d1ea400f41349553d15f13b47cc368",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "8c299a52ee7f57febfbd2c17092f6fd5443e116b88d40800b9ac20deab8ec55f"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "43053ef65bfe7d0d81f68e94cfe5fbea5a6fd7bce5ed8c5bc5c292077862ceb5"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "DigitMomentBasis",
+  "exactTypeSha256": "d1c19d0ebcf5691842a1535b495f37e70765e851042a240949c709857e08507b",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "5517a9b81ce75f80a47da3942b6e2f4ee7aeecae6ca72c92b239ff0556fa55a5"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b405a33a140ce471bf4d2c785893894bf2887b0d7331e2cb6cc7eb7c8fcb28bd"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

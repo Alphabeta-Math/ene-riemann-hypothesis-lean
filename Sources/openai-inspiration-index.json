@@ -1,0 +1,72 @@
+{
+  "repository": "https://github.com/openai/math",
+  "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "license": "Apache-2.0",
+  "reference_lean": "leanprover/lean4:v4.34.1",
+  "project_lean": "leanprover/lean4:v4.38.0-rc2",
+  "permission": "Strategy inspiration and attributed local adaptations only; no OpenAI proof-package imports or assumed suppliers. All actual proofs must compile using pinned mathlib and verified local modules.",
+  "openai_package_locally_compiled": false,
+  "openai_modules_imported": false,
+  "files": [
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean",
+      "git_blob_sha": "647e16bc70d89ee5466093b564b7050b7d869db9",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean",
+      "reading": "Implementation entrypoint, with RH, Dedekind critical-line, Hecke and Artin theorems; source inspected, package not compiled here."
+    },
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean",
+      "git_blob_sha": "f6bed7af5853dd363e17084382ad94a6ee6f7b09",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean",
+      "reading": "Connections to standard RH/GRH/ERH formulations; source inspected, package not compiled here."
+    },
+    {
+      "path": "lean/docs/384.md",
+      "git_blob_sha": "24f6658bd9f95773b93de399c0a75d5659f6093f",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/384.md",
+      "reading": "Published scope and implementation-navigation references."
+    },
+    {
+      "path": "lean/docs/382.md",
+      "git_blob_sha": "fda2e1a45472986b29b51ec52db4eb5a02de941c",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/382.md",
+      "reading": "Scope for arithmetic tensor geometry and adelic comparison; comparator coverage has explicit limits."
+    },
+    {
+      "path": "lean/docs/379.md",
+      "git_blob_sha": "b1a856319056d10c922672e8dda0bb924355aaa4",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/379.md",
+      "reading": "Scope for the cited Euclidean tensor-geometry foundations; unrelated complexity/combinatorics applications are outside this article task."
+    },
+    {
+      "path": "lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean",
+      "git_blob_sha": "0b5f25aea7dcdb6d6c84d5cec89698d67df3bf2e",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean",
+      "reading": "Comparator target specifications contain admitted statements; they are not the implementation and supply no proof credit."
+    },
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Movement.lean",
+      "git_blob_sha": "7982d21b9c5d3a14d17ac613a61b0957db43401b",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Movement.lean",
+      "reading": "Candidate for SpectralIndexMotion: Price.move_leg_left, move_leg, move_one, move_on, move and continuous_real_map. The header is generic in the site type and width function; inspect all Price assumptions, quotient conventions and rank-versus-format dimension bridges before adapting. Source inspected for orientation; not locally compiled or axiom-audited."
+    },
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Convex.lean",
+      "git_blob_sha": "bf03c23f0bbf9fe9718256afbefc1f4dc73319fa",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Convex.lean",
+      "reading": "Candidate for JointMotion: Price.convexOn_real, translation_le, translation and val_translation. These depend on the local Price framework; they are not mathlib declarations. Source inspected for orientation; not locally compiled or axiom-audited."
+    },
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/ProductFormula.lean",
+      "git_blob_sha": "37b7e42d2e539c90ef4318692a4a08b0902fd55d",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/ProductFormula.lean",
+      "reading": "Candidate interfaces for finite-prime comparison and valuation conventions: ColdPrice.Sample.av_map states a base-field normalization equality, and Price.archEu defines the Euclidean infinite-place magnitude. This file defines interfaces, not the existence theorem. Source inspected for orientation; not locally compiled or axiom-audited."
+    },
+    {
+      "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean",
+      "git_blob_sha": "a626b6a3b82fd36b311228d1ad9aeb48b78b5acc",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean",
+      "reading": "Complete definition source inspected for orientation. FlexPrice includes tensor-product/scalar laws and pure-kernel monotonicity. Price.direct covers all nonempty finite supports, including width zero, where soft uses a supremum. This is a stronger explicit interface than positive-diameter normalization alone. No equivalence to the article definition is assumed; the source bridge must be justified. Not locally compiled or axiom-audited."
+    }
+  ]
+}

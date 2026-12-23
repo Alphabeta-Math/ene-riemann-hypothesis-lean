@@ -1,0 +1,22 @@
+{
+  "id": "ModularGeodesicExtension",
+  "exactTypeSha256": "01c4fde54bbf6bdca39d1d4b6ec82eea9233f711f891f24b72925bc7be0d8232",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b0767c3c04be5eeef297474d9d9f0e9ac4e584e28f835e315107a5c39006765e"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "5109ce515cd4e2dd19e837783ef79e7ed7979fcc12a7590bc8d1fc540e7e1f6c"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

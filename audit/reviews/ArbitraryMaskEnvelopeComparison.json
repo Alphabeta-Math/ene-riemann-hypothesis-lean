@@ -1,0 +1,22 @@
+{
+  "id": "ArbitraryMaskEnvelopeComparison",
+  "exactTypeSha256": "a904c7ef5c30abbc3c3548d408bcc2fb4019a87ab00ef6d4626da8b300aa48bc",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "bc680c07e0290df53f8801c8b73dead5425c3a33bc0ab691deb17f3e12b9535d"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7a68bc71785dd884b4009e9c22a3dec3106f283d056f6400d23e06b46c88fe7c"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

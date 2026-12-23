@@ -1,0 +1,22 @@
+{
+  "id": "WireSubstitutions",
+  "exactTypeSha256": "0fe71a24add319ab6fb1b292e69e4536339e180f607580a4ac6e0c9717c0571c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "02a69a9277ff72115e3682e696ca75477ecceca3571307471f6919790e8dc5c1"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "05052b1f32ee554c30ae69e4092a88e67f422c15fbf8c590c83f2a609b811607"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

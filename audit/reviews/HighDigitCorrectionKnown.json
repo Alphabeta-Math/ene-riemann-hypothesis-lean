@@ -1,0 +1,22 @@
+{
+  "id": "HighDigitCorrectionKnown",
+  "exactTypeSha256": "46dbe84507cbe3c4ce9a9899255389fee6fca9658ba3ffa8f5160ff680ecdada",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "80334a9465e6bdfdade57725024a091fba1bca31d78684f7a2b357f85f377101"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "b940f716383a8b06f40b6c0a8860a15557425d9eeb0d17d38934ffd7d78b04b3"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

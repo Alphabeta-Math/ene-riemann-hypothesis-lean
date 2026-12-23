@@ -1,0 +1,22 @@
+{
+  "id": "SignedTraceVerification",
+  "exactTypeSha256": "8a7881afe30d2dd70ec55f5dea5a29424340e73925f1af55afa8e5d392a72f20",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "889f1234dc7881a88c0b9d52f0cf8fd81f00b74a012ab849108903794bbc4562"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "7c2f8ccec96e387c378d471c106eb8350bbb78463a7a1fcf91fa697fba5fbf28"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

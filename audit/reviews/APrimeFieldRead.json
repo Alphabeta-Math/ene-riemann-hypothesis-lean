@@ -1,0 +1,22 @@
+{
+  "id": "APrimeFieldRead",
+  "exactTypeSha256": "3fff3609cb9e916fb30e0891ae41d0a0d159119813c6bbbf8513bad5ea18702c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "fb84d7530af217f1ee96eedd61b08fadff4cfc4da160d022fe4078a13d0a5264"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "aa185981383b657f7262d73febbafba6094a00022a7e498516d08caef7d7f196"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

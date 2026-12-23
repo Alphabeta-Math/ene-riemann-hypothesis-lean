@@ -1,0 +1,22 @@
+{
+  "id": "TapsAndProfiles",
+  "exactTypeSha256": "bf0becad5482c24c77809e7c6cf6042e597cb544ad53cda639d4805aa4ba2b6f",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "240528007ee6c74e39ce32965ff267eb5b38a84ed65d961d066cb2daf4bf4666"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "51b4e53f4b92adcc55868e4d047f3fd065acd55a718a6b33853c48dbe3b61495"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

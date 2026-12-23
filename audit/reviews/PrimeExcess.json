@@ -1,0 +1,22 @@
+{
+  "id": "PrimeExcess",
+  "exactTypeSha256": "8e23cd25f034a98dc32950657163ae5fced8f1bf2cdea719d2ffd49d172d8130",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "eb6ba5f103753338b97c7773823a41548e68412ee1a33ad9da1aac0aaaf98b56"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8f1fbccac840ae54f560e2686b4928eefce82b1b4277beb1525a73706d3c5f5f"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

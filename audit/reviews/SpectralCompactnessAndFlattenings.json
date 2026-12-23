@@ -1,0 +1,22 @@
+{
+  "id": "SpectralCompactnessAndFlattenings",
+  "exactTypeSha256": "1e79c9e64c0ac3c0f1076f719a76968b8510d86fdc02b47f966adcba36b776a9",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "5e477c9c873868ff6203fba4198c1e7e3d0dd631231373dac347aac1d1f483f8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "1c08c852af36977b59e4df324f85d375bdf37aeca18626aa38dd74ba4b9cc3d9"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

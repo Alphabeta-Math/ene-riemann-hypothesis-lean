@@ -1,0 +1,22 @@
+{
+  "id": "JointTaskLoadBalancing",
+  "exactTypeSha256": "92bbe8b5b2011bbecdd4e2454a8614f9e3256c8d2d808062e997ad7bf3a10b46",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0110fe5d84ba5ba95faf9defef56ba90349aa0200c49cfa23430dfc2aec8ad5b"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8f254590f73d3466ec970cba9ef81517c1b925789eab58b89a9f375b03dc46b7"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

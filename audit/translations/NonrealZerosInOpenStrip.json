@@ -1,0 +1,8 @@
+{
+  "type": "∀ ρ : ℂ, 0 < Complex.re ρ → Complex.re ρ < 1 → riemannZeta ρ = 0 → Complex.im ρ ≠ 0",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Original article § 3.3, “One set for all the dilations”, p. 11 (https://hexagonmath.org/pdf/2612.02867v1#page=11). Section 3.1 identifies the zeros of Ξ and ζ in the open strip, so the statement uses Mathlib’s riemannZeta at the owner-pinned revision. The specified defect-report URL redirects to Hexagon sign-in, leaving any correction unverified. The owner identified no known separate Alphabeta report or endpoint.",
+  "typeSha256": "273a83d5ed190cecaf479c68b866f6efaf123ebb9ac048c4d2691450f22b94f1",
+  "nativeTranslationSha256": "e8e9b113a27211b5fc31d0784f6d725b96bfa90c6769e35596f9a91c900a4260"
+}

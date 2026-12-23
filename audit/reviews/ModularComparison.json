@@ -1,0 +1,22 @@
+{
+  "id": "ModularComparison",
+  "exactTypeSha256": "80f0cdd130faf8bfd8e46107fe9bf47ed53c7c6b281c61c7f992fc8e852d8e3c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "911831754a8c4073c38bb33280aad8f4d479e7972033b86b719b63f2f4d6f7ef"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "1154547fc5a9cb3a98ce9e0c65a628d0979740c2314ab90aedabf69724209ca2"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

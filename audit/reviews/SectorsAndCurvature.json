@@ -1,0 +1,22 @@
+{
+  "id": "SectorsAndCurvature",
+  "exactTypeSha256": "5a9ff6aa48d9e6282864f5f511508be691260b696867034f6b1f7d927455b848",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "13fbee48120a49e8054e1805e15453a337ba9f37aeb0b04d3fcddeea004b2251"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "a30be41a53156c21bfbfada5c873fd16f90f11030d146a76feb20565336ee717"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

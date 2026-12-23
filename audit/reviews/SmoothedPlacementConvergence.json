@@ -1,0 +1,22 @@
+{
+  "id": "SmoothedPlacementConvergence",
+  "exactTypeSha256": "734006351e7114618ec935d00cd3b3b07662d7b2d8239b368a340e26d2a72159",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "27af53c446722a9e95881e359362eceb248cd55c72a99cdf9d98b4d157941c96"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "c873d1ecc9c3a91864008b96beab69da45ddeaaf3963db7ae945a172d96b7dc9"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

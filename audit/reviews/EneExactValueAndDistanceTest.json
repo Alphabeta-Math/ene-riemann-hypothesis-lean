@@ -1,0 +1,22 @@
+{
+  "id": "EneExactValueAndDistanceTest",
+  "exactTypeSha256": "93bf0f32e1f271d9d92ae825220a1d925f4ca106ca9a2a6fcea44b6e0e2ab4b2",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "03bbe163ebf01a0d2e02e6dbd72f56d2c38e457e6c55ae88a9567e2888d0af6a"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "704d831f942c0b070bb12784fd8cf947b96e2d210d49fa0533fbd14a9cffbb19"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

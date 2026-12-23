@@ -1,0 +1,22 @@
+{
+  "id": "RoutingProbeRoundSaving",
+  "exactTypeSha256": "fb75fe346689b668a416c09c447780e57190f92c2de6e0cb3fd6339ce9cecdd8",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "51a8f201a5d60de97c402cdcf6cef9209aa1fdc3672c0dab81d18b379559e99f"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "baca4a2327afeb9fab45719b6c63f75c3dfb0afddc19c56ae44afa69577c894d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

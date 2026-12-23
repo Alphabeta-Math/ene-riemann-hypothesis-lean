@@ -1,0 +1,22 @@
+{
+  "id": "ArtinHasseEneProjector",
+  "exactTypeSha256": "9acc89961d217287a5c994ee184b69cbc1f8d57448020aade8aab05b87d55bd5",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "63775c06ba919875f3d53cd2ff39a3a21539d9fed0358acfde72ff802383b186"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "faa56584f7c07ff91dbcdef4d94d5bf206948895ac4be5ee1e3987e95727b724"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

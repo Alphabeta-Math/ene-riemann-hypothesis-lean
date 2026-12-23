@@ -1,0 +1,15 @@
+.lake/
+.lean-workflow.lock
+.lean-workflow-teams
+/evidence/
+/state.json
+/translations/
+/SESSION_STATUS.md
+/LEAN_SOURCE_CONTEXT.md
+.DS_Store
+*.olean
+*.ilean
+*.log
+*.tmp
+.env
+.env.*

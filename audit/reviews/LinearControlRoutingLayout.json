@@ -1,0 +1,22 @@
+{
+  "id": "LinearControlRoutingLayout",
+  "exactTypeSha256": "2a7703acfa959740888f9765d932c6fe434a3f3edbef57ab0c58584f2697d520",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "b5251b7dc4e7675f4bd456c9d9be88df04ae65a94057e95d48915045476b11ec"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "18a69bd8891a92a7f6acfff3977b9aaf724f64db786aaaea7fdf37a38c38224d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

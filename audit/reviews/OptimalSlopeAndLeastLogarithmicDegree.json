@@ -1,0 +1,22 @@
+{
+  "id": "OptimalSlopeAndLeastLogarithmicDegree",
+  "exactTypeSha256": "f7d2af14e4a9ad5f02ab4e8aa9aa0e1c0c5ef31d0bbc065a94f85885123d5587",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0bf3360e0f6791a89f37cc33f20f38369ff3851957798da6593e1dea2c11f7c5"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "8592d191bea4c1149c11781de2c4fd32f0d4c1a0d5cd6075616a258986145e45"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

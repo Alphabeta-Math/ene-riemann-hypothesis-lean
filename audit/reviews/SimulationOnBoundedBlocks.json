@@ -1,0 +1,22 @@
+{
+  "id": "SimulationOnBoundedBlocks",
+  "exactTypeSha256": "3ee9a569705015f9ad193232ffed6881b3d67eddbfc416f471ebc105f04f1c27",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a313c06b746b6f6bd97f3dc6e3a3a96b0b33193cd4461c6fc5e122f721958996"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "9c063b0441b0582ccfc63d217c50dcf4760e7baa182148dbd2b33f5ececa696e"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,8 @@
+{
+  "type": "∀ (a b : Real) (n : Nat), 0 < n →\n  let factor (x : Real) : PowerSeries Real :=\n    1 - PowerSeries.C x * PowerSeries.X (R := Real)\n  let F := factor (Real.exp ((a - b) / 2)) * factor (Real.exp ((b - a) / 2))\n  let ghost := PowerSeries.coeff n\n    (-PowerSeries.X (R := Real) * PowerSeries.derivative F * PowerSeries.invOfUnit F 1)\n  let error := abs (a - b) - (2 / (n : Real)) * Real.log (ghost / 2)\n  0 ≤ error ∧ error ≤ (2 * Real.log 2) / (n : Real)",
+  "value": null,
+  "source": "article",
+  "sourceReason": "The original §1.3 endpoint “One test for a neighborhood,” p. 4 (https://hexagonmath.org/pdf/2612.02867v1#page=4), uses positive ghost indices and the signed logarithmic derivative convention of WittProductAndGhostLaws. The defect-report URL redirected to Hexagon sign-in, so any entry for this endpoint could not be checked. The supplied context contains no correction. The owner request (https://hexagonmath.org/2612.02867v1) specifies original article provenance and pinned mathlib as the sole external Lean proof source. The type elaborated against that revision.",
+  "typeSha256": "48d8ba72a3b29392229d6435d1d6a90950fcfcc5595ab774cfc3b55fa8108618",
+  "nativeTranslationSha256": "749c3d2fc318909a04e2f980ae8d5bf65baaf91fbb017ebe99f7520a376fc25f"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SpectralSubsetWidths",
+  "exactTypeSha256": "ab062cea592eda147afa315da0860848f8af2f768dff94d8be2e9b6aacce402e",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "900e84ab2c3fb07d261aeae96b5828b9d3de6e8a6e5b5b7a93fe73c9202fceff"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "5fb90c5285e3e38c3cbf0b7c91cf15bd54545e32881712c1c01df499ba17ce89"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

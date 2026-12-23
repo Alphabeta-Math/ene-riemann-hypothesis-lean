@@ -1,0 +1,25 @@
+{
+  "modules": [
+    "Personal.AnalyticEndpoints",
+    "Personal.ControllerPlannerComposition",
+    "Personal.FixedContext",
+    "Personal.GlobalCompressionReportDomain",
+    "Personal.HighDigitFanPolicyDefinitions",
+    "Personal.HighDigitPacketDefinitions",
+    "Personal.PackedVerifierMachine",
+    "Personal.ReadCertificateGroupDefinitions",
+    "Personal.ReadCertificates",
+    "Personal.ReadQuotientDefinitions",
+    "Personal.RegisteredSeedContextDefinitions",
+    "Personal.RetainedCellSourceDomain",
+    "Personal.SeedViewBridgeDefinitions",
+    "Personal.SourceCalibrationSelection",
+    "Personal.SourceCircuitObservation",
+    "Personal.SourceFanConstructionDefinitions",
+    "Personal.SourceIssuedRoundDomain",
+    "Personal.SourceSeedPriceDefinitions",
+    "Personal.UniversalControllerSourceInterface",
+    "Personal.WideTraceCompiler"
+  ],
+  "note": "These are exact registered local imports for the accepted endpoint statements. Additional source-definition modules and local identities are retained in Personal/. The audit does not claim proof of any unproved manuscript endpoint."
+}

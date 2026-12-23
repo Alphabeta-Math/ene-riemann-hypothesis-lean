@@ -1,0 +1,22 @@
+{
+  "id": "MaskEstimate",
+  "exactTypeSha256": "c750cce947920155ca2cc66df1a18af070f9ec372cc23d179d423dec4855bdcc",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "70d59930e422fd6df50d03bf88e896832a305814d4a5ed90b5222f5f188be4db"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "d812bec3216a4011c2a2f2813159058bf5659f53bafbd5df28ceea7b66dd1bcb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

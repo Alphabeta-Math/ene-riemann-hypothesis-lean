@@ -1,0 +1,22 @@
+{
+  "id": "BinarySplit",
+  "exactTypeSha256": "4c6b0dfed5ba072ea0071a52511b50fb38556f3973ad8686a17fc5b8236b78ed",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "63a658f2e25b22cdc0c59f5aee514768f64d0421af6bf7c722c151ec99c790d8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "59a35fde43acc59b3b60bd904cdc89142ef09f361f321429570376c93440170f"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "CancellationWithoutAuxiliarySplits",
+  "exactTypeSha256": "ac68b3dc3a988494bf047af4305bb7673600911ea47fbb45bd8341c736a1becd",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "be1f2136799018d7edb1671e34ea2542127f8909d40405b60d306dc4cdd8ada4"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "19f54de148e87582d001c3a1b90b3d7f154954f54c296d71aa5ea53d3c20191a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

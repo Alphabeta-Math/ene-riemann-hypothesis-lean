@@ -1,0 +1,22 @@
+{
+  "id": "MaximumOfTwoReadProfiles",
+  "exactTypeSha256": "73e000aef1aae86f67e2c10639ecc558974bc37a0750261a459ab05c75d36582",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "ae36f10d9c9fd0c45079b4f549329f0109df9a9ebc131569840a96893139ec8c"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4a1f47bbc462105543cebb3ee1650edbbb31e022145286d86cb4643195271c7a"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

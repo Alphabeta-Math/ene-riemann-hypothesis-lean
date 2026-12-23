@@ -1,0 +1,22 @@
+{
+  "id": "PressureAtTheFullSlope",
+  "exactTypeSha256": "acd0f055ec438532974c941b92515938245eb8157f40bf3794327debf89e4339",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "6088d41e824fe35d4c50ccab7d5362f7f96a8209e65e07b0f0dc874841c8e571"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "66eefbff929b711e93b92469e03e0b338e6900bf7ddb5e8039033f090ccae3f8"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

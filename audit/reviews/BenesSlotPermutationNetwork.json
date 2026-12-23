@@ -1,0 +1,22 @@
+{
+  "id": "BenesSlotPermutationNetwork",
+  "exactTypeSha256": "66d6717343102dd948d753991f72bfbf687e028a2821cc44f1952e5ca5af09f2",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "a54cfd21479c978e18c7093b37ae8be1835f64b2bcf777100079572c2b33e669"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "89f9cca1241a82105e2891debcb7cedaca4174029ff305219343cf5100855dbd"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

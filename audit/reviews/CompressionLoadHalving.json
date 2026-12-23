@@ -1,0 +1,22 @@
+{
+  "id": "CompressionLoadHalving",
+  "exactTypeSha256": "53e2a7d645ac5ae6e905942cd6ea25e0f4740a0fe284467d3bc4300bb6440c86",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "3e653f1b305ad4c8fe08ee9c2c534553e6c0cbe2cddef1286823b73e8d59e756"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "aa90c30e9f4ef232f4c959bf6683ed12971d96f1a105f8163577d6d648f312a1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

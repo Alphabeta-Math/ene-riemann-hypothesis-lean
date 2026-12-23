@@ -1,0 +1,22 @@
+{
+  "id": "EnePaperRiemannHypothesis",
+  "exactTypeSha256": "981063fd98d8350e81f989f222f1b60496eb85827f66fcee20bb57dac737af10",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "18ce54045ffa65a1080211f9bf98870e99cdb51eb8bf3622f612350ca49e6e93"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "24439d4852d1faa88085e3982daae82c66e00d6946f434b94f46849d8584a014"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

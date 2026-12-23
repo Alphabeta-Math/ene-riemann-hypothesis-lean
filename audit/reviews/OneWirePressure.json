@@ -1,0 +1,22 @@
+{
+  "id": "OneWirePressure",
+  "exactTypeSha256": "8d7fc73227468c231e70cc1e2bcdee149ca63f63e645e9d26a5ac4c7193c4d69",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "7db092c6cf786e2bbc05f602eaec90c5f9850cbd11adac440169bfe4fda8c746"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "ca8feb0bea13d58ac4b0cab43bc16f92f1efb4589067ef9427ece7223f2dc28d"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

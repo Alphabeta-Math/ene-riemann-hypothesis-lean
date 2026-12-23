@@ -1,0 +1,32 @@
+{
+  "id": "LabelledHeightInequality",
+  "exactTypeSha256": "753109c92f43249e83b5b62456f95e665a6ff2f3f3cf06d0fc446f97d7fc2e5d",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "56792c683d84f8798cb80597864c5f3381fcbc22f3d1d7923f394280ca73e119"
+    },
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "248a318ca4cb4f1f36cac6ed9e61ed4c886445a77b67364984e617dbf0a6cec8"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "00f944ce1229db027cdad019a2656c3f4d22857530af94bbe064fe57abc7b045"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f261f5fe31027cdf1d9184e13847d36544dec7528889b4697b99b4905468dccb"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

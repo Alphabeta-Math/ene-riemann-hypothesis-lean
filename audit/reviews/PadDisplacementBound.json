@@ -1,0 +1,22 @@
+{
+  "id": "PadDisplacementBound",
+  "exactTypeSha256": "ae82cc7fda2eb01fe9366fd90e7beb3464a1f0ff17915368c3a113c11c617b77",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "125d7d6407675a57a5350d2c735c3b0a9f30df486fbc50608fac0fb7a6b07915"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "4fed0f17855ffe06cad05c5c6b42e5cc5757c2e90838694d1813d703a22af5b1"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

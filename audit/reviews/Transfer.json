@@ -1,0 +1,22 @@
+{
+  "id": "Transfer",
+  "exactTypeSha256": "dfe5c0fdf7fb271d93b7ee5ddf1b4a0010f33c965d41f020998bb9ea730a012c",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "9e6bad717dfa020b83cabce0059eb7c94eb7049f04261eca673ce590b6bc59c6"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "f953c4e3cf83724be5e608340dedf09d96f1e2ca3c2f0086582f50ad904ced99"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}

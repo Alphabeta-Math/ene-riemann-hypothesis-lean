@@ -1,0 +1,22 @@
+{
+  "id": "SpectralMetricLimits",
+  "exactTypeSha256": "d0df07edf69619d72ffbbedf1d5448daec4397d9b4eb62457a31f8a72b13d0e8",
+  "nativeAccepted": true,
+  "matchingIndependentAcceptedRoles": [
+    "reviewer-1",
+    "reviewer-2"
+  ],
+  "matchedReceipts": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "31fd1baf6da2f61b96e6da99454c7aac383f6360bf2d53879682a263e935b8b1"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "6234dfb853345e212baa915743aff57133e365b0b15774eac215e51dedbd0fa6"
+    }
+  ],
+  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+}
