@@ -1,6 +1,6 @@
 {
   "id": "DirectSumsOnASubset",
-  "exactTypeSha256": "7c34523d78405161f2ea5919ced2ad96da536c3421b8da094397e3e9491f02ce",
+  "exactTypeSha256": "f4baae8b2f702e75ab7b7334528759bf26f2f2b7531ceac1ab76bf747434f33f",
   "nativeAccepted": true,
   "matchingIndependentAcceptedRoles": [
     "reviewer-1",
@@ -10,13 +10,13 @@
     {
       "role": "reviewer-1",
       "accept": true,
-      "receiptSha256": "4641029de2bb520f3105f272b5c7af3c5a566eca8f9d7430efea2029cf26cf0a"
+      "receiptSha256": "d6f67bfa3ef16012d3a9d2224f853462ae90fefdcb4400b2abe9c81949d2dddf"
     },
     {
       "role": "reviewer-2",
       "accept": true,
-      "receiptSha256": "a678b0796f52f0a97a7ab590b220f926637f971e2481c700e1842f2f9c4beb3f"
+      "receiptSha256": "d2453a3b3b0ef43ee610a3a9feb6e4ca391d5ce04c7d08d0b83a25f29bd72123"
     }
   ],
-  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+  "note": "Corrected exact type accepted by both fresh independent reviewers during Step 4; see corrections/DirectSumsOnASubset.json. No theorem proof credit."
 }

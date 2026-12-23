@@ -1,0 +1,22 @@
+{
+  "id": "DirectSumsOnASubset",
+  "originalCheckpoint": "54aff8ede85bec40decbe1a717e783bbf0dc2437",
+  "oldExactTypeSha256": "7c34523d78405161f2ea5919ced2ad96da536c3421b8da094397e3e9491f02ce",
+  "correctedExactTypeSha256": "f4baae8b2f702e75ab7b7334528759bf26f2f2b7531ceac1ab76bf747434f33f",
+  "checkedAt": "2026-12-23T19:17:48.728173+00:00",
+  "reason": "A Step 4 helper compiled a counterexample to the original Lean translation with the inclusion inequality reversed. The manuscript defines evaluation nonincreasing under local linear maps and its Lemma 4.3 proof uses the upper bound on embedded blocks. Corrected the direction of the coordinate inclusion inequality; all other mathematical text remained unchanged. This is a source-faithful Lean translation correction, not an English paper amendment.",
+  "counterexample": "For J with two legs, choose Q of a nonempty format d to be log of the product of its dimensions, independent of the tensor (bottom on the empty format). The old inequalities hold, as do product additivity, permutation invariance, ordinary-sum bound W=0 and diagonal width sigma=2. For dimensions (1,2) and (2,1) the direct sum has dimensions (3,3), so the asserted equality would be 3=2 sqrt(2). A local Lean formal counterexample was compiled with standard axioms only.",
+  "reviews": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "d6f67bfa3ef16012d3a9d2224f853462ae90fefdcb4400b2abe9c81949d2dddf"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "d2453a3b3b0ef43ee610a3a9feb6e4ca391d5ce04c7d08d0b83a25f29bd72123"
+    }
+  ],
+  "proofCredit": false
+}

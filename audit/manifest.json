@@ -320,8 +320,8 @@
     ]
   },
   "DirectSumsOnASubset": {
-    "typeSha256": "7c34523d78405161f2ea5919ced2ad96da536c3421b8da094397e3e9491f02ce",
-    "publicTranslationSha256": "40af6a2fee69cb766feef0b7240f52b253f6c050a6115f2064f0d6c4d6f45037",
+    "typeSha256": "f4baae8b2f702e75ab7b7334528759bf26f2f2b7531ceac1ab76bf747434f33f",
+    "publicTranslationSha256": "d68290f653bd07d13f2d53d1d2a052fd41d11bc81030a5ee196f8f19a5dca3d1",
     "matchedIndependentAcceptedRoles": [
       "reviewer-1",
       "reviewer-2"

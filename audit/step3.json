@@ -5835,5 +5835,13 @@
     "independentTranslations": true,
     "translationReviewRounds": 2
   },
-  "note": "A source-statement review is not a proof of the theorem. Full native state, artifacts and raw review logs remain local. This is a public projection."
+  "note": "A source-statement review is not a proof of the theorem. Full native state, artifacts and raw review logs remain local. This is a public projection. The subsequent reviewed Lean statement correction is recorded separately; the original Step 3 proof count and dispatch status are historical.",
+  "subsequentStatementCorrections": [
+    {
+      "id": "DirectSumsOnASubset",
+      "originalCheckpoint": "54aff8ede85bec40decbe1a717e783bbf0dc2437",
+      "correctedTypeSha256": "f4baae8b2f702e75ab7b7334528759bf26f2f2b7531ceac1ab76bf747434f33f",
+      "record": "corrections/DirectSumsOnASubset.json"
+    }
+  ]
 }
