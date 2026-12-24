@@ -1,6 +1,6 @@
 # Full dependency graph
 
-Every active planned endpoint and its immediate dependencies. [Exact proof suppliers and verification](proof-graph.json).
+Every active planned endpoint and its immediate dependencies. [Exact proof suppliers and verification](audit/proof-graph.json).
 
 ```mermaid
 graph TD
@@ -108,6 +108,7 @@ graph TD
   JointMotion["JointMotion"]
   SpectralIndexMotion --> JointMotion
   TensorMoveFoldAndCoincidence --> JointMotion
+  TapsAndProfiles --> JointMotion
   WittLiftOfEvaluations["WittLiftOfEvaluations"]
   WittProductAndGhostLaws --> WittLiftOfEvaluations
   Reduction["Reduction"]
@@ -159,6 +160,7 @@ graph TD
   TapsAndProfiles --> CommonTranslateBasisAndPressure
   TranslationOfIndependentVariables --> CommonTranslateBasisAndPressure
   WirePressureMeasure --> CommonTranslateBasisAndPressure
+  JointMotion --> CommonTranslateBasisAndPressure
   InsertingFormBasisWeight["InsertingFormBasisWeight"]
   TapsAndProfiles --> InsertingFormBasisWeight
   TranslationOfIndependentVariables --> InsertingFormBasisWeight

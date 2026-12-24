@@ -1,0 +1,25 @@
+{
+  "id": "TapsAndProfiles",
+  "classification": "translation elaboration-only, not a mathematical error",
+  "sourceLocator": "Lemma 6.2 (Taps and profiles), p.26, source §6.1–6.2",
+  "checkedAt": "2026-12-24T01:56:45.209147+00:00",
+  "oldExactTypeSha256": "bf0becad5482c24c77809e7c6cf6042e597cb544ad53cda639d4805aa4ba2b6f",
+  "correctedExactTypeSha256": "a2903d7f6e8ebc5af10578ae68d531f5c6ab8e8e6da0525b6f5e1d0bdbd2c15c",
+  "reason": "In the n-ary linear combination, the polynomial variable type of MvPolynomial.C (coeff j) was left implicit. Exact prior type isolated under import Mathlib fails with a stuck HMul instance because the first polynomial variable type remains metavariable. Both independent reviewers confirmed the original mathematical endpoint and checked elaboration of the corrected declaration. The only textual change is an explicit σ := Sum R M on C. No source mathematical claim changed.",
+  "diagnostic": "Original type fails isolated Lean elaboration; this is not a mathematical counterexample, since the expression did not elaborate as a theorem declaration.",
+  "reviews": [
+    {
+      "role": "reviewer-1",
+      "accept": true,
+      "receiptSha256": "0f67b044d128355adb40c1874f6841e5b0e8c7880f9004ae13e15c572e557d27"
+    },
+    {
+      "role": "reviewer-2",
+      "accept": true,
+      "receiptSha256": "dd7a651d97b846bfa1ebb0eef81c48ef36820d248c63b5755acf8b726470e97b"
+    }
+  ],
+  "proofCredit": true,
+  "correctedProofSha256": "4599d41dc0328f37a6a72c6fb6eeb3c3cb949e816e1e5bc4950fc56b3440f93b",
+  "proofReceiptSha256": "a21dafce2fb296e34fcf4376105980200b0474dfa8132a214c73dd14915786d9"
+}

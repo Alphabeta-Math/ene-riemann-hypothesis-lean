@@ -1,0 +1,126 @@
+{
+  "checkedAt": "2026-12-24T05:33:19.568033+00:00",
+  "lean": "leanprover/lean4:v4.38.0-rc2",
+  "mathlibRevision": "6174942a3eb82a0cae809731eeda21bf09eece8c",
+  "checks": [
+    {
+      "id": "PE-001",
+      "file": "audit/counterexamples/FanLogDomainCheck.lean",
+      "sha256": "2448184cc3b0673260a5f9621a40f3e254e3968c8e872cefd1487651cbe74966",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'zeroSignalHasNegativeLogWidth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'zeroSignalParametersGiveZeroQ' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'correctedParametersGiveQAtLeastFour' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "logSha256": "fa0f128bd66ce0c0dcc97cb8eefaca4564a7c975ace72fdd3668038399e468e0"
+    },
+    {
+      "id": "TE-001",
+      "file": "audit/counterexamples/DirectSumsTranslationCounterexample.lean",
+      "sha256": "d229a35e16284772f8c83c9fe3bd5ede5c211ae552f44d2f7e2a0b94efba2ace",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'DirectSumsCounterexample.not_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "logSha256": "bd56f9b3ea4dff2a21fa8aa3fa55503ff7ac7c74954d4c8b9621f1e445f7c82e"
+    },
+    {
+      "id": "PE-002",
+      "file": "audit/counterexamples/PrimeWeightSignCounterexample.lean",
+      "sha256": "d30c60e98f3596d9f43e536f13951cc25e24fa6a6b1ef617ac7c106aeb8a2abc",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'CFPError.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPError.compact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPError.sup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPError.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "logSha256": "1a23691c611029ddc516dccbae78f125071d67f24d5075c8b0cd3d7c21a9073b",
+      "scope": "Smooth compact-support counterexample to source intermediate inequality; not a full theorem refutation."
+    },
+    {
+      "id": "TE-002",
+      "file": "audit/counterexamples/SelectionTranslationCounterexample.lean",
+      "sha256": "f535820e5632d9b74f8516b3331c20b7dad6fa384dca5800c6bfc45c597ffab1",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'SelectionCounter.Fspec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelectionCounter.ext_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelectionCounter.original_false' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "nativeHelperReceiptSha256": "cd9d73683afa34de28306b5e2729a71375617f8fe95cbd00b0c08e00011f36d9",
+      "scope": "Exact reviewed Selection translation refuted. Native helper replay exit 0 and recorded audit; original log was consumed after native answer, so no raw log hash claimed."
+    },
+    {
+      "id": "TE-002-corroboration",
+      "file": "audit/counterexamples/SelectionSingletonCounterexample.lean",
+      "sha256": "bde03a5206d11ccf93a10934e9da3fdc903c7ef1f2c7fbdd8dee9534c3b1fb92",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'SelBad.Fspec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelBad.ext_val' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelBad.strict_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelBad.no_G' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SelBad.exact_refute' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "logSha256": "d013240e9a20ed56d5abe6cd0f264b1e29ee1e828fa6f60e686420fdccca34ce",
+      "scope": "Independent second witness of the same translation defect, not an additional source error."
+    },
+    {
+      "id": "PE-002-full",
+      "file": "audit/counterexamples/PrimeFormulaUniformRefute/FullRefute2.lean",
+      "sha256": "b3d5de04329b1b1149610952539146dc48e4712990a7d28ca7a7d01e486859f9",
+      "supportFile": "audit/counterexamples/PrimeFormulaUniformRefute/Base.lean",
+      "supportSha256": "5b0103424bd9b467fcbb29ee0ef72c96cda9b7819a4b2ded0732d860f34b24d8",
+      "compileExitCode": 0,
+      "axiomAudit": [
+        "'CPFAssembly.rapid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.zero_summable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.cut_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.sum_poles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.finite_contour' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.left_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.right_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.integral_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.actual_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFAssembly.all_power_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.W0_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.W0_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.W0_comp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.WM_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.WM_comp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.transform' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.mass_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.weighted_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.at_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.zero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.zero0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPEShift.error_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPLower.split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPLower.omitted_ge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CFPLower.no_fast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFUniformRefute.extract' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFUniformRefute.translation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFUniformRefute.force_prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFUniformRefute.impossible_tail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFUniformRefute.refute_from_checked_bridges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.htrans' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hpeak' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hprime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hM' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hS' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hPower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.hTail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CPFRefuteActual.not_original' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "logSha256": "5f9c9b34de2bba60b23e4c81d1df25e82f519cb7b3644e65739484b7dd5f438a",
+      "baseLogSha256": "760097027cdbc11670318302ec3bc55c2f152ada6caaacd99339b0e7643ea5a1",
+      "reviewedTypeSha256": "a274d19a1cf82f10843367c32a0e1326c6bb2e945688a23856f6dfb934dd00f9",
+      "identityCheck": "Literal CommonPrimeExplicitFormula type from accepted translation is exact prefix of CPFUniformRefute.Original definition body, independently compared byte for byte.",
+      "scope": "Actual unconditional refutation of reviewed uniform statement, not only intermediate bound. Uses checked local project proofs and Mathlib."
+    }
+  ],
+  "scope": "Replay of exact witness code; not proof credit for original paper results."
+}

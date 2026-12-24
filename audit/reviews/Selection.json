@@ -1,6 +1,6 @@
 {
   "id": "Selection",
-  "exactTypeSha256": "42d574e081d631dea2fe91e99c22ef63462234c7518f24f4f226c7bbc6394579",
+  "exactTypeSha256": "0cc94fcebc1d267b0a582d5a75a95d16c3ff3b86df66250e768642d8fc989093",
   "nativeAccepted": true,
   "matchingIndependentAcceptedRoles": [
     "reviewer-1",
@@ -10,13 +10,13 @@
     {
       "role": "reviewer-1",
       "accept": true,
-      "receiptSha256": "a02167e69e07ac4b5699165fe5642f9a93384feb997703083238c159fd3edb7d"
+      "receiptSha256": "d35ea78acf1ac249ffebc689d4090df52eb2bba62b5c0fb7e7018d21a6c4a18f"
     },
     {
       "role": "reviewer-2",
       "accept": true,
-      "receiptSha256": "c15705a8d0b8975074d71156afab6b8393b65abac185528f9296d2c88729a2c2"
+      "receiptSha256": "fdefaefc57999d09cc0db6db2e765dd1c662ad91b9b1b0fcb7aa951d3af0f58c"
     }
   ],
-  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+  "note": "Subsequently corrected exact statement independently accepted. See audit/corrections/Selection.json. Individual proof credit recorded separately in Step 4 checkpoint."
 }

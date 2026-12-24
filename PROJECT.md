@@ -28,11 +28,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: ZetaDefinition (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EnePaperRiemannHypothesis.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EnePaperRiemannHypothesis.json), [proof](Proofs/EnePaperRiemannHypothesis.lean), [compilation evidence](evidence/EnePaperRiemannHypothesis-compile.json).
 
 ## WittProductAndGhostLaws: The eñe product realizes big Witt multiplication
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -134,13 +134,13 @@ Immediate internal dependencies: EneRingOverArbitraryBase.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WittTransportCommRing, WittTransportRingEquiv (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/WittProductAndGhostLaws.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/WittProductAndGhostLaws.json), [proof](Proofs/WittProductAndGhostLaws.lean), [compilation evidence](evidence/WittProductAndGhostLaws-compile.json).
 
 ## MatrixDirectSumTensorProductAndGhostTrace: Matrix determinant series and trace ghosts
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -204,13 +204,13 @@ Immediate internal dependencies: WittProductAndGhostLaws.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MatrixBlockDeterminant, MatrixTraceKronecker, MatrixKroneckerProductCompatibility (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MatrixBlockDeterminant, MatrixTraceKronecker, MatrixKroneckerProductCompatibility, MDDetMap, MDDetOne, MDDetBlock, MDDetPowerMapC, MDDetPowerMapX, MDDetTangent, MDMapDet, MDEpsSquareZero, MDResolventAdjugate, MDResolventCoeffShift, MDResolventTraceNeg, MDTensorKroneckerOne, MDTensorKroneckerMul, MDTensorKroneckerTrace, MDTensorMapDet (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MatrixDirectSumTensorProductAndGhostTrace.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MatrixDirectSumTensorProductAndGhostTrace.json), [proof](Proofs/MatrixDirectSumTensorProductAndGhostTrace.lean), [compilation evidence](evidence/MatrixDirectSumTensorProductAndGhostTrace-compile.json).
 
 ## CarryInvisibleToGhosts: What reduction retains
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -281,13 +281,13 @@ Immediate internal dependencies: DigitIdempotentSummand.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PowerSeriesDerivativePower (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PowerSeriesDerivativePower, CarryExpandCoeff (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CarryInvisibleToGhosts.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CarryInvisibleToGhosts.json), [proof](Proofs/CarryInvisibleToGhosts.lean), [compilation evidence](evidence/CarryInvisibleToGhosts-compile.json).
 
 ## LargestBasisWeightFromGhosts: Largest weight of a finite list of bases
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -328,13 +328,13 @@ Immediate internal dependencies: WittProductAndGhostLaws.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: LBWsingle, LBWsumLength, LBWlog, LBWlimit, LBWsqueeze (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LargestBasisWeightFromGhosts.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LargestBasisWeightFromGhosts.json), [proof](Proofs/LargestBasisWeightFromGhosts.lean), [compilation evidence](evidence/LargestBasisWeightFromGhosts-compile.json).
 
 ## UniformGhostDistanceBound: One test for a neighborhood
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -374,13 +374,13 @@ Immediate internal dependencies: WittProductAndGhostLaws.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: UGDexpPow, UGDexpOrder, UGDlogOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/UniformGhostDistanceBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/UniformGhostDistanceBound.json), [proof](Proofs/UniformGhostDistanceBound.lean), [compilation evidence](evidence/UniformGhostDistanceBound-compile.json).
 
 ## EneRingOverArbitraryBase: Witt’s multiplication law and the eñe ring over arbitrary rings
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -498,13 +498,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PowerSeriesUnitInverse, PowerSeriesDerivative (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PowerSeriesUnitInverse, PowerSeriesDerivative, EneEulerMulXPow, EneEulerMultiplicationC, EneEulerCoeffZero, EneEulerMapCoeff, EneEulerMapC, EneEulerMapX, EnePairCoeffMul, EnePairCoeffShift, EnePairCoeffMap, EnePairDerivativeMonomial, EnePairDerivativeCoeff, EneInverseMulUnit, EneDerivativeCoefficient, EneDerivativeLeibniz, EnePolynomialEvaluation, EnePowerSeriesCoefficientMap, EneRatGhostExpDerivative, EneRatGhostSubstDerivative, EneRatGhostSubstConst, EneRatGhostDerivativeCoeff, EneRatGhostUnitDerivativeInv, EneRatGhostCoeffShift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EneRingOverArbitraryBase.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EneRingOverArbitraryBase.json), [proof](Proofs/EneRingOverArbitraryBase.lean), [compilation evidence](evidence/EneRingOverArbitraryBase-compile.json).
 
 ## ArtinHasseEneProjector: Integral Artin–Hasse idempotent
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -575,13 +575,13 @@ Immediate internal dependencies: EneRingOverArbitraryBase.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: AHFactorBinomialAdd, AHFactorBinomialNat, AHFactorSubstMul, AHFactorSubstCoeff, AHFactorConstSubst, AHFactorRatLinear, AHOrdComplDivisor, AHOrdComplSelfPow, AHMobiusZeta, AHZetaDivisors, AHIntegralBinomialRing, AHIntegralMapChoose, AHIntegralMapSubst, AHIntegralNormCoprime, AHProjectorReductionHom (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ArtinHasseEneProjector.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ArtinHasseEneProjector.json), [proof](Proofs/ArtinHasseEneProjector.lean), [compilation evidence](evidence/ArtinHasseEneProjector-compile.json).
 
 ## SlopeFiltration: The slope filtration
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -682,13 +682,13 @@ Immediate internal dependencies: EneRingOverArbitraryBase.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: LegendreFactorial, RationalValuationMul, RationalValuationAdd (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: LegendreFactorial, RationalValuationMul, RationalValuationAdd, SlopePadicAdd, SlopePadicMul, SlopePadicNeg, SlopePolyCoeffMul, SlopePolyCoeffC, SlopePolySupport, SlopeERealLeDiv, SlopeInverseCoeff, SlopeExpandCoeffMul, SlopeExpandCoeffZero, SlopeQuotientEquality, SlopeExpCoeffSubstPow, SlopeExpRescaleSubst, SlopeExpFactorialStrict, SlopeExpFactorialPow, SlopeExpValRatInv, SlopeExpValRatNat, SlopeGaussNormMul, SlopeGaussNormNonzero, SlopeGaussNormNonneg, SlopeGaussNormC, SlopeGaussPadicMul, SlopeGaussPadicAdd, SlopeGaussAttains, SlopeGaussCoeffBound, SlopeGaussNonzero, SlopeGaussMul, SlopeUnivarEvalMonomial, SlopeUnivarEmbedMonomial, SlopeUnivarCoeffMonomial, SlopeBridgePiAlgebraMap, SlopeBridgeMvPolynomialC (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SlopeFiltration.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SlopeFiltration.json), [proof](Proofs/SlopeFiltration.lean), [compilation evidence](evidence/SlopeFiltration-compile.json).
 
 ## TwoCorrectionGhosts: Theorem 2.1 (Two correction ghosts)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -795,13 +795,13 @@ Immediate internal dependencies: WittProductAndGhostLaws, ArtinHasseEneProjector
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TCGNormIntegral, TCGRatValuation, TCGPadicKernel, TCGPadicNormDiv, TCGCharPSum, TCGRenameCoeff, TCGRenameNonzero, TCGPAdicValuationRat, TCGNormValNonneg, TCGAHSubstComp, TCGAHRescale, TCGPrimePowerInverseVal, TCGIdentityMapSubst, TCGIdentitySubstComposition, TCGIdentityRescaleSubst, TCGIdentityNatPowerInjective (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TwoCorrectionGhosts.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TwoCorrectionGhosts.json), [proof](Proofs/TwoCorrectionGhosts.lean), [compilation evidence](evidence/TwoCorrectionGhosts-compile.json).
 
 ## OptimalSlopeAndLeastLogarithmicDegree: Proposition 2.2 (Optimal slope and least logarithmic degree)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -924,13 +924,13 @@ Immediate internal dependencies: ArtinHasseEneProjector, SlopeFiltration, TwoCor
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: mathlib-PowerSeries.coeff_map, mathlib-PowerSeries.mul_invOfUnit, mathlib-EReal.exists_between_coe_real, mathlib-Polynomial.C_mul_X_pow_eq_monomial, mathlib-Polynomial.coeff_monomial, SharpUpperSubCompose, SharpUpperSubRescale, SharpUpperSubPower, SharpUpperRealBetween, SharpUpperCancel, PowerSeries.map_exp, PowerSeries.map_subst, PowerSeries.subst_comp_subst_apply, PowerSeries.logOf_exp, one_le_multiplicity_of_dvd, SharpDegree1, SharpDegree2, SharpDegree3, SharpDegree4, SharpDegree5 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OptimalSlopeAndLeastLogarithmicDegree.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OptimalSlopeAndLeastLogarithmicDegree.json), [proof](Proofs/OptimalSlopeAndLeastLogarithmicDegree.lean), [compilation evidence](evidence/OptimalSlopeAndLeastLogarithmicDegree-compile.json).
 
 ## DigitIdempotentSummand: Proposition 2.3 (Digit idempotent and the residue ring)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1024,13 +1024,13 @@ Immediate internal dependencies: EneRingOverArbitraryBase, ArtinHasseEneProjecto
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PowerSeriesFrobenius, PowerSeriesExpansion, ZModFrobeniusIdentity (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PowerSeriesFrobenius, PowerSeriesExpansion, ZModFrobeniusIdentity, mathlib-Ideal.Quotient.mk_eq_mk_iff_sub_mem, mathlib-Ideal.Quotient.mk_out, mathlib-Ideal.Quotient.mk_surjective, mathlib-Equiv.ofBijective, mathlib-Equiv.commRing, mathlib-Equiv.ringEquiv, DISCardFiniteField, DISCardInjectiveCard, DISCardPi, DISCardTruncCoeff, PowerSeries.map_iterateFrobenius_expand, PowerSeries.coeff_expand_mul, PowerSeries.coeff_expand, ZMod.frobenius_zmod, PowerSeries.coeff_one_mul, ZMod.intCast_zmod_eq_zero_iff_dvd, ZMod.intCast_eq_intCast_iff_dvd_sub, DISCastHom, DISRingEquiv, DISExpandMul, DISExpandCoeff, DISFrob, DISFrobZmod, DISTruncCoeff (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DigitIdempotentSummand.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DigitIdempotentSummand.json), [proof](Proofs/DigitIdempotentSummand.lean), [compilation evidence](evidence/DigitIdempotentSummand-compile.json).
 
 ## DigitSummandCoefficientDetermination: Determination of a truncated fixed series by its typical coefficients
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1086,13 +1086,13 @@ Immediate internal dependencies: EneRingOverArbitraryBase, ArtinHasseEneProjecto
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PowerSeriesUnitInverse (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PowerSeriesUnitInverse, DSCDDerivativeCoeff, DSCDMapCoeff, DSCDMapVariable, DSCDLeadingCoeffCX, DSCDCoeffTrunc, DSCDQ1, DSCDQ2, DSCDQ3, DSCDQ4, DSCDQ5 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DigitSummandCoefficientDetermination.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DigitSummandCoefficientDetermination.json), [proof](Proofs/DigitSummandCoefficientDetermination.lean), [compilation evidence](evidence/DigitSummandCoefficientDetermination-compile.json).
 
 ## ZetaContinuationAndFunctionalEquation: Zeta continuation, functional equation and zeros of the completed function
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1180,13 +1180,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ZetaDefinition, ZetaHolomorphicAwayFromOne, ZetaCompletedRelation, ZetaCompletedEntire, ZetaCompletedPoleTerms, ZetaCompletedSymmetry, ZetaResidueAtOne, ZetaValueAtZero, ZetaEulerProduct, ZetaLineNonvanishing, ZetaGammaFactorNonvanishing (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ZetaDefinition, ZetaHolomorphicAwayFromOne, ZetaCompletedRelation, ZetaCompletedEntire, ZetaCompletedPoleTerms, ZetaCompletedSymmetry, ZetaResidueAtOne, ZetaValueAtZero, ZetaEulerProduct, ZetaLineNonvanishing, ZetaGammaFactorNonvanishing, ZetaVonMangoldtConvergence, ZetaVonMangoldtLogDerivative, ZetaUniquePrimePowerSum, ZetaPrimePowerEquiv, ZetaReciprocalGammaDifferentiability, ZetaOrderMeromorphicFactorization, ZetaOrderAnalyticMultiplication, ZetaNonvanishingRight, ZetaAnalyticAway, ZetaSummandNormSummable, ZetaSummandTsum, ZetaGaussianExpSummable (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ZetaContinuationAndFunctionalEquation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ZetaContinuationAndFunctionalEquation.json), [proof](Proofs/ZetaContinuationAndFunctionalEquation.lean), [compilation evidence](evidence/ZetaContinuationAndFunctionalEquation-compile.json).
 
 ## ZetaContourBounds: Bounds for contour shifts
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1277,13 +1277,13 @@ Immediate internal dependencies: ZetaContinuationAndFunctionalEquation.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: JensenZeroCount (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: JensenZeroCount, ContourJensenDivisorBound, ContourExtendedCanonicalDecomp, ContourCanonicalTrailingCoeff, ContourHolomorphicLogLift, ContourBorelCaratheodory, ContourSchwarzDerivative, ContourMaximumModulus, FiniteIntervalUnionBound, ContourGammaZeroSet, ContourGammaDigamma, ContourGammaIntegral, ContourGammaDifferentiable, ContourGammaNonvanishing, ContourGammaLogDerivComp, DigammaIntegerShift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ZetaContourBounds.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ZetaContourBounds.json), [proof](Proofs/ZetaContourBounds.lean), [compilation evidence](evidence/ZetaContourBounds-compile.json).
 
 ## PrimeWeightFirstGhost: First-ghost representation of the prime series
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1369,11 +1369,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PrimeWeightFirstGhost.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PrimeWeightFirstGhost.json), [proof](Proofs/PrimeWeightFirstGhost.lean), [compilation evidence](evidence/PrimeWeightFirstGhost-compile.json).
 
 ## PrimeDirichletSeriesContinuation: Proposition 3.1 (Meromorphic continuation and poles of the prime series)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1440,13 +1440,13 @@ Immediate internal dependencies: ZetaContinuationAndFunctionalEquation, PrimeWei
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ZetaLogDerivativeDirichletSeries, VonMangoldtPrimePowerSupport, MeromorphicLocalFactorization (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ZetaLogDerivativeDirichletSeries, VonMangoldtPrimePowerSupport, MeromorphicLocalFactorization, mathlib-Complex.norm_cpow_eq_rpow_re_of_pos, mathlib-Real.rpow_le_rpow_of_nonpos, mathlib-Real.log_le_sub_one_of_pos, mathlib-Real.log_rpow, mathlib-Real.summable_nat_rpow, mathlib-Complex.differentiableOn_tsum_of_summable_norm, mathlib-Differentiable.const_cpow, mathlib-DifferentiableOn.analyticAt, PDCSplitCpowNatMul, PDCSplitCpowNeg, PDCSplitNormCpow, PDCSplitRpowLtOne, PDCSplitGeom, PDCSplitFiberSummable, AnalyticOnNhd.analyticOrderAt_ne_top_of_isPreconnected, meromorphicOrderAt_eq_int_iff, AnalyticAt.meromorphicOrderAt_eq, logDeriv_congr_nhdsNE, logDeriv_fun_zpow, logDeriv_mul, meromorphicAt_comp_add_const_iff_meromorphicAt, riemannZeta_ne_zero_of_one_lt_re, isConnected_compl_singleton_of_one_lt_rank, PDCCauchy, PDCOrder, PDCOrderNonneg, PDCMeroCongr, PDCAnalyticBall, PDCWithinBall, PDCCircleCongr (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PrimeDirichletSeriesContinuation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PrimeDirichletSeriesContinuation.json), [proof](Proofs/PrimeDirichletSeriesContinuation.lean), [compilation evidence](evidence/PrimeDirichletSeriesContinuation-compile.json).
 
 ## CommonPrimeExplicitFormula: One contour for both prime estimates
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1473,9 +1473,38 @@ $\Xi$. As in [OAI], (3.8), first include every prime power $p^k$ with weight $(\
 
 No Alphabeta Math source recorded.
 
+### Owner-approved English statement
+
+Let $W$ be smooth and compactly supported, or an bounded interval indicator
+convolved with a Gaussian. Write
+$\widehat W(z)=\int_{\mathbb{R}}W(v)e^{zv}\,\mathrm{d} v$ and fix $0<\alpha<1/2$.
+For $t\ge0$,
+\begin{equation}\tag{3.4}
+ \begin{aligned}
+ \sum_p\frac{\log p}p W(\log p-t)
+ &=\widehat W(0)-\sum_\rho m_\rho\widehat W(\rho-1)e^{(\rho-1)t}\\
+ &\quad+O\left(e^{-3t/2}M(W)+e^{-\alpha t}R(-\alpha)
+                          \sup_v e^{-\alpha v}|W(v)|\right),\\
+ M(W)&=\int_\mathbb{R}(1+|y|)^{A_0}|\widehat W(-3/2+iy)|\,\,\mathrm{d} y .
+ \end{aligned}
+\end{equation}
+Here $A_0$ is a fixed polynomial growth exponent from
+Section 3.1, and $\rho$ runs over distinct zeros of
+$\Xi$. As in [OAI], (3.8), first include every prime power $p^k$ with weight $(\log p)/p^k$.
+
+PE-002, original article §3.2 “One contour for both prime estimates”, p. 10, equation (3.4), paper.tex lines 723–749, especially 746–749 (https://hexagonmath.org/pdf/2612.02867v1#page=10). Exact sole mathematical amendment: in the supremum of the second error term replace exp(+αv) by exp(−αv). Preserve the original uniform big-O constant scope, fixed A₀, α range, weight admissibility, t≥0, prime and zero sums, multiplicities, transform, M(W), R(−α) and every other term. The printed pointwise omitted-power bound likewise derives its factor exp(−αt)p^(αk)=exp(αv) at v=log(p^k)−t from a supremum with the wrong sign; division by exp(+αv) instead produces exp(−αv). The corrected negative-weight supremum yields exactly the printed multiplicative factor and the same R(−α). No change to R or error-rate factors.
+
+Two genuine native Lean proof builds of the original exact endpoint are recorded in this context. First, Proofs/CommonPrimeExplicitFormula.lean:2091:2, htail type mismatch: the actual checked aggregate estimate CFPPower.omitted bounds the omitted prime powers by exp(−αt) R(−α) sSup(CFPPower.weightedValues W α), with weightedValues = range(exp(−αv)‖W(v)‖); the original exact goal instead requires CPFUniformRefute.S α W = sSup(range(exp(+αv)‖W(v)‖)). Second, at :2096:2, hdiv type mismatch from independent direct pointwise source approach: original positive supremum gives ‖W(v)‖≤S(α,W)/exp(αv), not exp(−αt)exp(α log(p^(j+2))) S(α,W) as required by the printed bound. Every genuine contour, summability, regularity and literal endpoint packaging premise in these attempts had checked helpers; these failures are specifically genuine sign obstructions, not the mathematical evidence alone.
+
+Concrete admissible witness, checked in audit/counterexamples/PrimeWeightSignCounterexample.lean, with α=1/4,p=2,k=2,t=log 4+1: take the Mathlib smooth compact bump B centered at −1 with inner radius 1, outer radius 2, and W(v)=exp(−v/4)B(v). Then sup exp(αv)|W(v)|=1 and the printed omitted-power inequality requires exp(1/4)≤exp(−1/4), false. More importantly the whole original uniform formula, not merely its intermediate printed inequality, has been unconditionally refuted in Lean. See PAPER_ERRORS.md PE-002; audit/counterexamples/PrimeFormulaUniformRefute/FullRefute2.lean (theorem CPFRefuteActual.not_original : ¬ CPFUniformRefute.Original), its Base.lean pinned support, and audit/counterexamples/checks.json for exact statement identity and successful compile/axiom audits. Original is byte-identical to the currently accepted Lean endpoint. Standard axioms only [propext, Classical.choice, Quot.sound]; no admitted proof. FullRefute2.lean SHA256 b3d5de04329b1b1149610952539146dc48e4712990a7d28ca7a7d01e486859f9, Base.lean SHA256 5b0103424bd9b467fcbb29ee0ef72c96cda9b7819a4b2ded0732d860f34b24d8; successful full replay log SHA256 5f9c9b34de2bba60b23e4c81d1df25e82f519cb7b3644e65739484b7dd5f438a. For a fixed nonnegative smooth compact bump W₀ equal to one at zero let W_M(v)=W₀(v+M) and t=s+M. The prime and zero sums and exp(−3t/2)M(W_M) are invariant, while the wrongly signed weighted term behaves as exp(−2αM) and tends to zero. Uniformity in W and t then forces an O(exp(−3s/2)) prime-only discrepancy. The actually checked all-prime-power contour formula has that same error rate without the omitted tail. At s=k log 2, k≥2, the nonnegative omitted 2^k term alone is at least log(2)·2^(−k), contradicting O(2^(−3k/2)). This refutes the exact reviewed uniform assertion, not a W-dependent interpretation (which would fail the downstream variable-weight application), and is not a disproof of RH.
+
+Ian explicitly approved this exact sign-only repair on December 24, 2026 at 16:34 AEDT; preserve original source and failed build evidence, use the standalone native owner-amendment gate, then require independent Step 3 reviewers and actual Step 4 proof of the revised endpoint. This is an owner-proposed correction, not a published author erratum. This proposal contains no amended Lean translation or proof.
+
+Owner decision (f8717bbde90c7f2b4b279805954c8bec7fbcae9c5fffdaad279414dc593b41b1). Owner Ian explicitly approved the exact sign-only weighted-supremum repair on December 24, 2026 at 16:34 AEDT, replying yes to the stated change exp(+αv)|W(v)|→exp(−αv)|W(v)|. The native proposal is verified to be byte-identical original English except this one sign. Genuine native diagnostics and full formal refutation recorded in PE-002.
+
 ### Lean statement
 
-Translation source: article. Original article § 3.2, p. 10, equation (3.4), LaTeX label eq:commonprime. The exponent A₀ is fixed before α and W. For each 0 < α < 1/2 the error constant is uniform over admissible W and all t ≥ 0, as used in § 3.3 for Gaussian weights that vary with X. [Original article](https://hexagonmath.org/pdf/2612.02867v1#page=10) The specified defect-report URL redirected to Hexagon sign-in. Any correction to equation (3.4) remains unverified. [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects) Owner request 2612.02867v1 directs preservation of the original article endpoints, identifies no known separate Alphabeta item, and limits reuse of existing Lean proofs to pinned Mathlib. [Owner request](https://hexagonmath.org/2612.02867v1) [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
+Translation source: owner-amendment. f8717bbde90c7f2b4b279805954c8bec7fbcae9c5fffdaad279414dc593b41b1 [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
 
 ```lean
 theorem CommonPrimeExplicitFormula : let B : _root_.Real → _root_.Real := fun u =>
@@ -1524,7 +1553,7 @@ let R : _root_.Real → _root_.Real := fun z => _root_.tsum (rTerm z)
           let M : _root_.Real :=
             _root_.MeasureTheory.integral _root_.MeasureTheory.MeasureSpace.volume mIntegrand
           let weightedValues := _root_.Set.range
-            (fun v : _root_.Real => _root_.Real.exp (α * v) * ‖W v‖)
+            (fun v : _root_.Real => _root_.Real.exp (-α * v) * ‖W v‖)
           (∀ z : _root_.Complex, _root_.MeasureTheory.Integrable
             (transformIntegrand z) _root_.MeasureTheory.MeasureSpace.volume) ∧
           _root_.MeasureTheory.Integrable mIntegrand _root_.MeasureTheory.MeasureSpace.volume ∧
@@ -1548,9 +1577,9 @@ Immediate internal dependencies: ZetaContinuationAndFunctionalEquation, ZetaCont
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ZetaTrivialZeros, MellinInversion, VonMangoldtAbsoluteConvergence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ZetaTrivialZeros, MellinInversion, VonMangoldtAbsoluteConvergence, mathlib-mellinInv_mellin_eq, mathlib-MeasureTheory.integral_comp_exp, mathlib-MeasureTheory.integrable_comp_exp, mathlib-MeasureTheory.integral_mul_deriv_eq_deriv_mul_of_integrable, mathlib-hasDerivAt_integral_of_dominated_loc_of_deriv_le, mathlib-ProbabilityTheory.complexMGF_id_gaussianReal, mathlib-MeasureTheory.integrable_prod_iff, mathlib-MeasureTheory.integral_integral_swap, mathlib-MeasureTheory.continuous_of_dominated, mathlib-integrable_inv_one_add_sq, mathlib-Real.pow_div_factorial_le_exp, CPFZerosRight, CPFZerosTriv, CPFZerosRealSummable, CPFZerosPSeries, CPFZerosNormBound, Complex.integral_boundary_rect_eq_zero_of_differentiableOn, HasDerivAt.clog_real, Complex.arg_neg_eq_arg_sub_pi_of_im_pos, Complex.arg_neg_eq_arg_add_pi_of_im_neg, intervalIntegral.integral_eq_sub_of_hasDerivAt, intervalIntegral_tendsto_integral, intervalIntegral.norm_integral_le_of_norm_le_const, MeasureTheory.norm_integral_le_of_norm_le, AnalyticAt.dslope, CPFSumProd, CPFIntegralSum, CPFPowerReal, CPFComplexPower, CPFBumpSmooth (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CommonPrimeExplicitFormula.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CommonPrimeExplicitFormula.json), [proof](Proofs/CommonPrimeExplicitFormula.lean), [compilation evidence](evidence/CommonPrimeExplicitFormula-compile.json).
 
 ## PrimeExcess: Lemma 3.2 (Prime excess, cf. [OAI], Lemma 3.3)
 
@@ -1659,11 +1688,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PrimeExcess.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PrimeExcess.json), [proof](Proofs/PrimeExcess.lean), [compilation evidence](evidence/PrimeExcess-compile.json).
 
 ## NonrealZerosInOpenStrip: Nonreality of zeros in the open strip
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1690,7 +1719,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/NonrealZerosInOpenStrip.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/NonrealZerosInOpenStrip.json), [proof](Proofs/NonrealZerosInOpenStrip.lean), [compilation evidence](evidence/NonrealZerosInOpenStrip-compile.json).
 
 ## ZetaNonvanishingOnOne: Nonvanishing on the line of real part one
 
@@ -1727,7 +1756,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: ZetaLineNonvanishing (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ZetaNonvanishingOnOne.json), [proof](Proofs/ZetaNonvanishingOnOne.lean), local compiler receipt (not published).
+Files: [reviewed translation](translations/ZetaNonvanishingOnOne.json), [proof](Proofs/ZetaNonvanishingOnOne.lean), [compilation evidence](evidence/ZetaNonvanishingOnOne-compile.json).
 
 ## FixedWeightPrimeEstimates: Fixed weights and fixed-scale prime sums
 
@@ -1829,7 +1858,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FixedWeightPrimeEstimates.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FixedWeightPrimeEstimates.json), [proof](Proofs/FixedWeightPrimeEstimates.lean), [compilation evidence](evidence/FixedWeightPrimeEstimates-compile.json).
 
 ## RiemannHypothesisBoundOnPrimeExcess: Size of the excess under RH
 
@@ -1965,11 +1994,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RiemannHypothesisBoundOnPrimeExcess.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RiemannHypothesisBoundOnPrimeExcess.json), [proof](Proofs/RiemannHypothesisBoundOnPrimeExcess.lean), [compilation evidence](evidence/RiemannHypothesisBoundOnPrimeExcess-compile.json).
 
 ## SpectralCompactnessAndFlattenings: Compactness and nonemptiness of the spectrum
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2042,11 +2071,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: CompactProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SpectralCompactnessAndFlattenings.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SpectralCompactnessAndFlattenings.json), [proof](Proofs/SpectralCompactnessAndFlattenings.lean), [compilation evidence](evidence/SpectralCompactnessAndFlattenings-compile.json).
 
 ## Separation: Lemma 4.1 (Separation)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2159,13 +2188,13 @@ Immediate internal dependencies: SpectralCompactnessAndFlattenings.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CompactExtremePoint (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Separation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Separation.json), [proof](Proofs/Separation.lean), [compilation evidence](evidence/Separation-compile.json).
 
 ## StrictComparison: Lemma 4.2 (Strict comparison)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2259,11 +2288,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/StrictComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/StrictComparison.json), [proof](Proofs/StrictComparison.lean), [compilation evidence](evidence/StrictComparison-compile.json).
 
 ## DirectSumsOnASubset: Lemma 4.3 (Direct sums on a subset)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2282,7 +2311,9 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Versioned article, Lemma 4.3 (sp:binomial), p. 15, https://hexagonmath.org/pdf/2612.02867v1#page=15. The endpoint uses the nonempty subset diagonal defined immediately before the lemma and the direct-sum formula (4.1) from §4.1. The designated defect-report URL, https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects, redirected to the Hexagon access page. The report contents and any correction specific to this lemma could not be verified. The owner identifies the original versioned article in request https://hexagonmath.org/2612.02867v1 and records no separate portal endpoint. [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
+Translation source: article. Versioned article, Lemma 4.3 (sp:binomial), p. 15, https://hexagonmath.org/pdf/2612.02867v1#page=15. The endpoint uses the nonempty subset diagonal defined immediately before the lemma and the direct-sum formula (4.1) from §4.1. The designated defect-report URL, https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects, redirected to the Hexagon access page. The report contents and any correction specific to this lemma could not be verified. The owner identifies the original versioned article in request https://hexagonmath.org/2612.02867v1 and records no separate portal endpoint.
+
+Step 4 faithful translation correction: Correct only the direction of the zero-extension inclusion monotonicity. The source introduces evaluation as nonincreasing under local linear maps (paper.tex lines 965–977, preceding §4.1), and Lemma 4.3 explicitly says monotone under coordinate inclusions, projections and permutations. Both are local linear maps, so both output ≤ input, with equality on inclusion by projection left inverse. The proof lines 1111–1115 uses projection lower bound and addition of embedded blocks upper bound, which requires that equality. The prior translation made inclusion input ≤ output, rendering both inequalities identical in direction and hence permitting Q based only on dimensions. Helper 3 formally refuted the byte-exact prior endpoint, at universes 0, via Q(d,X)=log(∏d_j) (⊥ if any dimension zero), on Fin 2, B=univ, a=(1,2), b=(2,1), nonzero tensors constant 1, W=0, σ=2; proposed equality reduces to 3=2√2. Exact checked counterexample: evidence/agent-work/proof-helper-3-8e98b706-adf8-4c82-8f5d-49a8e071f6e7/Counterexample.lean. Independently fetched actual cited OpenAI inspiration Price/Defs.lean at revision 25d68c071b4859f800ddbe07a3d51f37830104d2, blob a626b6a3b82fd36b311228d1ad9aeb48b78b5acc, lines 47–51 FlexPrice.mono_kernel states output ≤ input; Apache-2.0 lean/LICENSE blob 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64. Used only for corroborating strategy and convention, not as imported or assumed proof. No English change or other Lean changes; exact corrected type independently elaborated using shared slot, #print axioms only propext, Classical.choice, Quot.sound. Source remains article. Request two fresh independent Step 3 reviewers before proof authoring resumes. [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
 
 ```lean
 theorem DirectSumsOnASubset : ∀ (K : Type*) [Field K] (J : Type*) [Fintype J] [DecidableEq J],
@@ -2309,7 +2340,7 @@ theorem DirectSumsOnASubset : ∀ (K : Type*) [Field K] (J : Type*) [Fintype J] 
     (∀ (a b : J → Nat) (X : Tensor a) (Y : Tensor b),
       Q (productFormat a b) (tensorProduct X Y) = Q a X + Q b Y) →
     (∀ (a b : J → Nat) (e : (j : J) → Fin (a j) ↪ Fin (b j)),
-      (∀ X : Tensor a, Q a X ≤ Q b (coordinateInclusion (fun j => e j) X)) ∧
+      (∀ X : Tensor a, Q b (coordinateInclusion (fun j => e j) X) ≤ Q a X) ∧
       (∀ Y : Tensor b, Q a (fun i => Y (fun j => e j (i j))) ≤ Q b Y)) →
     (∀ (a b : J → Nat) (e : (j : J) → Fin (a j) ≃ Fin (b j)) (Y : Tensor b),
       Q a (fun i => Y (fun j => e j (i j))) = Q b Y) →
@@ -2344,11 +2375,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DirectSumsOnASubset.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DirectSumsOnASubset.json), [proof](Proofs/DirectSumsOnASubset.lean), [compilation evidence](evidence/DirectSumsOnASubset-compile.json).
 
 ## SpectralSubsetWidths: Lemma 4.4 (Spectral subset widths and the induced pseudometric)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2458,13 +2489,13 @@ Immediate internal dependencies: DirectSumsOnASubset.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SWDiagSingleSum, SWDiagSubsetSum, SWDiagMapSum, SWDiagZeroProduct, SWDiagEquivFin, SWDiagMixedRadix, WidthRealLogRpow, WidthRealRpowDefPos, WidthNNRealMulRpow, WidthNNRealRpowLe, SWTreeFinProdEquiv, SWTreeConnectedWalk, SWTreeEdgeMembership, SWTreeLogMultiplication, SWAnalyticLogPow, SWAnalyticLogComparison, SWAnalyticFloorLe, SWAnalyticFloorUpper, SWAnalyticArchimedean, SWAnalyticRealPower, SWAnalyticDiam, SWAnalyticPseudoMetric (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SpectralSubsetWidths.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SpectralSubsetWidths.json), [proof](Proofs/SpectralSubsetWidths.lean), [compilation evidence](evidence/SpectralSubsetWidths-compile.json).
 
 ## EneExactValueAndDistanceTest: One eñe product for exact values and equal distances
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2596,13 +2627,13 @@ Immediate internal dependencies: WittProductAndGhostLaws, UniformGhostDistanceBo
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: EVDLogPow, EVDLogExp, EVDLogDiv, EVDSqrtRpow, EVDExpMulRpow, EVDRescaleX, EVDLogProduct, EVDAssemblyRealLogPow, EVDAssemblyRealLogMul, EVDAssemblyRealLogDiv, EVDAssemblyRealExpLog (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EneExactValueAndDistanceTest.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EneExactValueAndDistanceTest.json), [proof](Proofs/EneExactValueAndDistanceTest.lean), [compilation evidence](evidence/EneExactValueAndDistanceTest-compile.json).
 
 ## Selection: Lemma 4.5 (Selection)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2641,7 +2672,8 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Original article, Lemma 4.5 (lem:mselect), pp. 16–17, including equation (4.5), with the finite tensor and pointwise spectral topology conventions of §§4.2–4.3. Lists allow repetitions and empty products. The full-spectrum criterion uses one constant C for every positive tensor power. The coefficient field in the simultaneous exact-value conclusion ranges over subfields, including the top subfield representing the ambient field. [Versioned article](https://hexagonmath.org/pdf/2612.02867v1#page=16) The designated defect-report URL redirected to Hexagon sign-in. The report was inaccessible, and no correction for Lemma 4.5 was available. [Designated defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects) Owner request hexagon:2612.02867v1 specifies the original article and limits reusable Lean proofs to pinned mathlib. The type elaborated with Lean v4.38.0-rc2 and mathlib 6174942a3eb82a0cae809731eeda21bf09eece8c. [Owner request](https://hexagonmath.org/2612.02867v1) [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
+Translation source: article. Original article, Lemma 4.5 (lem:mselect), pp. 16–17, including equation (4.5), with the finite tensor and pointwise spectral topology conventions of §§4.2–4.3. Lists allow repetitions and empty products. The full-spectrum criterion uses one constant C for every positive tensor power. The coefficient field in the simultaneous exact-value conclusion ranges over subfields, including the top subfield representing the ambient field. [Versioned article](https://hexagonmath.org/pdf/2612.02867v1#page=16) The designated defect-report URL redirected to Hexagon sign-in. The report was inaccessible, and no correction for Lemma 4.5 was available. [Designated defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects) Owner request hexagon:2612.02867v1 specifies the original article and limits reusable Lean proofs to pinned mathlib. The type elaborated with Lean v4.38.0-rc2 and mathlib 6174942a3eb82a0cae809731eeda21bf09eece8c. [Owner request](https://hexagonmath.org/2612.02867v1)
+TE-002 independent correction: TE-002: source-faithful translation correction (not an amendment to the English endpoint). Lemma 4.5, source paper.tex lines 1187–1240, explicitly says “Here H/w is a log spectral point on B.” It specifies the kind of prescribed H for the preceding simultaneous equation (4.5), as confirmed by its proof: b/a≥0 tends to H(X)/(w log 2), and the absolute-trick expression evaluated at H tends to zero. These require normalized spectral laws of H, including nonnegative values, tensor-power additivity, and subset direct-sum logarithmic rule. They do not follow from arbitrary numerical bounds. The source applications also prescribe known old log spectral values, e.g. paper.tex lines 1259–1264 field extension, 3825–3838 old spectral-space midpoint insertion, and 4435–4458 single-page values. The prior Lean translation instead asserted existence of a normalized spectral G as a generated conclusion even when widthF=0. This has been formally refuted twice with standard axioms (audit/counterexamples/SelectionTranslationCounterexample.lean and SelectionSingletonCounterexample.lean). In the latter actual Q, J=Fin 2, B singleton, F rank spectral, H(unit)=1, w=1/log 2, every allowed tensor has F=1 so strict comparison is vacuous, yet the claimed generated G would satisfy log G(unit)=log 2 although G(unit)=1. Preserve the complete original statement and all premises, quantifier order, tensor definitions, bounds, strict-comparison alternatives, test selection, and exact scale equation. Move ONLY the existing existential G expressing the article’s normalized log-spectral H/w into an implication premise immediately before the scale conclusion. This is the article’s stated ambient hypothesis, not a new source amendment. Candidate type elaborated as SelectionCorrection : Prop under pinned Mathlib/Lean, shared-slot TypeCheck.lean typecheck2.log EXIT=0 and standard axioms only; no proof attempted or supplied. Obtain two fresh independent Step 3 reviews before proving it. [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
 
 ```lean
 theorem Selection : ∀ (k : Type*) (J : Type*) [_root_.Field k] [_root_.Fintype J],
@@ -2754,25 +2786,25 @@ theorem Selection : ∀ (k : Type*) (J : Type*) [_root_.Field k] [_root_.Fintype
           (∀ X : Tensor ↥S ↥B, nonzero ↥S ↥B X →
             let e := (tensorClass k J (extendTensor B S X), H (tensorClass ↥S ↥B X))
             e ∈ upper ∧ e ∈ lower) →
-          (∀ X : Tensor ↥S ↥B, nonzero ↥S ↥B X →
-            logValue F (extendTensor B S X) = widthF * H (tensorClass ↥S ↥B X) / w) ∧
           (∃ G : _root_.Quot (equivalent ↥S ↥B) → _root_.NNReal, isSpectral ↥S ↥B G ∧
             ∀ X : Tensor ↥S ↥B, nonzero ↥S ↥B X →
               _root_.Real.log (G (tensorClass ↥S ↥B X) : _root_.Real) =
-                H (tensorClass ↥S ↥B X) / w)
+                H (tensorClass ↥S ↥B X) / w) →
+          (∀ X : Tensor ↥S ↥B, nonzero ↥S ↥B X →
+            logValue F (extendTensor B S X) = widthF * H (tensorClass ↥S ↥B X) / w)
 ```
 
 Immediate internal dependencies: StrictComparison, EneExactValueAndDistanceTest.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: Nat.abs_sub_floor_le, IsCompact.exists_isMinOn, IsCompact.exists_isMaxOn, exists_nat_gt, SelectionFloorLe, SelectionFloorLt, SelectionLogPositive, SelectionCompactFIP, SelectionContinuousLog, SelectionClosedOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Selection.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Selection.json), [proof](Proofs/Selection.lean), [compilation evidence](evidence/Selection-compile.json).
 
 ## FieldChangeAndClosure: Lemma 4.6 (Field change and closure)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2843,13 +2875,13 @@ Immediate internal dependencies: Selection.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: FCAFunctional, FCATuple, FCASumProd, FCASumEquiv, FCACardPi, FCAEquivFin, FCB_exp_limit, FCB_fieldRange, FCB_log_inj, field-closure-0, field-closure-1, field-closure-2, field-closure-3, field-closure-4, field-closure-5, FCD_zero_empty, FCD_zero_top, FCD_exp_limit (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FieldChangeAndClosure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FieldChangeAndClosure.json), [proof](Proofs/FieldChangeAndClosure.lean), [compilation evidence](evidence/FieldChangeAndClosure-compile.json).
 
 ## SpectralIndexMotion: Spectral bound on moving indices
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3008,13 +3040,13 @@ Immediate internal dependencies: DirectSumsOnASubset, SpectralSubsetWidths, EneE
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SIMGroupingPiCard, SIMGroupingEquivFin, SIMGroupingSiteBijective, SIMGroupingImage, SIMQuotientSurj, SIMQuotientDist, SIMQuotientExpLog, SIMScaled1, SIMScaled2, SIMScaled3, SIMTransferSumSingle, SIMTransferProdOne, SIMTransferProdZero, SIMTransferFinProd, SIMTransferFinEquiv, SIMQuotientFiniteSum, SIMQuotientFiniteProduct, SIMQuotientDiameter, SIMPlacement1 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SpectralIndexMotion.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SpectralIndexMotion.json), [proof](Proofs/SpectralIndexMotion.lean), [compilation evidence](evidence/SpectralIndexMotion-compile.json).
 
 ## SpectralMetricLimits: Lemma 4.7 (Completions and pointed metric ultralimits)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3186,7 +3218,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SpectralMetricLimits.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SpectralMetricLimits.json), [proof](Proofs/SpectralMetricLimits.lean), [compilation evidence](evidence/SpectralMetricLimits-compile.json).
 
 ## FinitePrimeComparison: Theorem 4.8 (Finite-prime comparison)
 
@@ -3357,11 +3389,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FinitePrimeComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FinitePrimeComparison.json), [proof](Proofs/FinitePrimeComparison.lean), [compilation evidence](evidence/FinitePrimeComparison-compile.json).
 
 ## TensorMoveFoldAndCoincidence: Motion, folding and coincidence for the evaluations
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3533,13 +3565,13 @@ Immediate internal dependencies: SpectralSubsetWidths, SpectralIndexMotion.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TMFFoldExp, TMFFoldLogExp, TMFFoldLogMul, TMFFoldDistrib, tmf-coinc-0, tmf-coinc-1, tmf-coinc-2, tmf-coinc-3, tmf-coinc-4 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TensorMoveFoldAndCoincidence.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TensorMoveFoldAndCoincidence.json), [proof](Proofs/TensorMoveFoldAndCoincidence.lean), [compilation evidence](evidence/TensorMoveFoldAndCoincidence-compile.json).
 
 ## JointMotion: Lemma 4.9 (Joint convexity and translation invariance)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3670,17 +3702,17 @@ theorem JointMotion : ∀ (k : Type*) [_root_.Field k],
     jointMotion Q)
 ```
 
-Immediate internal dependencies: SpectralIndexMotion, TensorMoveFoldAndCoincidence.
+Immediate internal dependencies: SpectralIndexMotion, TensorMoveFoldAndCoincidence, TapsAndProfiles.
 
 Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/JointMotion.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/JointMotion.json), [proof](Proofs/JointMotion.lean), [compilation evidence](evidence/JointMotion-compile.json).
 
 ## WittLiftOfEvaluations: Proposition 4.10 (Witt lift of tensor evaluations)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3842,9 +3874,9 @@ Immediate internal dependencies: WittProductAndGhostLaws.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WLEWidthSupUpper, WLEWidthSupLower, WLEWidthSupWitness, WLEWidthIntegralScalar, WLEWidthDivDiv, WLETransportFinProd, WLEScalar1, WLEScalar2, WLEScalar3, WLEScalar4, WLEScalar5 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/WittLiftOfEvaluations.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/WittLiftOfEvaluations.json), [proof](Proofs/WittLiftOfEvaluations.lean), [compilation evidence](evidence/WittLiftOfEvaluations-compile.json).
 
 ## Reduction: Lemma 4.11 (Reduction)
 
@@ -3999,7 +4031,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Reduction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Reduction.json), [proof](Proofs/Reduction.lean), [compilation evidence](evidence/Reduction-compile.json).
 
 ## AdmissibleLocalSupremumBound: Lemma 4.12 (Admissible local suprema and the integer height bound)
 
@@ -4146,7 +4178,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/AdmissibleLocalSupremumBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/AdmissibleLocalSupremumBound.json), [proof](Proofs/AdmissibleLocalSupremumBound.lean), [compilation evidence](evidence/AdmissibleLocalSupremumBound-compile.json).
 
 ## TwoPoints: Example 4.13 (Two points)
 
@@ -4344,7 +4376,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TwoPoints.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TwoPoints.json), [proof](Proofs/TwoPoints.lean), [compilation evidence](evidence/TwoPoints-compile.json).
 
 ## WittAdelicComparison: Eñe form of the adelic comparison
 
@@ -4553,7 +4585,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/WittAdelicComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/WittAdelicComparison.json), [proof](Proofs/WittAdelicComparison.lean), [compilation evidence](evidence/WittAdelicComparison-compile.json).
 
 ## Reveal: Lemma 4.14 (Reveal)
 
@@ -4759,7 +4791,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Reveal.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Reveal.json), [proof](Proofs/Reveal.lean), [compilation evidence](evidence/Reveal-compile.json).
 
 ## RevealCorollaries: Copying within a polytope and submodularity
 
@@ -4939,7 +4971,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RevealCorollaries.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RevealCorollaries.json), [proof](Proofs/RevealCorollaries.lean), [compilation evidence](evidence/RevealCorollaries-compile.json).
 
 ## FirstGhostSummandForMultiplicity: First-ghost embedding of the test algebra
 
@@ -5045,7 +5077,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FirstGhostSummandForMultiplicity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FirstGhostSummandForMultiplicity.json), [proof](Proofs/FirstGhostSummandForMultiplicity.lean), [compilation evidence](evidence/FirstGhostSummandForMultiplicity-compile.json).
 
 ## HowAProductAccumulatesTags: Example 5.1 (How a product accumulates tags)
 
@@ -5138,7 +5170,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HowAProductAccumulatesTags.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HowAProductAccumulatesTags.json), [proof](Proofs/HowAProductAccumulatesTags.lean), [compilation evidence](evidence/HowAProductAccumulatesTags-compile.json).
 
 ## CountingTagsAlongAPath: Lemma 5.2 (Counting tags along a path)
 
@@ -5298,7 +5330,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CountingTagsAlongAPath.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CountingTagsAlongAPath.json), [proof](Proofs/CountingTagsAlongAPath.lean), [compilation evidence](evidence/CountingTagsAlongAPath-compile.json).
 
 ## TagOriginIdempotentCounterexample: Idempotent counterexample to additive tags at the origin
 
@@ -5392,11 +5424,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TagOriginIdempotentCounterexample.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TagOriginIdempotentCounterexample.json), [proof](Proofs/TagOriginIdempotentCounterexample.lean), [compilation evidence](evidence/TagOriginIdempotentCounterexample-compile.json).
 
 ## SectorPressureRepetitionAndAdditivity: Single-sector rates and additivity of pressures
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5668,13 +5700,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SectBlockFinProdUnivAdd, SectBlockFinSumUnivAdd, SectBlockIndexEquivFin, SectBlockProductEquiv, SectBlockMonomialMul, SectBlockCoeffSame, SectBlockCoeffDifferent, SectBlockConstantCoeff, SectorSubsampleSingle, SectorSubsampleProductZero, SectorSubsampleImageFinite, SectorSubsampleBlockEquiv, SectorSeparateCoordinate, SectNumericLimsupUpper, SectNumericLiminfLimsup, SectNumericLiminfMono, SectNumericConvergentLiminf, SectNumericNatCastTendsto, SectNumericInverseTendsto, SectNumericSqueeze, SectNumericERealFinite, SectNumericExpOrderIso, SectNumericDivStrictMono, SectNumericOrderIsoSup, SectNumericExpPower, SectMonomialLeft, SectMonomialRight, SectMonomialUnique, SectERealAddLower, SectERealAddUpper, SectLimsupBound, SectLimsupFrequent, SectLiminfEventually, SectLimsupFrequently (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SectorPressureRepetitionAndAdditivity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SectorPressureRepetitionAndAdditivity.json), [proof](Proofs/SectorPressureRepetitionAndAdditivity.lean), [compilation evidence](evidence/SectorPressureRepetitionAndAdditivity-compile.json).
 
 ## SectorComparison: Lemma 6.1 (Sector comparison)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5945,13 +5977,13 @@ Immediate internal dependencies: SectorPressureRepetitionAndAdditivity.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SectCompFoldSupCompare, SectCompFoldIntegralNonnegative, SectCompFoldSupportContinuous, SectCompFoldSupportIntegrable, SectCompFoldProdZero, SectCompFoldSumSubset, SectCompFoldSumPair, SectorNormSupAttained, SectorNormPositive, SectorNormLogProd, SectorNormZeroProduct, SectCompCMax, SectCompCExpMono, SectCompCExpOrder, SectCompCExpBot, SectCompCPositiveDiv, SectCompCBottomDiv, SectCompCFinite, SectCompCOfRealMul, SectorCompLimsupAdd, SectorCompLimsupMono, SectorCompLimsupLimit, SectorCompERealCoe, SectorCompRealDivision (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SectorComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SectorComparison.json), [proof](Proofs/SectorComparison.lean), [compilation evidence](evidence/SectorComparison-compile.json).
 
 ## TapsAndProfiles: Lemma 6.2 (Taps and profiles)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5988,7 +6020,9 @@ Translation source: article. The endpoint is Lemma 6.2 (Taps and profiles), with
 
 The designated defect report redirects to Hexagon sign-in. Any entry or correction for Lemma 6.2 remains inaccessible. The locally archived LaTeX was checked against the published endpoint. [Designated defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects)
 
-The source notes on spectral widths, metric quotients, and movement in §4.3 were checked against the archived article. They concern spectral spaces and do not change this lemma's domain of geometric and finite-place evaluations. Owner request hexagon:2612.02867v1 permits verified, attributed consultation of OpenAI Lean sources and restricts imported proof suppliers to pinned Mathlib and independently checked project-local results. No OpenAI Lean files were consulted or adapted for this endpoint. [Spectral spaces](https://hexagonmath.org/pdf/2612.02867v1#page=18) [Owner request hexagon:2612.02867v1](https://hexagonmath.org/2612.02867v1) [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
+The source notes on spectral widths, metric quotients, and movement in §4.3 were checked against the archived article. They concern spectral spaces and do not change this lemma's domain of geometric and finite-place evaluations. Owner request hexagon:2612.02867v1 permits verified, attributed consultation of OpenAI Lean sources and restricts imported proof suppliers to pinned Mathlib and independently checked project-local results. No OpenAI Lean files were consulted or adapted for this endpoint. [Spectral spaces](https://hexagonmath.org/pdf/2612.02867v1#page=18) [Owner request hexagon:2612.02867v1](https://hexagonmath.org/2612.02867v1)
+
+Lean-only elaboration repair: supply the existing polynomial variable type Sum R M explicitly to the constant-polynomial constructor C in the tapAvailable linear combination. No mathematical change to the Church closure, integrality premise or original source endpoint. [Defect report](https://hexagonmath.org/2612.02867v1/prerequisite-omissions-and-potential-defects).
 
 ```lean
 theorem TapsAndProfiles : let Point := _root_.Real × _root_.Real
@@ -6158,7 +6192,7 @@ let finiteSomewhere (c : Point → _root_.EReal) : Prop :=
         (∀ (n : _root_.Nat) (a : Pair) (coeff : _root_.Fin n → K) (signals : _root_.Fin n → Signal),
           (∀ j, integral (coeff j) ∧ available a (signals j)) →
           available a (fun l => _root_.Finset.sum _root_.Finset.univ (fun j =>
-            _root_.MvPolynomial.C (coeff j) * signals j l))) →
+            _root_.MvPolynomial.C (σ := _root_.Sum R M) (coeff j) * signals j l))) →
         (∀ (x : Point) (b c : _root_.Real) u v,
           available (x, b) u → available (x, c) v →
           available (x, b + c) (fun l => u l * v l)) →
@@ -6206,13 +6240,13 @@ Immediate internal dependencies: SectorComparison.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TapProfileEventuallyAll, TapProfileOpenNe, TapProfileMetricEventual, TapProfileSupClosure, TapProfileFiniteRange, TapProfileFiniteMax, TapProfileContSup, TapProfileEnum, TapConvFiniteExistsMax, TapConvFiniteExistsMin, TapConvERealCoe, TapSectorMonomial, TapSectorXPower, TapSectorScalar, TapSectorBlockSum, TapPressure1, TapPressure2, TapPressure3, TapPressure4, TapPressure5, mathlib-Continuous.finset_sup'_apply, mathlib-intervalIntegral.integral_mono_on, mathlib-Fin.consEquiv, mathlib-Equiv.ofUnique, mathlib-EReal.coe_nsmul, mathlib-EReal.coe_add, mathlib-EReal.coe_le_coe_iff, mathlib-Finset.prod_ne_zero_iff, TapMotionJensenMapSum, TapProfileFinishFiniteInfContinuous, TapProfileFinishFiniteInfEnum, TapProfileFinishMaxAttain, TapAvailability1, TapAvailability2, TapAvailability3, TapRowProductZero, TapRowProductProdMul, TapRowProductSingle, TapRowProductSumSingle, TapRowProductCoeMul, TapMinusWireSigma, TapMinusWireFiber, TapWireCost1, TapWireCost2, TapWireCost3, TapIndexProdEquiv, TapIndexSumEquiv, TapIndexPiCongr, TapIndexPiCongrApply, TapIndexAppend, TapIndexErase, TapIndexOption, TapIndexDivMonotone, TapLinearProdSum, TapLinearSubtypeSum, TapLinearSubtypeUniv, TapJointConvexity1, TapJointConvexity2, TapJointConvexity3, TapOptimizerFloorLe, TapOptimizerFloorAdd, TapOptimizerExpNat, TapOptimizerChooseSymm, TapOptimizerLogMono, TapOptimizerLogDiv, TapOptimizerSqueeze, TapLinearFull1, TapLinearFull2 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TapsAndProfiles.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TapsAndProfiles.json), [proof](Proofs/TapsAndProfiles.lean), [compilation evidence](evidence/TapsAndProfiles-compile.json).
 
 ## TranslationOfIndependentVariables: Lemma 6.3 (Translation of independent variables)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6432,11 +6466,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TranslationOfIndependentVariables.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TranslationOfIndependentVariables.json), [proof](Proofs/TranslationOfIndependentVariables.lean), [compilation evidence](evidence/TranslationOfIndependentVariables-compile.json).
 
 ## OneWirePressure: Optimized pressure of a single wire
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6518,13 +6552,13 @@ Immediate internal dependencies: TapsAndProfiles.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: mathlib-PowerSeries.coeff_prod, mathlib-Finset.mem_finsuppAntidiag, mathlib-Finsupp.equivFunOnFinite, mathlib-PowerSeries.mk_one_mul_one_sub_eq_one, mathlib-PowerSeries.mk_one_pow_eq_mk_choose_add, mathlib-PowerSeries.coeff_X_pow, mathlib-Fintype.card_coe, mathlib-Finset.prod_eq_zero, OWWeightsProdSum, OWWeightsProdPow, OWWeightsGeom, OWWeightsFiberCard, OWWeightsMax, hasSum_geometric_of_lt_one, Filter.Tendsto.limsup_eq, continuous_coe_real_ereal, Fintype.card_pos, OWLogSeries, OWLimsupLe, OWLimsupConstant (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OneWirePressure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OneWirePressure.json), [proof](Proofs/OneWirePressure.lean), [compilation evidence](evidence/OneWirePressure-compile.json).
 
 ## WirePressureMeasure: The measure from one wire
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6713,9 +6747,9 @@ Immediate internal dependencies: OneWirePressure.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WPMAWeightedGeom, WPMAHyperbolic, WPMASinhEquiv, WPMAMono, WPMAAnti, WPMAMeasDeriv, WPMAMeasIntegral, WPMAImproperIntegrable, WPMAImproperIntegral, WPMADominated, WPMAArcCos, WPMB_abel_jacobian, WPMB_tonelli, WPMB_iso_vol, WPMB_complex_prod, WPMB_ftc_tail, WPMB_ftc_stop, WPMB_ftc_stop_val, WPMB_exp_decay, wpm-unique-0, wpm-unique-1, wpm-unique-2, wpm-unique-3, wpm-unique-4, wpm-unique-5, wpm-unique-6, wpm-unique-7, WPMD_derivative_dilate, WPMD_derivative_const, WPMD_Ioi_scale, WPMD_haar_scale, WPMD_restrict_map, WPMD_lintegral_limit, WPMD_polar_jacobian, WPMD_prod_density, WPMD_exp_lower (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/WirePressureMeasure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/WirePressureMeasure.json), [proof](Proofs/WirePressureMeasure.lean), [compilation evidence](evidence/WirePressureMeasure-compile.json).
 
 ## SymmetricAlgebraPressure: Theorem 6.4 (Symmetric algebra pressure)
 
@@ -6987,7 +7021,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: SymmetricAlgebraMonomialBasis (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SymmetricAlgebraPressure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SymmetricAlgebraPressure.json), [proof](Proofs/SymmetricAlgebraPressure.lean), [compilation evidence](evidence/SymmetricAlgebraPressure-compile.json).
 
 ## CommonTranslateBasisAndPressure: Adding a common translate
 
@@ -7187,17 +7221,17 @@ theorem CommonTranslateBasisAndPressure : ∀ (K : Type*) [_root_.Field K],
         ((r + (h : _root_.Real) * wirePressure : _root_.Real) : _root_.EReal))
 ```
 
-Immediate internal dependencies: TapsAndProfiles, TranslationOfIndependentVariables, WirePressureMeasure.
+Immediate internal dependencies: TapsAndProfiles, TranslationOfIndependentVariables, WirePressureMeasure, JointMotion.
 
 Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CommonTranslateBasisAndPressure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CommonTranslateBasisAndPressure.json), [proof](Proofs/CommonTranslateBasisAndPressure.lean), [compilation evidence](evidence/CommonTranslateBasisAndPressure-compile.json).
 
 ## InsertingFormBasisWeight: Inserting a form in an optimal basis
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -7266,9 +7300,9 @@ Immediate internal dependencies: TapsAndProfiles, TranslationOfIndependentVariab
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: IFBA_Maximum, IFBA_Minimum, IFBA_Bounded, IFBA_BoundedBelow, IFBA_Coordinate, IFBA_LinearIndependentEquiv, IFBA_SpanEq, IFB_mem_span_support, IFB_support_subset, IFB_exchange, IFB_indep_insert, IFB_lift_image, IFBThreshold0, IFBThreshold1, IFBThreshold2, IFBThreshold3, IFBThreshold4, IFBThreshold5, IFBD_indep_erase (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/InsertingFormBasisWeight.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/InsertingFormBasisWeight.json), [proof](Proofs/InsertingFormBasisWeight.lean), [compilation evidence](evidence/InsertingFormBasisWeight-compile.json).
 
 ## MaskEstimate: Theorem 6.5 (Mask estimate)
 
@@ -7586,7 +7620,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MaskEstimate.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MaskEstimate.json), [proof](Proofs/MaskEstimate.lean), [compilation evidence](evidence/MaskEstimate-compile.json).
 
 ## MaskBasisSeriesQuotient: The quotient of basis series for masks
 
@@ -7847,7 +7881,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MaskBasisSeriesQuotient.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MaskBasisSeriesQuotient.json), [proof](Proofs/MaskBasisSeriesQuotient.lean), [compilation evidence](evidence/MaskBasisSeriesQuotient-compile.json).
 
 ## Envelopes: Lemma 6.6 (Envelopes)
 
@@ -8176,7 +8210,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Envelopes.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Envelopes.json), [proof](Proofs/Envelopes.lean), [compilation evidence](evidence/Envelopes-compile.json).
 
 ## APrimeFieldRead: Lemma 6.7 (A prime-field read)
 
@@ -8502,7 +8536,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: PrimeFieldPolynomialFrobenius (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/APrimeFieldRead.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/APrimeFieldRead.json), [proof](Proofs/APrimeFieldRead.lean), [compilation evidence](evidence/APrimeFieldRead-compile.json).
 
 ## PressureAtTheFullSlope: Theorem 7.1 (Pressure at the full slope)
 
@@ -9041,7 +9075,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PressureAtTheFullSlope.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PressureAtTheFullSlope.json), [proof](Proofs/PressureAtTheFullSlope.lean), [compilation evidence](evidence/PressureAtTheFullSlope-compile.json).
 
 ## MarkedRowExchange: One row exchange
 
@@ -9487,7 +9521,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MarkedRowExchange.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MarkedRowExchange.json), [proof](Proofs/MarkedRowExchange.lean), [compilation evidence](evidence/MarkedRowExchange-compile.json).
 
 ## PairedRowsPressure: Paired rows
 
@@ -9752,7 +9786,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PairedRowsPressure.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PairedRowsPressure.json), [proof](Proofs/PairedRowsPressure.lean), [compilation evidence](evidence/PairedRowsPressure-compile.json).
 
 ## ArbitraryMaskEnvelopeComparison: Envelopes of arbitrary masks
 
@@ -10159,7 +10193,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ArbitraryMaskEnvelopeComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ArbitraryMaskEnvelopeComparison.json), [proof](Proofs/ArbitraryMaskEnvelopeComparison.lean), [compilation evidence](evidence/ArbitraryMaskEnvelopeComparison-compile.json).
 
 ## Transfer: Theorem 8.1 (Transfer)
 
@@ -10419,7 +10453,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Transfer.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Transfer.json), [proof](Proofs/Transfer.lean), [compilation evidence](evidence/Transfer-compile.json).
 
 ## SimultaneousTransfer: Transfer for several requests
 
@@ -10659,7 +10693,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimultaneousTransfer.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimultaneousTransfer.json), [proof](Proofs/SimultaneousTransfer.lean), [compilation evidence](evidence/SimultaneousTransfer-compile.json).
 
 ## SensorActivationHeight: One dilation at infinity and the sensor height bound
 
@@ -10907,7 +10941,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SensorActivationHeight.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SensorActivationHeight.json), [proof](Proofs/SensorActivationHeight.lean), [compilation evidence](evidence/SensorActivationHeight-compile.json).
 
 ## ActivationOnAnInterval: Proposition 9.1 (Activation on an interval)
 
@@ -11422,7 +11456,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ActivationOnAnInterval.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ActivationOnAnInterval.json), [proof](Proofs/ActivationOnAnInterval.lean), [compilation evidence](evidence/ActivationOnAnInterval-compile.json).
 
 ## EligibleCoordinateCertificate: Transferring the test at eligible coordinates
 
@@ -11812,7 +11846,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EligibleCoordinateCertificate.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EligibleCoordinateCertificate.json), [proof](Proofs/EligibleCoordinateCertificate.lean), [compilation evidence](evidence/EligibleCoordinateCertificate-compile.json).
 
 ## ArithmeticUpperBound: The arithmetic upper bound for every admissible family
 
@@ -12245,7 +12279,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ArithmeticUpperBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ArithmeticUpperBound.json), [proof](Proofs/ArithmeticUpperBound.lean), [compilation evidence](evidence/ArithmeticUpperBound-compile.json).
 
 ## SharingFormula: Lemma 10.1 (Sharing formula)
 
@@ -12538,7 +12572,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SharingFormula.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SharingFormula.json), [proof](Proofs/SharingFormula.lean), [compilation evidence](evidence/SharingFormula-compile.json).
 
 ## FreeOperationsOnFiniteReads: Free operations on known values
 
@@ -12840,11 +12874,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FreeOperationsOnFiniteReads.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FreeOperationsOnFiniteReads.json), [proof](Proofs/FreeOperationsOnFiniteReads.lean), [compilation evidence](evidence/FreeOperationsOnFiniteReads-compile.json).
 
 ## DigitMomentBasis: Lemma 10.2 (Additive encoding and the coefficient moment basis)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -12910,9 +12944,9 @@ Immediate internal dependencies: DigitIdempotentSummand.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: VandermondeDeterminantNonzero (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: VandermondeDeterminantNonzero, DMBZModLift, DMBFrobeniusExpand, DMBCoeffRescale, DMBCoeffPow, DMBFrobeniusInj, DMBFrobeniusSum, DMBZModDigit, DMBBasisIndependent, DMBTruncCoeff, Matrix.eq_zero_of_forall_index_sum_mul_pow_eq_zero, Fin.snocEquiv, basisOfLinearIndependentOfCardEqFinrank', DMBFieldCard (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DigitMomentBasis.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DigitMomentBasis.json), [proof](Proofs/DigitMomentBasis.lean), [compilation evidence](evidence/DigitMomentBasis-compile.json).
 
 ## LinearFormMarginalCost: Proposition 10.3 (Marginal cost of adjoining integer linear forms)
 
@@ -13180,7 +13214,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LinearFormMarginalCost.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LinearFormMarginalCost.json), [proof](Proofs/LinearFormMarginalCost.lean), [compilation evidence](evidence/LinearFormMarginalCost-compile.json).
 
 ## MaximumOfTwoReadProfiles: Combining two profiles
 
@@ -13456,11 +13490,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MaximumOfTwoReadProfiles.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MaximumOfTwoReadProfiles.json), [proof](Proofs/MaximumOfTwoReadProfiles.lean), [compilation evidence](evidence/MaximumOfTwoReadProfiles-compile.json).
 
 ## PolynomialFirstTruncationAndFrobenius: Polynomial signals in the first truncation
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -13573,9 +13607,9 @@ Immediate internal dependencies: EneRingOverArbitraryBase.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PrimeFieldPolynomialFrobenius (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PrimeFieldPolynomialFrobenius, PFTExpCoeff, PFTSubstCoeff, PFTSubstConst, PFTRatNum, PFTRatDen, PFTPrimeFactorial, PFTNatCastZModZero, PFTTruncCoeff, PFTRescaleCoeff, PFTZModValCast, PFTEvalRingHom, PFTConstRingHom, PFTFrobCharPrime, PFTFrobAddPower, PFTFrobZModFixed, PFTFrobVariableCoeff, PFTFrobTruncProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PolynomialFirstTruncationAndFrobenius.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PolynomialFirstTruncationAndFrobenius.json), [proof](Proofs/PolynomialFirstTruncationAndFrobenius.lean), [compilation evidence](evidence/PolynomialFirstTruncationAndFrobenius-compile.json).
 
 ## ProbeComparisons: Theorem 11.1 (Probe comparisons)
 
@@ -13921,7 +13955,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ProbeComparisons.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ProbeComparisons.json), [proof](Proofs/ProbeComparisons.lean), [compilation evidence](evidence/ProbeComparisons-compile.json).
 
 ## RealizationOfDerivedDepths: Realizing a depth proof
 
@@ -14289,7 +14323,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RealizationOfDerivedDepths.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RealizationOfDerivedDepths.json), [proof](Proofs/RealizationOfDerivedDepths.lean), [compilation evidence](evidence/RealizationOfDerivedDepths-compile.json).
 
 ## CopyRecoveryFromShell: Recovering copies from a shell without a deficit
 
@@ -14645,7 +14679,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CopyRecoveryFromShell.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CopyRecoveryFromShell.json), [proof](Proofs/CopyRecoveryFromShell.lean), [compilation evidence](evidence/CopyRecoveryFromShell-compile.json).
 
 ## ExactCostForOneIndependentLabel: Proposition 11.2 (Exact cost for one independent label)
 
@@ -14974,7 +15008,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ExactCostForOneIndependentLabel.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ExactCostForOneIndependentLabel.json), [proof](Proofs/ExactCostForOneIndependentLabel.lean), [compilation evidence](evidence/ExactCostForOneIndependentLabel-compile.json).
 
 ## MirrorBound: Theorem 12.1 (Mirror bound)
 
@@ -15204,11 +15238,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MirrorBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MirrorBound.json), [proof](Proofs/MirrorBound.lean), [compilation evidence](evidence/MirrorBound-compile.json).
 
 ## MidpointInsertionCriterion: A midpoint criterion
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15344,11 +15378,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MidpointInsertionCriterion.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MidpointInsertionCriterion.json), [proof](Proofs/MidpointInsertionCriterion.lean), [compilation evidence](evidence/MidpointInsertionCriterion-compile.json).
 
 ## MidpointPowerRestriction: Eliminating the new party
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15436,9 +15470,9 @@ Immediate internal dependencies: MidpointInsertionCriterion.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MPRA_ProductFin, MPRA_SumFin, MPRA_FinCons, MPRB_snoc, MPRB_bool, MPRB_prod, MPRKernel0, MPRKernel1, MPRD_sumCompl, MPRD_subtype, MPRD_emb, MPRD_sum, MPRD_pi (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MidpointPowerRestriction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MidpointPowerRestriction.json), [proof](Proofs/MidpointPowerRestriction.lean), [compilation evidence](evidence/MidpointPowerRestriction-compile.json).
 
 ## GeodesicSpectralExtension: Lemma 12.2 (Complete geodesic spectral extension)
 
@@ -15585,11 +15619,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/GeodesicSpectralExtension.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/GeodesicSpectralExtension.json), [proof](Proofs/GeodesicSpectralExtension.lean), [compilation evidence](evidence/GeodesicSpectralExtension-compile.json).
 
 ## ShiftedCrossingIdentity: Lemma 12.3 (Shifted crossing identity and cut ranks)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15656,13 +15690,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CrossingProdPowerSum, CrossingFinsetProdNeg, CrossingDeterminantPermutationExpansion, CrossingWickListSumMul, WickBinomialChooseMul, WickFinsetSortEq, WickFinsetEraseComm, CrossingResidualInversionSign, CrossingScalarStarsBars, CrossingForwardSumPartition, CrossingLayoutBijectiveCard, CrossingMatchingFiniteEquiv, CrossingMatchingTupleEquiv, CrossingMatchingListNodup, CrossingMatchingListOfFn, GlobalWickNodupInj, WickFinsuppLSum, WickFinsuppLHOMExt, CrossingRawUniqueIntermediate, CrossingRawSumComm, CrossingRawOfFnMap, CrossPascalDetApply, CrossPascalDetPermute, CrossPascalDetZero, CrossPascalVandermonde, CrossPascalSorted, CrossPascalLower, CrossPascalInverse, CrossingInversionSigns, TaggedWickNodupFlatMap, CrossingCountProduct, CrossingCountUpperIntegral, CrossingCountLowerIntegral, CrossingCountScaledIntegral, CrossingCountExpIntegrable, CrossingCountFiber, CrossingCountLogRpow (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ShiftedCrossingIdentity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ShiftedCrossingIdentity.json), [proof](Proofs/ShiftedCrossingIdentity.lean), [compilation evidence](evidence/ShiftedCrossingIdentity-compile.json).
 
 ## CrossingRationalExpansions: The two expansions
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15784,13 +15818,13 @@ Immediate internal dependencies: ShiftedCrossingIdentity.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: mathlib (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CrossingRationalExpansions.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CrossingRationalExpansions.json), [proof](Proofs/CrossingRationalExpansions.lean), [compilation evidence](evidence/CrossingRationalExpansions-compile.json).
 
 ## ExteriorGradingAsymptotic: The grading count
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15858,11 +15892,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ExteriorGradingAsymptotic.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ExteriorGradingAsymptotic.json), [proof](Proofs/ExteriorGradingAsymptotic.lean), [compilation evidence](evidence/ExteriorGradingAsymptotic-compile.json).
 
 ## EuclideanNormObstruction: Lemma 12.4 (Euclidean norm of an embedded normed plane)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -15944,9 +15978,9 @@ Immediate internal dependencies: ShiftedCrossingIdentity, CrossingRationalExpans
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ENOSmoothDense, ENOSmoothNorm, ENOSmoothEval, ENOSmoothSep, ENOSmoothBidual, ENOSmoothSublevel, norm_fderiv_norm, HasFDerivAt.hasFDerivAt_norm_smul_neg, HasFDerivAt.comp_hasDerivAt_of_eq, IsCompact.exists_isMaxOn, ContinuousLinearMap.opNorm_le_bound, HasDerivAt.isLittleO, isLittleO_iff, tendsto_intCast_atTop_atTop, ENOFrechetJordan, ENORiesz, ENODoubleDual, ENOParallelogram, ENOConvexHull, mathlib-Module.finBasisOfFinrankEq, mathlib-Matrix.finrank_range_mulVecLin, mathlib-Matrix.range_mulVecLin, mathlib-Basis.sum_repr, mathlib-finProdFinEquiv, mathlib-Metric.diam_pair, mathlib-Fintype.sum_prod_type, mathlib-Finset.prod_ite_eq', mathlib-Finset.sum_ite_eq, ENOFoldLogExp, ENOFoldLogMono, ENOFoldMax, Metric.dist_le_diam_of_mem, mul_div_cancel₀, ENOFiniteDim, ENONontrivial (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EuclideanNormObstruction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EuclideanNormObstruction.json), [proof](Proofs/EuclideanNormObstruction.lean), [compilation evidence](evidence/EuclideanNormObstruction-compile.json).
 
 ## GeodesicDistanceConvexity: Joint convexity of distance along geodesics
 
@@ -16121,7 +16155,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/GeodesicDistanceConvexity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/GeodesicDistanceConvexity.json), [proof](Proofs/GeodesicDistanceConvexity.lean), [compilation evidence](evidence/GeodesicDistanceConvexity-compile.json).
 
 ## SectorsAndCurvature: Lemma 12.5 (Sectors and curvature)
 
@@ -16320,7 +16354,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SectorsAndCurvature.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SectorsAndCurvature.json), [proof](Proofs/SectorsAndCurvature.lean), [compilation evidence](evidence/SectorsAndCurvature-compile.json).
 
 ## PlanarWidthFormula: Lemma 12.6 (Width in a convex Euclidean region)
 
@@ -16455,11 +16489,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PlanarWidthFormula.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PlanarWidthFormula.json), [proof](Proofs/PlanarWidthFormula.lean), [compilation evidence](evidence/PlanarWidthFormula-compile.json).
 
 ## PolygonDifferenceBody: Polygon difference body as a sum of edge segments
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -16512,9 +16546,9 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PolygonFrontierSupportingHyperplane, PolygonFrontierRiesz, PolygonFrontierInnerCoordinates, PolygonFrontierClosure, PolygonFrontierSubsetClosure, PolygonDualKernelDimension, PolygonKernelSpannedByEdge, PolygonExtremeSegmentCriterion, PolygonNonemptyInteriorSpanning, PolygonDimensionBound, PolygonLineMapInteriorSegment, CyclicEquivSumComp, CyclicFilterNatCast, CyclicIooInfinite, CyclicInfiniteNotMemFinite, CyclicRotateIsCycle, CyclicCycleExistsPow, CyclicVolumeIoo, CyclicMeasureIUnion, CyclicCountableMeasureZero, CyclicMeasureSdiffNull, CyclicOfRealSum, PolygonCompactHull, PolygonSupportAttainment, PolygonSupportSupGreatest, PolygonSupportHalfSpace, PolygonMinkowskiConvexSum, PolygonSupportSeparation, PolygonSegmentHull (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PolygonDifferenceBody.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PolygonDifferenceBody.json), [proof](Proofs/PolygonDifferenceBody.lean), [compilation evidence](evidence/PolygonDifferenceBody-compile.json).
 
 ## SelectedVectorCost: The cost of a vector chosen on the lower half-plane
 
@@ -16698,7 +16732,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SelectedVectorCost.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SelectedVectorCost.json), [proof](Proofs/SelectedVectorCost.lean), [compilation evidence](evidence/SelectedVectorCost-compile.json).
 
 ## PermutedTensorLimit: Monotonicity, subadditivity and limit of the permuted tensor costs
 
@@ -16965,7 +16999,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PermutedTensorLimit.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PermutedTensorLimit.json), [proof](Proofs/PermutedTensorLimit.lean), [compilation evidence](evidence/PermutedTensorLimit-compile.json).
 
 ## PermutedWireCost: The wire between the copies of a
 
@@ -17187,7 +17221,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PermutedWireCost.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PermutedWireCost.json), [proof](Proofs/PermutedWireCost.lean), [compilation evidence](evidence/PermutedWireCost-compile.json).
 
 ## ReflectedSpectralStrip: Unfolding the strips
 
@@ -17508,7 +17542,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ReflectedSpectralStrip.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ReflectedSpectralStrip.json), [proof](Proofs/ReflectedSpectralStrip.lean), [compilation evidence](evidence/ReflectedSpectralStrip-compile.json).
 
 ## IndividualDigitAtReducedPrecision: Proposition 13.1 (Individual digit at reduced precision)
 
@@ -18015,7 +18049,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/IndividualDigitAtReducedPrecision.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/IndividualDigitAtReducedPrecision.json), [proof](Proofs/IndividualDigitAtReducedPrecision.lean), [compilation evidence](evidence/IndividualDigitAtReducedPrecision-compile.json).
 
 ## ReadIncrementChangeOfOrder: Change of order for reads and extensions
 
@@ -18319,7 +18353,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ReadIncrementChangeOfOrder.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ReadIncrementChangeOfOrder.json), [proof](Proofs/ReadIncrementChangeOfOrder.lean), [compilation evidence](evidence/ReadIncrementChangeOfOrder-compile.json).
 
 ## BinarySplit: Lemma 13.2 (Binary split)
 
@@ -18613,7 +18647,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BinarySplit.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BinarySplit.json), [proof](Proofs/BinarySplit.lean), [compilation evidence](evidence/BinarySplit-compile.json).
 
 ## SimultaneousFanSplit: Lemma 13.3 (Simultaneous fan split)
 
@@ -19125,7 +19159,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimultaneousFanSplit.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimultaneousFanSplit.json), [proof](Proofs/SimultaneousFanSplit.lean), [compilation evidence](evidence/SimultaneousFanSplit-compile.json).
 
 ## FilteredCircuitWidthAndError: Width and errors of the filtered circuit
 
@@ -19787,7 +19821,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FilteredCircuitWidthAndError.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FilteredCircuitWidthAndError.json), [proof](Proofs/FilteredCircuitWidthAndError.lean), [compilation evidence](evidence/FilteredCircuitWidthAndError-compile.json).
 
 ## SeedComparisonAndMirrorEstimate: Two changes of order for the seed
 
@@ -20401,7 +20435,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SeedComparisonAndMirrorEstimate.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SeedComparisonAndMirrorEstimate.json), [proof](Proofs/SeedComparisonAndMirrorEstimate.lean), [compilation evidence](evidence/SeedComparisonAndMirrorEstimate-compile.json).
 
 ## HighSeedPacketBounds: High seed packet bounds
 
@@ -20985,7 +21019,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HighSeedPacketBounds.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HighSeedPacketBounds.json), [proof](Proofs/HighSeedPacketBounds.lean), [compilation evidence](evidence/HighSeedPacketBounds-compile.json).
 
 ## RetainedPacketFractionBound: Horizontal fractions in a retained product
 
@@ -21334,7 +21368,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RetainedPacketFractionBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RetainedPacketFractionBound.json), [proof](Proofs/RetainedPacketFractionBound.lean), [compilation evidence](evidence/RetainedPacketFractionBound-compile.json).
 
 ## HorizontalBandPropagation: Lemma 14.1 (Propagation in a horizontal band)
 
@@ -21911,7 +21945,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HorizontalBandPropagation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HorizontalBandPropagation.json), [proof](Proofs/HorizontalBandPropagation.lean), [compilation evidence](evidence/HorizontalBandPropagation-compile.json).
 
 ## FilteredPowerTangentDepth: Lemma 14.2 (Depth of the filtered output minus the permuted input)
 
@@ -22231,7 +22265,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FilteredPowerTangentDepth.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FilteredPowerTangentDepth.json), [proof](Proofs/FilteredPowerTangentDepth.lean), [compilation evidence](evidence/FilteredPowerTangentDepth-compile.json).
 
 ## DisjointSlopeSubalgebras: Positive-degree subalgebras in the graded quotient
 
@@ -22836,7 +22870,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DisjointSlopeSubalgebras.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DisjointSlopeSubalgebras.json), [proof](Proofs/DisjointSlopeSubalgebras.lean), [compilation evidence](evidence/DisjointSlopeSubalgebras-compile.json).
 
 ## FilteredProductIdentity: The product identity in the graded quotient
 
@@ -23274,7 +23308,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FilteredProductIdentity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FilteredProductIdentity.json), [proof](Proofs/FilteredProductIdentity.lean), [compilation evidence](evidence/FilteredProductIdentity-compile.json).
 
 ## FilteredPowerResidueEstimate: Residue increment of the filtered power
 
@@ -23884,7 +23918,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FilteredPowerResidueEstimate.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FilteredPowerResidueEstimate.json), [proof](Proofs/FilteredPowerResidueEstimate.lean), [compilation evidence](evidence/FilteredPowerResidueEstimate-compile.json).
 
 ## OrderedSlopeFactorization: Factorization by slope
 
@@ -24043,7 +24077,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OrderedSlopeFactorization.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OrderedSlopeFactorization.json), [proof](Proofs/OrderedSlopeFactorization.lean), [compilation evidence](evidence/OrderedSlopeFactorization-compile.json).
 
 ## OneSlotCancellation: Cancellation in a specified slot
 
@@ -24142,7 +24176,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OneSlotCancellation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OneSlotCancellation.json), [proof](Proofs/OneSlotCancellation.lean), [compilation evidence](evidence/OneSlotCancellation-compile.json).
 
 ## BitPolynomialIdentity: Bit polynomial and ordered factor identity
 
@@ -24782,7 +24816,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BitPolynomialIdentity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BitPolynomialIdentity.json), [proof](Proofs/BitPolynomialIdentity.lean), [compilation evidence](evidence/BitPolynomialIdentity-compile.json).
 
 ## DividedPowerExponentialLaw: Divided powers and the exponential law
 
@@ -25406,7 +25440,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DividedPowerExponentialLaw.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DividedPowerExponentialLaw.json), [proof](Proofs/DividedPowerExponentialLaw.lean), [compilation evidence](evidence/DividedPowerExponentialLaw-compile.json).
 
 ## CompactifiedMomentumDirection: Coordinate bounds and limiting directions in the compactification
 
@@ -25497,7 +25531,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CompactifiedMomentumDirection.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CompactifiedMomentumDirection.json), [proof](Proofs/CompactifiedMomentumDirection.lean), [compilation evidence](evidence/CompactifiedMomentumDirection-compile.json).
 
 ## IntegralLinearCircuitAgreement: Comparison of the integral and linear calculations
 
@@ -26147,7 +26181,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/IntegralLinearCircuitAgreement.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/IntegralLinearCircuitAgreement.json), [proof](Proofs/IntegralLinearCircuitAgreement.lean), [compilation evidence](evidence/IntegralLinearCircuitAgreement-compile.json).
 
 ## FewerThanMPadsTagBound: Terms with fewer than m pads
 
@@ -26817,7 +26851,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FewerThanMPadsTagBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FewerThanMPadsTagBound.json), [proof](Proofs/FewerThanMPadsTagBound.lean), [compilation evidence](evidence/FewerThanMPadsTagBound-compile.json).
 
 ## LocalUniqueness: Lemma 15.1 (Local uniqueness)
 
@@ -27268,7 +27302,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LocalUniqueness.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LocalUniqueness.json), [proof](Proofs/LocalUniqueness.lean), [compilation evidence](evidence/LocalUniqueness-compile.json).
 
 ## ConfinedGateQuotientVanishing: Gates preserve componentwise vanishing in the quotient
 
@@ -27447,7 +27481,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ConfinedGateQuotientVanishing.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ConfinedGateQuotientVanishing.json), [proof](Proofs/ConfinedGateQuotientVanishing.lean), [compilation evidence](evidence/ConfinedGateQuotientVanishing-compile.json).
 
 ## PadDisplacementBound: How far a revealed pad can move
 
@@ -27907,7 +27941,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PadDisplacementBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PadDisplacementBound.json), [proof](Proofs/PadDisplacementBound.lean), [compilation evidence](evidence/PadDisplacementBound-compile.json).
 
 ## CancellationWithoutAuxiliarySplits: Theorem 15.2 (Cancellation without auxiliary splits)
 
@@ -28291,7 +28325,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CancellationWithoutAuxiliarySplits.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CancellationWithoutAuxiliarySplits.json), [proof](Proofs/CancellationWithoutAuxiliarySplits.lean), [compilation evidence](evidence/CancellationWithoutAuxiliarySplits-compile.json).
 
 ## HighDigitCorrectionKnown: Known profile of the high-digit correction
 
@@ -28432,7 +28466,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HighDigitCorrectionKnown.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HighDigitCorrectionKnown.json), [proof](Proofs/HighDigitCorrectionKnown.lean), [compilation evidence](evidence/HighDigitCorrectionKnown-compile.json).
 
 ## HighDigitSplitCount: High-digit split count and path bounds
 
@@ -28612,7 +28646,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HighDigitSplitCount.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HighDigitSplitCount.json), [proof](Proofs/HighDigitSplitCount.lean), [compilation evidence](evidence/HighDigitSplitCount-compile.json).
 
 ## HighDigitCorrectionSize: Size of the high-digit correction and choice of precision
 
@@ -28866,7 +28900,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/HighDigitCorrectionSize.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/HighDigitCorrectionSize.json), [proof](Proofs/HighDigitCorrectionSize.lean), [compilation evidence](evidence/HighDigitCorrectionSize-compile.json).
 
 ## BoundedExactCarry: The cost of the exact carry
 
@@ -29490,7 +29524,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BoundedExactCarry.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BoundedExactCarry.json), [proof](Proofs/BoundedExactCarry.lean), [compilation evidence](evidence/BoundedExactCarry-compile.json).
 
 ## AssembledFamilyAdmissibility: Admissibility of the assembled family
 
@@ -30084,7 +30118,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/AssembledFamilyAdmissibility.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/AssembledFamilyAdmissibility.json), [proof](Proofs/AssembledFamilyAdmissibility.lean), [compilation evidence](evidence/AssembledFamilyAdmissibility-compile.json).
 
 ## SuccessiveCarryReadEquivalence: The successive carries
 
@@ -30800,7 +30834,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SuccessiveCarryReadEquivalence.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SuccessiveCarryReadEquivalence.json), [proof](Proofs/SuccessiveCarryReadEquivalence.lean), [compilation evidence](evidence/SuccessiveCarryReadEquivalence-compile.json).
 
 ## CostOfAPerturbedDigit: Lemma 16.1 (Cost of a perturbed digit)
 
@@ -31074,7 +31108,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CostOfAPerturbedDigit.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CostOfAPerturbedDigit.json), [proof](Proofs/CostOfAPerturbedDigit.lean), [compilation evidence](evidence/CostOfAPerturbedDigit-compile.json).
 
 ## GeometricLowerBound: Cancellation of the full sharing term and the lower bound
 
@@ -31780,11 +31814,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/GeometricLowerBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/GeometricLowerBound.json), [proof](Proofs/GeometricLowerBound.lean), [compilation evidence](evidence/GeometricLowerBound-compile.json).
 
 ## ModularComparison: Lemma A.1 (Modular comparison)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -31957,9 +31991,9 @@ Immediate internal dependencies: Separation, StrictComparison.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ModOrderDenDvd, ModOrderPrimePowerDvd, ModOrderProdLe, ModOrderFinProd, Nat.exists_eq_two_pow_mul_odd, Matrix.adjugate_mul, Fintype.prod_sum, Matrix.det_le, ModPrimitiveBezout, ModPrimitiveExtractGcd (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ModularComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ModularComparison.json), [proof](Proofs/ModularComparison.lean), [compilation evidence](evidence/ModularComparison-compile.json).
 
 ## EvenRadixModularComparison: Modular comparison with an even radix
 
@@ -32059,7 +32093,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/EvenRadixModularComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/EvenRadixModularComparison.json), [proof](Proofs/EvenRadixModularComparison.lean), [compilation evidence](evidence/EvenRadixModularComparison-compile.json).
 
 ## ModularGeodesicExtension: Lemma A.2 (Complete modular geodesic extension and modular line)
 
@@ -32246,7 +32280,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ModularGeodesicExtension.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ModularGeodesicExtension.json), [proof](Proofs/ModularGeodesicExtension.lean), [compilation evidence](evidence/ModularGeodesicExtension-compile.json).
 
 ## ModularPlane: Theorem A.3 (Modular plane)
 
@@ -32413,7 +32447,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ModularPlane.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ModularPlane.json), [proof](Proofs/ModularPlane.lean), [compilation evidence](evidence/ModularPlane-compile.json).
 
 ## ModularTreeObstruction: Tree realization if the modular plane is absent
 
@@ -32596,11 +32630,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ModularTreeObstruction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ModularTreeObstruction.json), [proof](Proofs/ModularTreeObstruction.lean), [compilation evidence](evidence/ModularTreeObstruction-compile.json).
 
 ## ModularIdentityRankObstruction: Lemma A.4 (Rank obstruction for an approximate identity)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -32662,9 +32696,9 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ApproxIdentityGershgorin, ApproxIdentityDeterminantBound, ApproxIdentityFactorialBound (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ModularIdentityRankObstruction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ModularIdentityRankObstruction.json), [proof](Proofs/ModularIdentityRankObstruction.lean), [compilation evidence](evidence/ModularIdentityRankObstruction-compile.json).
 
 ## AccelerationIfThePlaneIsAbsent: Theorem A.5 (Acceleration if the plane is absent)
 
@@ -32993,11 +33027,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/AccelerationIfThePlaneIsAbsent.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/AccelerationIfThePlaneIsAbsent.json), [proof](Proofs/AccelerationIfThePlaneIsAbsent.lean), [compilation evidence](evidence/AccelerationIfThePlaneIsAbsent-compile.json).
 
 ## SignedTraceVerification: Checking a bounded signed computation
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -33407,7 +33441,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SignedTraceVerification.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SignedTraceVerification.json), [proof](Proofs/SignedTraceVerification.lean), [compilation evidence](evidence/SignedTraceVerification-compile.json).
 
 ## WireSubstitutions: Lemma A.6 (Wire substitutions)
 
@@ -33587,7 +33621,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/WireSubstitutions.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/WireSubstitutions.json), [proof](Proofs/WireSubstitutions.lean), [compilation evidence](evidence/WireSubstitutions-compile.json).
 
 ## PrecisionForASimultaneousSubstitution: Lemma A.7 (Precision for a simultaneous substitution)
 
@@ -33855,7 +33889,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PrecisionForASimultaneousSubstitution.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PrecisionForASimultaneousSubstitution.json), [proof](Proofs/PrecisionForASimultaneousSubstitution.lean), [compilation evidence](evidence/PrecisionForASimultaneousSubstitution-compile.json).
 
 ## Compression: Lemma A.8 (Compression)
 
@@ -34453,7 +34487,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/Compression.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/Compression.json), [proof](Proofs/Compression.lean), [compilation evidence](evidence/Compression-compile.json).
 
 ## DistanceToWireWidthSubstitution: From distances to widths
 
@@ -34740,7 +34774,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DistanceToWireWidthSubstitution.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DistanceToWireWidthSubstitution.json), [proof](Proofs/DistanceToWireWidthSubstitution.lean), [compilation evidence](evidence/DistanceToWireWidthSubstitution-compile.json).
 
 ## SixVertexEnergyInequality: Six-vertex inequality for weighted squared distances
 
@@ -34901,7 +34935,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SixVertexEnergyInequality.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SixVertexEnergyInequality.json), [proof](Proofs/SixVertexEnergyInequality.lean), [compilation evidence](evidence/SixVertexEnergyInequality-compile.json).
 
 ## CompressionEnergyDecrease: A step decreasing energy
 
@@ -35143,7 +35177,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CompressionEnergyDecrease.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CompressionEnergyDecrease.json), [proof](Proofs/CompressionEnergyDecrease.lean), [compilation evidence](evidence/CompressionEnergyDecrease-compile.json).
 
 ## TreePortGraph: Returning to a bounded degree on trees
 
@@ -35247,7 +35281,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TreePortGraph.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TreePortGraph.json), [proof](Proofs/TreePortGraph.lean), [compilation evidence](evidence/TreePortGraph-compile.json).
 
 ## IteratedCompressionBlock: Estimates for repeated compression blocks
 
@@ -35908,7 +35942,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/IteratedCompressionBlock.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/IteratedCompressionBlock.json), [proof](Proofs/IteratedCompressionBlock.lean), [compilation evidence](evidence/IteratedCompressionBlock-compile.json).
 
 ## CompressionLoadHalving: Iteration and precision
 
@@ -36071,11 +36105,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/CompressionLoadHalving.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/CompressionLoadHalving.json), [proof](Proofs/CompressionLoadHalving.lean), [compilation evidence](evidence/CompressionLoadHalving-compile.json).
 
 ## SparseCompaction: Lemma A.9 (Sparse compaction)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -36179,13 +36213,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SparseCountPermExtend, SparseCountEmbeddingCard, SparseCountFiberPartition, SparseCountFilteredFiber, SparseCountUnionBound, SparseCountDescFactorial, SparseCountBinomialExp, SparseCountSuperset, SparseCountPowersetCard, SparsePriceImageCardInjective, SparsePriceCardMonotone, SparsePriceUpdateNe, SparsePriceSumBoole, SparseRAMFunctionUpdateApply, SparseRAMFunctionUpdateOfNe, SparseFunctionUpdateNe, SparseFunctionUpdateSelf, SparseCountExpOneLtThree (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SparseCompaction.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SparseCompaction.json), [proof](Proofs/SparseCompaction.lean), [compilation evidence](evidence/SparseCompaction-compile.json).
 
 ## SortingLongerLists: Lemma A.10 (Sorting longer lists)
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -36257,7 +36291,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SortingLongerLists.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SortingLongerLists.json), [proof](Proofs/SortingLongerLists.lean), [compilation evidence](evidence/SortingLongerLists-compile.json).
 
 ## OneCompressionStep: Lemma A.11 (One compression step)
 
@@ -37003,11 +37037,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OneCompressionStep.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OneCompressionStep.json), [proof](Proofs/OneCompressionStep.lean), [compilation evidence](evidence/OneCompressionStep-compile.json).
 
 ## TaggedCallTraceVerification: An exact verifier using tagged calls
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -37355,7 +37389,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/TaggedCallTraceVerification.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/TaggedCallTraceVerification.json), [proof](Proofs/TaggedCallTraceVerification.lean), [compilation evidence](evidence/TaggedCallTraceVerification-compile.json).
 
 ## PackedTaskVerification: Packing the small computations
 
@@ -37714,7 +37748,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/PackedTaskVerification.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/PackedTaskVerification.json), [proof](Proofs/PackedTaskVerification.lean), [compilation evidence](evidence/PackedTaskVerification-compile.json).
 
 ## ReductionOfTaggedPermutations: Lemma A.12 (Reduction of tagged permutations)
 
@@ -38140,11 +38174,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ReductionOfTaggedPermutations.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ReductionOfTaggedPermutations.json), [proof](Proofs/ReductionOfTaggedPermutations.lean), [compilation evidence](evidence/ReductionOfTaggedPermutations-compile.json).
 
 ## LinearControlRoutingLayout: A layout with linear control cost
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -38291,7 +38325,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LinearControlRoutingLayout.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LinearControlRoutingLayout.json), [proof](Proofs/LinearControlRoutingLayout.lean), [compilation evidence](evidence/LinearControlRoutingLayout-compile.json).
 
 ## ConstrainedColumnCoordinates: One-dimensional geometry on a ball
 
@@ -38643,7 +38677,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ConstrainedColumnCoordinates.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ConstrainedColumnCoordinates.json), [proof](Proofs/ConstrainedColumnCoordinates.lean), [compilation evidence](evidence/ConstrainedColumnCoordinates-compile.json).
 
 ## ParallelLineDistanceIdentity: Squared distances on parallel lines and the tree obstruction
 
@@ -39140,7 +39174,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ParallelLineDistanceIdentity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ParallelLineDistanceIdentity.json), [proof](Proofs/ParallelLineDistanceIdentity.lean), [compilation evidence](evidence/ParallelLineDistanceIdentity-compile.json).
 
 ## RoutingProbeDivergenceBound: Detecting expensive assignments
 
@@ -39583,7 +39617,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RoutingProbeDivergenceBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RoutingProbeDivergenceBound.json), [proof](Proofs/RoutingProbeDivergenceBound.lean), [compilation evidence](evidence/RoutingProbeDivergenceBound-compile.json).
 
 ## FailingBallWireSubstitution: A substitution for a failing ball
 
@@ -40403,7 +40437,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FailingBallWireSubstitution.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FailingBallWireSubstitution.json), [proof](Proofs/FailingBallWireSubstitution.lean), [compilation evidence](evidence/FailingBallWireSubstitution-compile.json).
 
 ## RoutingPotentialVariation: Variation bound for the routing potential
 
@@ -40816,7 +40850,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RoutingPotentialVariation.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RoutingPotentialVariation.json), [proof](Proofs/RoutingPotentialVariation.lean), [compilation evidence](evidence/RoutingPotentialVariation-compile.json).
 
 ## RoutingProbeRoundSaving: Paying for a probe round
 
@@ -41992,7 +42026,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/RoutingProbeRoundSaving.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/RoutingProbeRoundSaving.json), [proof](Proofs/RoutingProbeRoundSaving.lean), [compilation evidence](evidence/RoutingProbeRoundSaving-compile.json).
 
 ## BoundedRoutingRoundsAndCost: A bounded number of rounds
 
@@ -43284,7 +43318,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BoundedRoutingRoundsAndCost.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BoundedRoutingRoundsAndCost.json), [proof](Proofs/BoundedRoutingRoundsAndCost.lean), [compilation evidence](evidence/BoundedRoutingRoundsAndCost-compile.json).
 
 ## DelayedTaggedCallVolume: Checking the control with calls at height l
 
@@ -43897,7 +43931,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DelayedTaggedCallVolume.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DelayedTaggedCallVolume.json), [proof](Proofs/DelayedTaggedCallVolume.lean), [compilation evidence](evidence/DelayedTaggedCallVolume-compile.json).
 
 ## OneDescent: Lemma A.13 (One descent)
 
@@ -44597,7 +44631,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/OneDescent.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/OneDescent.json), [proof](Proofs/OneDescent.lean), [compilation evidence](evidence/OneDescent-compile.json).
 
 ## SubstitutedCellRankCut: A cut through the substituted cells
 
@@ -44722,11 +44756,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SubstitutedCellRankCut.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SubstitutedCellRankCut.json), [proof](Proofs/SubstitutedCellRankCut.lean), [compilation evidence](evidence/SubstitutedCellRankCut-compile.json).
 
 ## BenesSlotPermutationNetwork: A fixed network for the slot permutations
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -44804,7 +44838,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BenesSlotPermutationNetwork.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BenesSlotPermutationNetwork.json), [proof](Proofs/BenesSlotPermutationNetwork.lean), [compilation evidence](evidence/BenesSlotPermutationNetwork-compile.json).
 
 ## ControllerReplacementErrorBound: Rank and precision bounds for the controller replacement
 
@@ -45009,7 +45043,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ControllerReplacementErrorBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ControllerReplacementErrorBound.json), [proof](Proofs/ControllerReplacementErrorBound.lean), [compilation evidence](evidence/ControllerReplacementErrorBound-compile.json).
 
 ## LinearSelectedPortRouter: A router preserving interval positions
 
@@ -46164,7 +46198,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LinearSelectedPortRouter.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LinearSelectedPortRouter.json), [proof](Proofs/LinearSelectedPortRouter.lean), [compilation evidence](evidence/LinearSelectedPortRouter-compile.json).
 
 ## JointTaskLoadBalancing: Packing the instructions with joint task-load bounds
 
@@ -46588,7 +46622,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/JointTaskLoadBalancing.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/JointTaskLoadBalancing.json), [proof](Proofs/JointTaskLoadBalancing.lean), [compilation evidence](evidence/JointTaskLoadBalancing-compile.json).
 
 ## ControllerIdentityDecomposition: Identity decomposition from the fixed program
 
@@ -47510,11 +47544,11 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ControllerIdentityDecomposition.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ControllerIdentityDecomposition.json), [proof](Proofs/ControllerIdentityDecomposition.lean), [compilation evidence](evidence/ControllerIdentityDecomposition-compile.json).
 
 ## BlockedComparisonRationalMapRounding: Rational maps and scalar rounding in blocked comparison
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -47651,9 +47685,9 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: BlockedClearRatNumDivDen, BlockedClearDvdProd, BlockedClearProdMulDistrib, BlockedClearMulSum, BlockedCardInj, BlockedInputCardPi, BlockedProdBound, BlockedSumTriangle, BlockedExpNatMul, BlockedDyadicFloorLe, BlockedDyadicFloorAddOne, BlockedDyadicGeometricDecay, BlockedDyadicPowerMonotone (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BlockedComparisonRationalMapRounding.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BlockedComparisonRationalMapRounding.json), [proof](Proofs/BlockedComparisonRationalMapRounding.lean), [compilation evidence](evidence/BlockedComparisonRationalMapRounding-compile.json).
 
 ## BlockedSemiringPreorder: Lemma B.1 (Blocked semiring preorder)
 
@@ -47858,7 +47892,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BlockedSemiringPreorder.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BlockedSemiringPreorder.json), [proof](Proofs/BlockedSemiringPreorder.lean), [compilation evidence](evidence/BlockedSemiringPreorder-compile.json).
 
 ## BlockedComparisonBatching: Batching without splitting seeds
 
@@ -47978,7 +48012,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BlockedComparisonBatching.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BlockedComparisonBatching.json), [proof](Proofs/BlockedComparisonBatching.lean), [compilation evidence](evidence/BlockedComparisonBatching-compile.json).
 
 ## BlockedComparison: Lemma B.2 (Blocked comparison)
 
@@ -48121,7 +48155,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BlockedComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BlockedComparison.json), [proof](Proofs/BlockedComparison.lean), [compilation evidence](evidence/BlockedComparison-compile.json).
 
 ## BlockedGeodesicExtension: Lemma B.3 (Complete CAT(0) blocked geodesic extension)
 
@@ -48324,7 +48358,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BlockedGeodesicExtension.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BlockedGeodesicExtension.json), [proof](Proofs/BlockedGeodesicExtension.lean), [compilation evidence](evidence/BlockedGeodesicExtension-compile.json).
 
 ## MinimalHomogeneousBlockedPlane: Lemma B.4 (Minimal homogeneous blocked plane)
 
@@ -48512,7 +48546,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/MinimalHomogeneousBlockedPlane.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/MinimalHomogeneousBlockedPlane.json), [proof](Proofs/MinimalHomogeneousBlockedPlane.lean), [compilation evidence](evidence/MinimalHomogeneousBlockedPlane-compile.json).
 
 ## FinitePrimeHeightBound: Lemma B.5 (Finite-prime height bound)
 
@@ -48735,7 +48769,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: RationalPadicPrimeNorm (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FinitePrimeHeightBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FinitePrimeHeightBound.json), [proof](Proofs/FinitePrimeHeightBound.lean), [compilation evidence](evidence/FinitePrimeHeightBound-compile.json).
 
 ## SquareEstimates: Lemma B.6 (Square estimates)
 
@@ -49095,7 +49129,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SquareEstimates.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SquareEstimates.json), [proof](Proofs/SquareEstimates.lean), [compilation evidence](evidence/SquareEstimates-compile.json).
 
 ## BarycenterConvexity: Averaging a placement
 
@@ -49191,7 +49225,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BarycenterConvexity.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BarycenterConvexity.json), [proof](Proofs/BarycenterConvexity.lean), [compilation evidence](evidence/BarycenterConvexity-compile.json).
 
 ## SmoothedPlacementConvergence: Smoothing a placement
 
@@ -49524,7 +49558,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SmoothedPlacementConvergence.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SmoothedPlacementConvergence.json), [proof](Proofs/SmoothedPlacementConvergence.lean), [compilation evidence](evidence/SmoothedPlacementConvergence-compile.json).
 
 ## ShortDisplacementEstimates: Short displacements
 
@@ -49811,7 +49845,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ShortDisplacementEstimates.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ShortDisplacementEstimates.json), [proof](Proofs/ShortDisplacementEstimates.lean), [compilation evidence](evidence/ShortDisplacementEstimates-compile.json).
 
 ## BoundaryComparison: Lemma B.7 (Boundary comparison)
 
@@ -50234,7 +50268,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/BoundaryComparison.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/BoundaryComparison.json), [proof](Proofs/BoundaryComparison.lean), [compilation evidence](evidence/BoundaryComparison-compile.json).
 
 ## SimulationOnBoundedBlocks: Lemma B.8 (Simulation on bounded blocks)
 
@@ -50672,7 +50706,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimulationOnBoundedBlocks.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimulationOnBoundedBlocks.json), [proof](Proofs/SimulationOnBoundedBlocks.lean), [compilation evidence](evidence/SimulationOnBoundedBlocks-compile.json).
 
 ## SmallTileTermNormBound: Separating the small terms
 
@@ -51233,7 +51267,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SmallTileTermNormBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SmallTileTermNormBound.json), [proof](Proofs/SmallTileTermNormBound.lean), [compilation evidence](evidence/SmallTileTermNormBound-compile.json).
 
 ## SimultaneousRounding: Lemma B.9 (Simultaneous rounding)
 
@@ -51300,7 +51334,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: RationalPadicUltrametric (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimultaneousRounding.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimultaneousRounding.json), [proof](Proofs/SimultaneousRounding.lean), [compilation evidence](evidence/SimultaneousRounding-compile.json).
 
 ## DirectionalBinaryCodeBound: A directional bound for binary codes
 
@@ -51535,7 +51569,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/DirectionalBinaryCodeBound.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/DirectionalBinaryCodeBound.json), [proof](Proofs/DirectionalBinaryCodeBound.lean), [compilation evidence](evidence/DirectionalBinaryCodeBound-compile.json).
 
 ## FreeBinaryLabels: Lemma B.10 (Free binary labels)
 
@@ -51770,7 +51804,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/FreeBinaryLabels.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/FreeBinaryLabels.json), [proof](Proofs/FreeBinaryLabels.lean), [compilation evidence](evidence/FreeBinaryLabels-compile.json).
 
 ## ParityCodeExactPrice: Exact price for the parity-check codes
 
@@ -51952,7 +51986,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/ParityCodeExactPrice.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/ParityCodeExactPrice.json), [proof](Proofs/ParityCodeExactPrice.lean), [compilation evidence](evidence/ParityCodeExactPrice-compile.json).
 
 ## LocalDecompositionEnvelope: Lemma C.1 (Local decomposition envelope)
 
@@ -52200,7 +52234,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: RationalPadicUltrametric, RationalPadicPrimeNorm, FeketeSubadditive (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LocalDecompositionEnvelope.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LocalDecompositionEnvelope.json), [proof](Proofs/LocalDecompositionEnvelope.lean), [compilation evidence](evidence/LocalDecompositionEnvelope-compile.json).
 
 ## LabelledHeightInequality: Theorem C.2 (Labelled height inequality)
 
@@ -52450,7 +52484,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: RationalPadicUltrametric (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/LabelledHeightInequality.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/LabelledHeightInequality.json), [proof](Proofs/LabelledHeightInequality.lean), [compilation evidence](evidence/LabelledHeightInequality-compile.json).
 
 ## SimultaneousSelection: Lemma C.3 (Simultaneous selection)
 
@@ -52725,7 +52759,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: CompactProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimultaneousSelection.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimultaneousSelection.json), [proof](Proofs/SimultaneousSelection.lean), [compilation evidence](evidence/SimultaneousSelection-compile.json).
 
 ## SimultaneousLocalWidthCalibration: Calibrating all subset widths
 
@@ -53014,4 +53048,4 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [reviewed translation](audit/translations/SimultaneousLocalWidthCalibration.json), proof not yet verified, local compiler receipt (not published).
+Files: [reviewed translation](translations/SimultaneousLocalWidthCalibration.json), [proof](Proofs/SimultaneousLocalWidthCalibration.lean), [compilation evidence](evidence/SimultaneousLocalWidthCalibration-compile.json).

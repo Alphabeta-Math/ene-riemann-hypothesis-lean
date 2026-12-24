@@ -4,15 +4,15 @@ This project targets Antoine-Auguste Le Blanc, *The eñe product and the Riemann
 
 Imported existing Lean proof modules are restricted to the pinned mathlib revision. The owner permits OpenAI Lean proofs associated with the cited inspiration as proof-strategy and local-adaptation inspiration, with provenance recorded in `INSPIRATION.md`. All local proofs must compile and pass the axiom audit using Mathlib and verified local prerequisites. The paper claims the Riemann hypothesis; this repository does not establish that claim until the complete proof and its dependencies pass compilation and axiom auditing.
 
-Source copies and provenance are under `Sources/`. The [public Step 3 checkpoint](audit/step3.json) and [reviewed statement manifest](audit/manifest.json) contain exact reviewed Lean statements and source locators; operational workflow state and raw evidence remain local.
+Source copies and provenance are under `Sources/`. See [reviewed statements](audit/manifest.json), [Step 4 checkpoint](audit/step4.json), and [mathematical error and correction ledger](PAPER_ERRORS.md). Raw operational state and logs are not published.
 
-**All 189 source statements have passed independent Step 3 statement review. This is NOT a verified proof of the paper or RH.** The proof stage is separate; see the checkpoint for verified proof status.
+**189/189 statements independently reviewed; 57/189 exact proofs passed the native compiler and standard-axiom audit. Step 4 is still in progress, and this is not a proof of the full paper or RH.**
 
 [Article](https://hexagonmath.org/pdf/2612.02867v1) · [Alphabeta Math](https://hexagonmath.org/2612.02867v1)
 
 ## Dependency overview
 
-20 landmark definitions and results. Arrows follow dependency paths, with intermediate items omitted. [Full dependency graph](DEPENDENCIES.md); the exact proof-graph audit will be produced during Step 4.
+20 landmark definitions and results. Arrows follow dependency paths, with intermediate items omitted. [Full dependency graph](DEPENDENCIES.md) · [Exact proof graph and suppliers](audit/proof-graph.json).
 
 ```mermaid
 graph TD
@@ -64,6 +64,8 @@ graph TD
   EuclideanNormObstruction --> FinitePrimeHeightBound
 ```
 
+[Proof dependency graph](audit/proof-graph.json) includes exact Lean suppliers and coverage.
+
 ## External proofs
 
 The proofs use [mathlib](https://github.com/leanprover-community/mathlib4); see the [full list of external proofs](EXTERNAL_PROOFS.md).
@@ -73,7 +75,11 @@ The proofs use [mathlib](https://github.com/leanprover-community/mathlib4); see 
 - [PROJECT.md](PROJECT.md): statements, sources, translations and dependencies.
 - [EXTERNAL_PROOFS.md](EXTERNAL_PROOFS.md): external proof ledger.
 - Proofs/: Lean declarations and proofs.
-- audit/translations/: independently reviewed types and definition values.
-- audit/: shareable review receipt hashes and exact statement checkpoint; full raw evidence stays local.
+- translations/: independently reviewed types and definition values.
+- evidence/: reviews, compiler diagnostics and axiom audits.
 
 Run `lake update`, then `lake build`. The workflow additionally checks each declaration's axioms, permitting only propext, Classical.choice and Quot.sound.
+
+## Replaying this checkpoint
+
+Use the pinned Lean and Mathlib versions. Each accepted theorem is in its exact `Proofs/<ItemId>.lean` file; the public Step 4 manifest identifies its SHA-256, native compilation receipt hash, standard axiom report and dependencies. Individual verified modules can be built using `lake build Proofs.<ItemId>`; the aggregate root and final-library verification are reserved for completion of the native workflow. The current checkpoint does not claim an aggregate build of all 189 results.

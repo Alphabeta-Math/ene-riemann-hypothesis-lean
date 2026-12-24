@@ -18,5 +18,7 @@
       "receiptSha256": "d2453a3b3b0ef43ee610a3a9feb6e4ca391d5ce04c7d08d0b83a25f29bd72123"
     }
   ],
-  "proofCredit": false
+  "proofCredit": true,
+  "correctedProofSha256": "11e022506fccef777fea5f519a2df5f3805ba2262b8b8f7e56089b867149275a",
+  "proofReceiptSha256": "463f5f036bc6c55aef7c0de01704282ec0852fffa2322396fd5df23c5ddbc607"
 }

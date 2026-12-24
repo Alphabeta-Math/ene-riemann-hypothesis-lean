@@ -1,6 +1,6 @@
 {
   "id": "TapsAndProfiles",
-  "exactTypeSha256": "bf0becad5482c24c77809e7c6cf6042e597cb544ad53cda639d4805aa4ba2b6f",
+  "exactTypeSha256": "a2903d7f6e8ebc5af10578ae68d531f5c6ab8e8e6da0525b6f5e1d0bdbd2c15c",
   "nativeAccepted": true,
   "matchingIndependentAcceptedRoles": [
     "reviewer-1",
@@ -10,13 +10,13 @@
     {
       "role": "reviewer-1",
       "accept": true,
-      "receiptSha256": "240528007ee6c74e39ce32965ff267eb5b38a84ed65d961d066cb2daf4bf4666"
+      "receiptSha256": "0f67b044d128355adb40c1874f6841e5b0e8c7880f9004ae13e15c572e557d27"
     },
     {
       "role": "reviewer-2",
       "accept": true,
-      "receiptSha256": "51b4e53f4b92adcc55868e4d047f3fd065acd55a718a6b33853c48dbe3b61495"
+      "receiptSha256": "dd7a651d97b846bfa1ebb0eef81c48ef36820d248c63b5755acf8b726470e97b"
     }
   ],
-  "note": "Native receipt hashes are for local archives; not a standalone proof. If an exact matching receipt is not reconstructed, do not infer a new review."
+  "note": "Subsequently corrected exact statement independently accepted. See audit/corrections/TapsAndProfiles.json. Individual proof credit recorded separately in Step 4 checkpoint."
 }

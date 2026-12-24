@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "paper": {
+    "title": "The e\u00f1e product and the Riemann hypothesis",
+    "version": "2612.02867v1",
+    "url": "https://hexagonmath.org/pdf/2612.02867v1",
+    "sourceTexSha256": "8ba5227a64136e792215193898be60aed3aa95508ab023db2fd59dbc416903e3"
+  },
+  "scope": "Only independently supported issues in original mathematical source are paper errors. Translation errors and proof gaps are recorded separately. Preserve original endpoints and do not claim theorem credit from a counterexample or correction. Source amendments require native review and owner approval of exact replacement when mandated.",
+  "sourceErrors": [
+    {
+      "id": "PE-001",
+      "item": "SimultaneousFanSplit",
+      "sourceLocator": "\u00a75.1 p.22 definition of log width; Lemma 13.3 pp.62\u201363; paper.tex lines 1601, 4655\u20134677, 4770",
+      "sourceClaim": "Log width h means |x| \u2264 exp(h) labelwise. Lemma 13.3 defines Q=(2+h)bD0/epsilon without h\u22650 and uses log Q and Q\u22654.",
+      "category": "missing domain hypothesis / undefined expression",
+      "witness": "Zero-valued integer signal on a nonempty label type, h=-2, b=2 semicircles, D0=epsilon=1. The printed log-width inequality holds, and Q=0. The ordinary real logarithm in (13.3) is undefined and the proof uses Q\u22654. This is a counterexample to the required parameter-domain assertion, not a complete refutation of the fan-splitting conclusion.",
+      "verifiedLean": {
+        "file": "audit/counterexamples/FanLogDomainCheck.lean",
+        "sha256": "2448184cc3b0673260a5f9621a40f3e254e3968c8e872cefd1487651cbe74966",
+        "declarations": [
+          "zeroSignalHasNegativeLogWidth",
+          "zeroSignalParametersGiveZeroQ",
+          "correctedParametersGiveQAtLeastFour"
+        ],
+        "scope": "Arithmetic and parameter-domain checks; standard Lean axioms only, no full proof credit."
+      },
+      "minimalCorrection": "Require h\u22650, matching preceding Lemma 13.2; equivalently normalize a log-width bound to a nonnegative one before use, with every downstream bound checked.",
+      "status": "owner-approved source amendment, independently reviewed exact Lean translation; theorem proof still pending",
+      "approval": "Prior owner approval recorded in native statementAmendmentHistory; not a published author erratum.",
+      "downstreamAudit": "Review each application, including high-digit nonnegative-weight and zero-coefficient cases; never reuse the uncorrected statement."
+    },
+    {
+      "id": "PE-002",
+      "item": "CommonPrimeExplicitFormula",
+      "sourceLocator": "p. 10, One contour for both prime estimates; LaTeX label commonprime, paper.tex lines 723\u2013749 (especially 746\u2013749)",
+      "error": "The source bounds the omitted k\u22652 prime-power terms by exp(\u2212\u03b1t) p^(\u03b1k) sup_v exp(+\u03b1v)|W(v)|. Writing v=log(p^k)\u2212t, the displayed multiplier is exp(\u03b1v). The positive-exponent supremum actually implies |W(v)|\u2264exp(\u2212\u03b1v) sup_s exp(+\u03b1s)|W(s)|. This is an original-source inequality sign error, not a Lean elaboration issue.",
+      "witness": "Take \u03b1=1/4, p=2, k=2, t=log 4+2. Let W(v)=exp(1\u22121/(1\u2212(v+2)^2)) for |v+2|<1, and W(v)=0 otherwise. This is a standard smooth compactly supported bump, 0\u2264W\u22641, W(\u22122)=1, support [\u22123,\u22121]. Thus sup_v exp(\u03b1 v)|W(v)|\u2264exp(\u22121/4). At v=log 4\u2212t=\u22122, printed RHS \u2264exp(\u22121/2)exp(\u22121/4)=exp(\u22123/4)<1=LHS. All printed constraints t\u22650, p prime, k\u22652, 0<\u03b1<1/2 and smooth compact support are satisfied.",
+      "minimalCorrection": "Replace sup_v e^(+\u03b1v)|W(v)| by sup_v e^(\u2212\u03b1v)|W(v)| in the formula error term and omitted-term inequality. Then |W(v)|\u2264e^(\u03b1v) sup_s e^(\u2212\u03b1s)|W(s)| gives the stated p^(\u03b1k)e^(\u2212\u03b1t) factor and R(\u2212\u03b1). Alternatively retaining +\u03b1 gives opposite growth factor, not the claimed estimate.",
+      "verifiedLean": {
+        "file": "audit/counterexamples/PrimeWeightSignCounterexample.lean",
+        "sha256": "d30c60e98f3596d9f43e536f13951cc25e24fa6a6b1ef617ac7c106aeb8a2abc",
+        "declarations": [
+          "CFPError.smooth",
+          "CFPError.compact",
+          "CFPError.sup_eq",
+          "CFPError.counterexample"
+        ],
+        "scope": "Mathlib smooth compact bump B centered -1 with inner radius 1, outer radius 2; W(v)=exp(-v/4)B(v). alpha=1/4, p=2, k=2, t=log 4+1; positive-weight supremum exactly 1, LHS exp(1/4)>printed RHS exp(-1/4). Compile exit 0 and standard axioms only."
+      },
+      "downstream": "CommonPrimeExplicitFormula exact reviewed type uses weightedValues = range exp(+\u03b1v)*norm W. Need source amendment gate if final theorem cannot be proved as stated; inspect all downstream uses of the error bound (prime excess, finite prime comparison, reduction) for repaired sign. This counterexample refutes the displayed intermediate inequality; no final explicit-formula counterexample or RH conclusion has been verified yet.",
+      "status": "Exact original uniform claim formally refuted. Minimal owner-approved sign-only source amendment accepted by two fresh independent reviewers; full exact corrected theorem now passed native compiler and standard-axiom audit.",
+      "downstreamAudit": "PrimeExcess lines 797\u2013815 Gaussian convolution of indicator [0,b], b=log q>0: corrected supremum <= exp(cT0 alpha^2/2) via Gaussian moment and exp(-alpha u)<=1 for u in [0,b]; preserves same asymptotic rate. Fixed test function use lines 902\u2013915: corrected finite sup absorbed into existing O_{phi,eta}. Full exact downstream proofs pending.",
+      "fullUniformRefutation": {
+        "file": "audit/counterexamples/PrimeFormulaUniformRefute/FullRefute2.lean",
+        "sha256": "b3d5de04329b1b1149610952539146dc48e4712990a7d28ca7a7d01e486859f9",
+        "supportFile": "audit/counterexamples/PrimeFormulaUniformRefute/Base.lean",
+        "supportSha256": "5b0103424bd9b467fcbb29ee0ef72c96cda9b7819a4b2ded0732d860f34b24d8",
+        "declaration": "CPFRefuteActual.not_original : \u00ac CPFUniformRefute.Original",
+        "originalTypeSHA256": "a274d19a1cf82f10843367c32a0e1326c6bb2e945688a23856f6dfb934dd00f9",
+        "exactTypeIdentity": "Exact reviewed Lean type body matches byte for byte; no changed hypothesis.",
+        "proof": "Translate smooth nonnegative compact W0 by M, use t=s+M. Original uniform constant C is fixed before W and t; actual prime/zero expressions and first error term invariant, positive-weight second term tends to zero as M\u2192\u221e. Thus prime discrepancy O(exp(-3s/2)). Checked all-powers contour formula also gives this bound. Positive omitted contribution at s=k log 2 is at least log(2)*2^(-k), contradicting O(2^(-3k/2)). All bridges and final refutation compile, standard axioms only.",
+        "scope": "Full reviewed uniform endpoint is false. The printed direct bound is unconditionally false; uniformity in W is required by variable Gaussian downstream. If big-O constant were W-dependent, translated-family argument would not refute that weaker statement, but downstream variable-family use needs uniform control."
+      },
+      "approval": "Ian explicitly approved the precise sign correction on 2026-12-24 at 16:34 AEDT. Original claim and counterexample are retained. Native amendment request/review still required; no amended Lean type or proof prematurely installed.",
+      "nativeAmendmentRequestId": "f8717bbde90c7f2b4b279805954c8bec7fbcae9c5fffdaad279414dc593b41b1",
+      "nativeApprovedEnglish": "Let $W$ be smooth and compactly supported, or an bounded interval indicator\nconvolved with a Gaussian. Write\n$\\widehat W(z)=\\int_{\\mathbb{R}}W(v)e^{zv}\\,\\mathrm{d} v$ and fix $0<\\alpha<1/2$.\nFor $t\\ge0$,\n\\begin{equation}\\tag{3.4}\n \\begin{aligned}\n \\sum_p\\frac{\\log p}p W(\\log p-t)\n &=\\widehat W(0)-\\sum_\\rho m_\\rho\\widehat W(\\rho-1)e^{(\\rho-1)t}\\\\\n &\\quad+O\\left(e^{-3t/2}M(W)+e^{-\\alpha t}R(-\\alpha)\n                          \\sup_v e^{-\\alpha v}|W(v)|\\right),\\\\\n M(W)&=\\int_\\mathbb{R}(1+|y|)^{A_0}|\\widehat W(-3/2+iy)|\\,\\,\\mathrm{d} y .\n \\end{aligned}\n\\end{equation}\nHere $A_0$ is a fixed polynomial growth exponent from\nSection 3.1, and $\\rho$ runs over distinct zeros of\n$\\Xi$. As in [OAI], (3.8), first include every prime power $p^k$ with weight $(\\log p)/p^k$.",
+      "nativeOriginalEnglish": "Let $W$ be smooth and compactly supported, or an bounded interval indicator\nconvolved with a Gaussian. Write\n$\\widehat W(z)=\\int_{\\mathbb{R}}W(v)e^{zv}\\,\\mathrm{d} v$ and fix $0<\\alpha<1/2$.\nFor $t\\ge0$,\n\\begin{equation}\\tag{3.4}\n \\begin{aligned}\n \\sum_p\\frac{\\log p}p W(\\log p-t)\n &=\\widehat W(0)-\\sum_\\rho m_\\rho\\widehat W(\\rho-1)e^{(\\rho-1)t}\\\\\n &\\quad+O\\left(e^{-3t/2}M(W)+e^{-\\alpha t}R(-\\alpha)\n                          \\sup_v e^{\\alpha v}|W(v)|\\right),\\\\\n M(W)&=\\int_\\mathbb{R}(1+|y|)^{A_0}|\\widehat W(-3/2+iy)|\\,\\,\\mathrm{d} y .\n \\end{aligned}\n\\end{equation}\nHere $A_0$ is a fixed polynomial growth exponent from\nSection 3.1, and $\\rho$ runs over distinct zeros of\n$\\Xi$. As in [OAI], (3.8), first include every prime power $p^k$ with weight $(\\log p)/p^k$.",
+      "nativeDecision": "Owner approval recorded by decide-statement; original English differs only by negative exponent in weighted supremum.",
+      "reviewedCorrection": "audit/corrections/CommonPrimeExplicitFormula.json",
+      "correctedProofSha256": "3778409771c032323a63cec07793fba2882046edd61ddf09d9e07b3f5b1ab896",
+      "correctedProofReceiptSha256": "a29b867b7afbeb2d95dcb0b2d2e308c93eaaaee36e39feff80d01d4dc3416d80"
+    }
+  ],
+  "translationErrors": [
+    {
+      "id": "TE-001",
+      "item": "DirectSumsOnASubset",
+      "sourceLocator": "Lemma 4.3 p.15; paper.tex 965\u2013977, 1106\u20131117",
+      "error": "Original Lean translation reversed the monotonicity under coordinate inclusion. The source convention is nonincrease under a local operation. This is not a demonstrated mathematical error in the original paper.",
+      "witness": "J=Fin 2, dimension-dependent Q=log(product of dimensions) on nonempty formats (bottom on empty format), W=0, sigma=2, constant tensors of dimensions (1,2),(2,1). Old Lean endpoint forces 3=2\u221a2, false.",
+      "verifiedLean": {
+        "file": "audit/counterexamples/DirectSumsTranslationCounterexample.lean",
+        "sha256": "d229a35e16284772f8c83c9fe3bd5ede5c211ae552f44d2f7e2a0b94efba2ace",
+        "declaration": "DirectSumsCounterexample.not_endpoint",
+        "scope": "Exact original Lean translation formally refuted with standard axioms only."
+      },
+      "minimalCorrection": "Reverse only inclusion inequality; preserve projection, permutations and every other hypothesis/conclusion.",
+      "reviewedCorrection": "audit/corrections/DirectSumsOnASubset.json",
+      "status": "both native fresh reviewers accepted exact corrected type; full corrected proof now compiled and axiom-checked",
+      "correctedProofSha256": "11e022506fccef777fea5f519a2df5f3805ba2262b8b8f7e56089b867149275a"
+    },
+    {
+      "id": "TE-002",
+      "item": "Selection",
+      "sourceLocator": "Lemma 4.5 (Selection), pp. 16\u201317, paper.tex lines 1187\u20131236, especially 1208\u20131213",
+      "error": "Exact Lean translation concludes that H/w is a log spectral point on B; source wording \"Here H/w is a log spectral point on B\" is more naturally a premise, and proof evaluates the absolute-value trick at H, requiring this spectral behavior. The exact translated conclusion is false when all F in K have zero width on B. Source ambiguity remains; not classified as a proven paper error.",
+      "witness": "Take k=Q, J=Fin 3, B={0,1}, K singleton actual rank spectral point of flattening between B and its complement, subset tensors over the full subfield. Every extended nonzero tensor from B has rank 1. Prescribe upper and lower bound 1 for every class of rank 1, and H(X)=1 on each nonzero class of B. Strict product comparison antecedent is impossible for these entries; some positive lower bound holds. H(Delta_B(2))=1, w=1/log 2>0. Any spectral point G on B has G(unit)=1, log G(unit)=0, but claimed equality to H(unit)/w forces log 2.",
+      "verifiedLean": {
+        "file": "audit/counterexamples/SelectionTranslationCounterexample.lean",
+        "sha256": "f535820e5632d9b74f8516b3331c20b7dad6fa384dca5800c6bfc45c597ffab1",
+        "declarations": [
+          "SelectionCounter.Fspec",
+          "SelectionCounter.ext_rank",
+          "SelectionCounter.original_false"
+        ],
+        "scope": "Exact reviewed proposition specialized to Type universe, actual flattening spectral point, literal endpoint negation; standard axioms only. Local StrictComparison previously verified using Mathlib. Native helper receipt SHA retained."
+      },
+      "minimalCorrection": "Treat H/w is a log spectral point on B as an explicit premise on the exactly prescribed subset log values, consistent with source proof evaluating the absolute trick at H. Keep actual simultaneous tests and proportionality unchanged; native source-faithful translation review required.",
+      "status": "Both fresh reviewers accepted exact corrected type and full corrected theorem has compiled and passed native standard-axiom audit.",
+      "independentCorroboration": {
+        "file": "audit/counterexamples/SelectionSingletonCounterexample.lean",
+        "sha256": "bde03a5206d11ccf93a10934e9da3fdc903c7ef1f2c7fbdd8dee9534c3b1fb92",
+        "declaration": "SelBad.exact_refute",
+        "witness": "Rationals, Fin 2 party set, singleton B, singleton actual rank spectral point, H constant 1. Positive asserted H width but G(unit) must have log 0. Compiled standard axioms only."
+      },
+      "reviewedCorrection": "audit/corrections/Selection.json",
+      "correctedProofSha256": "de57ed83f0062178e91e67af76c78ebc7b1d2c2f0be2901c9d21545dabe10db2"
+    }
+  ],
+  "unresolvedSourceErrors": [],
+  "translationElaborationCorrections": [
+    {
+      "id": "TEC-001",
+      "item": "TapsAndProfiles",
+      "sourceLocator": "Lemma 6.2 (Taps and profiles), p.26, source \u00a76.1\u20136.2",
+      "issue": "In the n-ary linear combination, the polynomial variable type of MvPolynomial.C (coeff j) was left implicit. Exact prior type isolated under import Mathlib fails with a stuck HMul instance because the first polynomial variable type remains metavariable. Both independent reviewers confirmed the original mathematical endpoint and checked elaboration of the corrected declaration. The only textual change is an explicit \u03c3 := Sum R M on C. No source mathematical claim changed.",
+      "diagnostic": "Original type fails isolated Lean elaboration; this is not a mathematical counterexample, since the expression did not elaborate as a theorem declaration.",
+      "reviewedCorrection": "audit/corrections/TapsAndProfiles.json",
+      "status": "both native independent reviewers accepted exact corrected type; full corrected endpoint now native build and standard axiom checked",
+      "isOriginalPaperError": false,
+      "correctedProofSha256": "4599d41dc0328f37a6a72c6fb6eeb3c3cb949e816e1e5bc4950fc56b3440f93b"
+    }
+  ]
+}

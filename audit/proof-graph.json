@@ -1,0 +1,1994 @@
+{
+  "checkpoint": "step4.json",
+  "routes": [
+    {
+      "id": "EnePaperRiemannHypothesis",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "PrimeExcess",
+        "FinitePrimeComparison",
+        "Reduction",
+        "ArithmeticUpperBound",
+        "AssembledFamilyAdmissibility",
+        "GeometricLowerBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "WittProductAndGhostLaws",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MatrixDirectSumTensorProductAndGhostTrace",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "CarryInvisibleToGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "LargestBasisWeightFromGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "UniformGhostDistanceBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EneRingOverArbitraryBase",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ArtinHasseEneProjector",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SlopeFiltration",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TwoCorrectionGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "ArtinHasseEneProjector",
+        "SlopeFiltration"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OptimalSlopeAndLeastLogarithmicDegree",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ArtinHasseEneProjector",
+        "SlopeFiltration",
+        "TwoCorrectionGhosts"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DigitIdempotentSummand",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase",
+        "ArtinHasseEneProjector",
+        "DigitSummandCoefficientDetermination"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DigitSummandCoefficientDetermination",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase",
+        "ArtinHasseEneProjector"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaContinuationAndFunctionalEquation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaContourBounds",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeWeightFirstGhost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeDirichletSeriesContinuation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "PrimeWeightFirstGhost"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "CommonPrimeExplicitFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "ZetaContourBounds",
+        "PrimeDirichletSeriesContinuation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeExcess",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "CommonPrimeExplicitFormula",
+        "NonrealZerosInOpenStrip",
+        "ZetaNonvanishingOnOne"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "NonrealZerosInOpenStrip",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaNonvanishingOnOne",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "FixedWeightPrimeEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContourBounds",
+        "CommonPrimeExplicitFormula",
+        "ZetaNonvanishingOnOne"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RiemannHypothesisBoundOnPrimeExcess",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FixedWeightPrimeEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SpectralCompactnessAndFlattenings",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "Separation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralCompactnessAndFlattenings"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "StrictComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralCompactnessAndFlattenings",
+        "Separation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DirectSumsOnASubset",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralSubsetWidths",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EneExactValueAndDistanceTest",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "UniformGhostDistanceBound",
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "Selection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "EneExactValueAndDistanceTest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "FieldChangeAndClosure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralIndexMotion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths",
+        "EneExactValueAndDistanceTest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralMetricLimits",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "FinitePrimeComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularPlane",
+        "BlockedSemiringPreorder",
+        "MinimalHomogeneousBlockedPlane",
+        "FinitePrimeHeightBound",
+        "FreeBinaryLabels",
+        "LabelledHeightInequality",
+        "SimultaneousSelection",
+        "SimultaneousLocalWidthCalibration"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TensorMoveFoldAndCoincidence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "JointMotion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "TensorMoveFoldAndCoincidence",
+        "TapsAndProfiles"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "WittLiftOfEvaluations",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "Reduction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FinitePrimeComparison",
+        "TensorMoveFoldAndCoincidence"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AdmissibleLocalSupremumBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FinitePrimeComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TwoPoints",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "AdmissibleLocalSupremumBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "WittAdelicComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittLiftOfEvaluations",
+        "AdmissibleLocalSupremumBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Reveal",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "JointMotion"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RevealCorollaries",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FirstGhostSummandForMultiplicity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "PrimeExcess"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HowAProductAccumulatesTags",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CountingTagsAlongAPath",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "HowAProductAccumulatesTags"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TagOriginIdempotentCounterexample",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "CountingTagsAlongAPath"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SectorPressureRepetitionAndAdditivity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SectorComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorPressureRepetitionAndAdditivity"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TapsAndProfiles",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TranslationOfIndependentVariables",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OneWirePressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "WirePressureMeasure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneWirePressure"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SymmetricAlgebraPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "LargestBasisWeightFromGhosts",
+        "Reduction",
+        "SectorComparison",
+        "TapsAndProfiles",
+        "WirePressureMeasure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CommonTranslateBasisAndPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "TranslationOfIndependentVariables",
+        "WirePressureMeasure",
+        "JointMotion"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "InsertingFormBasisWeight",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "TranslationOfIndependentVariables",
+        "WirePressureMeasure"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MaskEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TranslationOfIndependentVariables",
+        "SymmetricAlgebraPressure",
+        "CommonTranslateBasisAndPressure",
+        "InsertingFormBasisWeight"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MaskBasisSeriesQuotient",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "SymmetricAlgebraPressure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Envelopes",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaskEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "APrimeFieldRead",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reduction",
+        "SectorComparison",
+        "MaskEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PressureAtTheFullSlope",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TwoCorrectionGhosts",
+        "MarkedRowExchange",
+        "PairedRowsPressure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MarkedRowExchange",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WirePressureMeasure",
+        "APrimeFieldRead"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PairedRowsPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison",
+        "TapsAndProfiles",
+        "SymmetricAlgebraPressure",
+        "APrimeFieldRead",
+        "MarkedRowExchange"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ArbitraryMaskEnvelopeComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "MaskEstimate",
+        "Envelopes",
+        "PressureAtTheFullSlope"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Transfer",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "FirstGhostSummandForMultiplicity",
+        "WirePressureMeasure",
+        "APrimeFieldRead"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousTransfer",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Transfer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SensorActivationHeight",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WirePressureMeasure",
+        "Envelopes"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ActivationOnAnInterval",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "AdmissibleLocalSupremumBound",
+        "WittAdelicComparison",
+        "RevealCorollaries",
+        "MaskEstimate",
+        "Envelopes",
+        "ArbitraryMaskEnvelopeComparison",
+        "SimultaneousTransfer",
+        "SensorActivationHeight"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "EligibleCoordinateCertificate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrimeExcess",
+        "FixedWeightPrimeEstimates",
+        "Reduction",
+        "RevealCorollaries",
+        "FirstGhostSummandForMultiplicity",
+        "SectorComparison",
+        "MaskEstimate",
+        "APrimeFieldRead",
+        "Transfer",
+        "ActivationOnAnInterval"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ArithmeticUpperBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrimeExcess",
+        "FixedWeightPrimeEstimates",
+        "WittAdelicComparison",
+        "ActivationOnAnInterval",
+        "EligibleCoordinateCertificate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SharingFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "JointMotion",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FreeOperationsOnFiniteReads",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "SharingFormula"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DigitMomentBasis",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "LinearFormMarginalCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FieldChangeAndClosure",
+        "Reveal",
+        "FreeOperationsOnFiniteReads",
+        "DigitMomentBasis"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MaximumOfTwoReadProfiles",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "LinearFormMarginalCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PolynomialFirstTruncationAndFrobenius",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ProbeComparisons",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TagOriginIdempotentCounterexample",
+        "TapsAndProfiles",
+        "WirePressureMeasure",
+        "PolynomialFirstTruncationAndFrobenius"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RealizationOfDerivedDepths",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TagOriginIdempotentCounterexample",
+        "MaskEstimate",
+        "SharingFormula",
+        "PolynomialFirstTruncationAndFrobenius",
+        "ProbeComparisons"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CopyRecoveryFromShell",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaskEstimate",
+        "APrimeFieldRead",
+        "ProbeComparisons",
+        "RealizationOfDerivedDepths"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ExactCostForOneIndependentLabel",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneExactValueAndDistanceTest",
+        "ProbeComparisons",
+        "CopyRecoveryFromShell"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MirrorBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "Reveal",
+        "SelectedVectorCost",
+        "PermutedTensorLimit",
+        "PermutedWireCost",
+        "ReflectedSpectralStrip"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MidpointInsertionCriterion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "EneExactValueAndDistanceTest",
+        "Selection"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MidpointPowerRestriction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "GeodesicSpectralExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "SpectralMetricLimits",
+        "JointMotion",
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ShiftedCrossingIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "CrossingRationalExpansions",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ShiftedCrossingIdentity"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ExteriorGradingAsymptotic",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CrossingRationalExpansions"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EuclideanNormObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ShiftedCrossingIdentity",
+        "CrossingRationalExpansions",
+        "ExteriorGradingAsymptotic"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "GeodesicDistanceConvexity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "GeodesicSpectralExtension"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SectorsAndCurvature",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EuclideanNormObstruction",
+        "GeodesicDistanceConvexity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PlanarWidthFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FieldChangeAndClosure",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PolygonDifferenceBody",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SelectedVectorCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "GeodesicSpectralExtension",
+        "SectorsAndCurvature",
+        "PlanarWidthFormula",
+        "PolygonDifferenceBody"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PermutedTensorLimit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "SpectralMetricLimits",
+        "SelectedVectorCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PermutedWireCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PolygonDifferenceBody",
+        "PermutedTensorLimit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReflectedSpectralStrip",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "GeodesicSpectralExtension",
+        "PermutedTensorLimit",
+        "PermutedWireCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IndividualDigitAtReducedPrecision",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand",
+        "Reveal",
+        "RevealCorollaries",
+        "FilteredPowerResidueEstimate",
+        "HighDigitCorrectionKnown",
+        "HighDigitCorrectionSize"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReadIncrementChangeOfOrder",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BinarySplit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "ReadIncrementChangeOfOrder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousFanSplit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "SharingFormula",
+        "BinarySplit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredCircuitWidthAndError",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BinarySplit",
+        "SimultaneousFanSplit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SeedComparisonAndMirrorEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MirrorBound",
+        "SimultaneousFanSplit",
+        "FilteredCircuitWidthAndError"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighSeedPacketBounds",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimultaneousFanSplit",
+        "FilteredCircuitWidthAndError",
+        "SeedComparisonAndMirrorEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RetainedPacketFractionBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimultaneousFanSplit",
+        "HighSeedPacketBounds"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HorizontalBandPropagation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "SharingFormula",
+        "LinearFormMarginalCost",
+        "MaximumOfTwoReadProfiles",
+        "SimultaneousFanSplit",
+        "RetainedPacketFractionBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredPowerTangentDepth",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaximumOfTwoReadProfiles",
+        "PolynomialFirstTruncationAndFrobenius"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DisjointSlopeSubalgebras",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "HorizontalBandPropagation",
+        "FilteredPowerTangentDepth"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredProductIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ProbeComparisons",
+        "MirrorBound",
+        "SimultaneousFanSplit",
+        "SeedComparisonAndMirrorEstimate",
+        "RetainedPacketFractionBound",
+        "HorizontalBandPropagation",
+        "FilteredPowerTangentDepth",
+        "DisjointSlopeSubalgebras"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredPowerResidueEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "ProbeComparisons",
+        "SimultaneousFanSplit",
+        "SeedComparisonAndMirrorEstimate",
+        "HighSeedPacketBounds",
+        "FilteredProductIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OrderedSlopeFactorization",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FilteredPowerResidueEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OneSlotCancellation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OrderedSlopeFactorization"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BitPolynomialIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneSlotCancellation"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DividedPowerExponentialLaw",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BitPolynomialIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompactifiedMomentumDirection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SeedComparisonAndMirrorEstimate",
+        "OrderedSlopeFactorization"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IntegralLinearCircuitAgreement",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BitPolynomialIdentity",
+        "CompactifiedMomentumDirection"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FewerThanMPadsTagBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CountingTagsAlongAPath",
+        "FilteredPowerResidueEstimate",
+        "DividedPowerExponentialLaw",
+        "IntegralLinearCircuitAgreement"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LocalUniqueness",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OrderedSlopeFactorization",
+        "FewerThanMPadsTagBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ConfinedGateQuotientVanishing",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LocalUniqueness"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PadDisplacementBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FilteredPowerResidueEstimate",
+        "LocalUniqueness",
+        "ConfinedGateQuotientVanishing"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CancellationWithoutAuxiliarySplits",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DividedPowerExponentialLaw",
+        "IntegralLinearCircuitAgreement",
+        "FewerThanMPadsTagBound",
+        "LocalUniqueness",
+        "ConfinedGateQuotientVanishing",
+        "PadDisplacementBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitCorrectionKnown",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CancellationWithoutAuxiliarySplits"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitSplitCount",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ReflectedSpectralStrip",
+        "SimultaneousFanSplit",
+        "PadDisplacementBound",
+        "HighDigitCorrectionKnown"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitCorrectionSize",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ReflectedSpectralStrip",
+        "SeedComparisonAndMirrorEstimate",
+        "DividedPowerExponentialLaw",
+        "HighDigitCorrectionKnown",
+        "HighDigitSplitCount"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundedExactCarry",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reveal",
+        "IndividualDigitAtReducedPrecision",
+        "HighDigitCorrectionSize"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AssembledFamilyAdmissibility",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "HighDigitCorrectionSize",
+        "BoundedExactCarry"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SuccessiveCarryReadEquivalence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand",
+        "IndividualDigitAtReducedPrecision",
+        "BoundedExactCarry"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CostOfAPerturbedDigit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "FreeOperationsOnFiniteReads",
+        "MaximumOfTwoReadProfiles"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "GeometricLowerBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "IndividualDigitAtReducedPrecision",
+        "HighDigitCorrectionSize",
+        "AssembledFamilyAdmissibility",
+        "SuccessiveCarryReadEquivalence",
+        "CostOfAPerturbedDigit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Separation",
+        "StrictComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EvenRadixModularComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion",
+        "SpectralMetricLimits",
+        "ModularComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularGeodesicExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction",
+        "GeodesicSpectralExtension",
+        "ModularComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularPlane",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "ModularIdentityRankObstruction",
+        "AccelerationIfThePlaneIsAbsent",
+        "ControllerIdentityDecomposition"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularTreeObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorsAndCurvature",
+        "ModularGeodesicExtension"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularIdentityRankObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "AccelerationIfThePlaneIsAbsent",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "SignedTraceVerification",
+        "Compression",
+        "SparseCompaction",
+        "SortingLongerLists",
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations",
+        "OneDescent",
+        "SubstitutedCellRankCut",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SignedTraceVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "WireSubstitutions",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularComparison",
+        "ModularTreeObstruction"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PrecisionForASimultaneousSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Compression",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution",
+        "SixVertexEnergyInequality",
+        "CompressionEnergyDecrease",
+        "TreePortGraph",
+        "IteratedCompressionBlock",
+        "CompressionLoadHalving"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DistanceToWireWidthSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SixVertexEnergyInequality",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompressionEnergyDecrease",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SixVertexEnergyInequality"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TreePortGraph",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution",
+        "CompressionEnergyDecrease"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IteratedCompressionBlock",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TreePortGraph"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompressionLoadHalving",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrecisionForASimultaneousSubstitution",
+        "IteratedCompressionBlock"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SparseCompaction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SortingLongerLists",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SparseCompaction"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OneCompressionStep",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "SortingLongerLists",
+        "TaggedCallTraceVerification",
+        "PackedTaskVerification"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TaggedCallTraceVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SortingLongerLists"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PackedTaskVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "TaggedCallTraceVerification"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReductionOfTaggedPermutations",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LinearControlRoutingLayout",
+        "ConstrainedColumnCoordinates",
+        "ParallelLineDistanceIdentity",
+        "RoutingProbeDivergenceBound",
+        "FailingBallWireSubstitution",
+        "RoutingPotentialVariation",
+        "RoutingProbeRoundSaving",
+        "BoundedRoutingRoundsAndCost",
+        "DelayedTaggedCallVolume"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LinearControlRoutingLayout",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SignedTraceVerification"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ConstrainedColumnCoordinates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "LinearControlRoutingLayout"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ParallelLineDistanceIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ConstrainedColumnCoordinates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingProbeDivergenceBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ConstrainedColumnCoordinates",
+        "ParallelLineDistanceIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FailingBallWireSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions",
+        "RoutingProbeDivergenceBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingPotentialVariation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RoutingProbeDivergenceBound",
+        "FailingBallWireSubstitution"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingProbeRoundSaving",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RoutingProbeDivergenceBound",
+        "RoutingPotentialVariation"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundedRoutingRoundsAndCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrecisionForASimultaneousSubstitution",
+        "SparseCompaction",
+        "RoutingProbeRoundSaving"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DelayedTaggedCallVolume",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SortingLongerLists",
+        "OneCompressionStep",
+        "BoundedRoutingRoundsAndCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OneDescent",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "SparseCompaction",
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations",
+        "SubstitutedCellRankCut",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SubstitutedCellRankCut",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BenesSlotPermutationNetwork",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ControllerReplacementErrorBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "AccelerationIfThePlaneIsAbsent",
+        "SignedTraceVerification",
+        "OneDescent"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LinearSelectedPortRouter",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "JointTaskLoadBalancing",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LinearSelectedPortRouter"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ControllerIdentityDecomposition",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularIdentityRankObstruction",
+        "ControllerReplacementErrorBound",
+        "LinearSelectedPortRouter",
+        "JointTaskLoadBalancing"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparisonRationalMapRounding",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "BlockedSemiringPreorder",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularComparison",
+        "BlockedComparisonRationalMapRounding"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparisonBatching",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BlockedSemiringPreorder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Separation",
+        "StrictComparison",
+        "ModularComparison",
+        "BlockedSemiringPreorder",
+        "BlockedComparisonBatching"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedGeodesicExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction",
+        "GeodesicSpectralExtension",
+        "SectorsAndCurvature",
+        "ModularGeodesicExtension",
+        "BlockedComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MinimalHomogeneousBlockedPlane",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "PlanarWidthFormula",
+        "ModularPlane",
+        "BlockedSemiringPreorder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FinitePrimeHeightBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "JointMotion",
+        "PlanarWidthFormula",
+        "MinimalHomogeneousBlockedPlane",
+        "BoundaryComparison",
+        "SimulationOnBoundedBlocks",
+        "SmallTileTermNormBound",
+        "SimultaneousRounding"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SquareEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "SectorsAndCurvature",
+        "BarycenterConvexity",
+        "SmoothedPlacementConvergence",
+        "ShortDisplacementEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BarycenterConvexity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorsAndCurvature"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SmoothedPlacementConvergence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "BarycenterConvexity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ShortDisplacementEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion",
+        "SpectralMetricLimits",
+        "SmoothedPlacementConvergence"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundaryComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneExactValueAndDistanceTest",
+        "BlockedComparison",
+        "MinimalHomogeneousBlockedPlane",
+        "SquareEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimulationOnBoundedBlocks",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "BoundaryComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SmallTileTermNormBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimulationOnBoundedBlocks"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousRounding",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ControllerIdentityDecomposition",
+        "BlockedComparison",
+        "BoundaryComparison",
+        "SimulationOnBoundedBlocks",
+        "SmallTileTermNormBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DirectionalBinaryCodeBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "JointMotion",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FreeBinaryLabels",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MinimalHomogeneousBlockedPlane",
+        "FinitePrimeHeightBound",
+        "DirectionalBinaryCodeBound",
+        "ParityCodeExactPrice"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ParityCodeExactPrice",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "MinimalHomogeneousBlockedPlane",
+        "DirectionalBinaryCodeBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LocalDecompositionEnvelope",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "MinimalHomogeneousBlockedPlane"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LabelledHeightInequality",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FreeBinaryLabels",
+        "LocalDecompositionEnvelope"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousSelection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LocalDecompositionEnvelope",
+        "LabelledHeightInequality"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousLocalWidthCalibration",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths",
+        "SimultaneousSelection"
+      ],
+      "status": "pending"
+    }
+  ],
+  "note": "Shareable dependency/status projection of the native plan, not final independent proof-graph verification."
+}

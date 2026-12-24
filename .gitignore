@@ -13,3 +13,6 @@
 *.tmp
 .env
 .env.*
+
+# Raw native coordinator graph; shareable projection belongs in audit/.
+/proof-graph.json

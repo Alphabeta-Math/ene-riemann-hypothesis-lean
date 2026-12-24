@@ -1,0 +1,2696 @@
+{
+  "schemaVersion": 1,
+  "checkpointAt": "2026-12-24T07:44:55.728841+00:00",
+  "workflowStep": 4,
+  "status": "in_progress",
+  "article": {
+    "title": "The eñe product and the Riemann hypothesis",
+    "author": "Antoine-Auguste Le Blanc",
+    "version": "2612.02867v1",
+    "record": "https://hexagonmath.org/2612.02867v1",
+    "license": "CC BY 4.0"
+  },
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlibRevision": "6174942a3eb82a0cae809731eeda21bf09eece8c",
+  "driverRevision": "3d14382aecf52ff283c749289d44ed1bd5905b41",
+  "translatedCount": 189,
+  "verifiedProofCount": 57,
+  "plannedCount": 189,
+  "verifiedProofs": {
+    "EneRingOverArbitraryBase": {
+      "source": "Proofs/EneRingOverArbitraryBase.lean",
+      "sourceSha256": "0b5c10f5bb016b0cdf3dfbe771cf1ee5d0d559d776d0fd78b9a1ae34627fdb04",
+      "reviewedTypeSha256": "f9a602a8bb24158bb1d99c6cdca70545bd087cb58fc2b5f511d64ca631de4c28",
+      "compiledArtifactSha256": "ecf43d1106e5ab8b427fe481ec839af7a9ca6ee463850f1fdc4d12a55d40b003",
+      "nativeCompileReceiptSha256": "a6cf933791c2ff2290e07675b72286c8e903875c1ec915fd41cc169a409328ce",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'EneRingOverArbitraryBase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ZetaContinuationAndFunctionalEquation": {
+      "source": "Proofs/ZetaContinuationAndFunctionalEquation.lean",
+      "sourceSha256": "c87c100d1cdace3f1c3b6e06b6adc07b357a57a92488f03abb4efcfa5257481f",
+      "reviewedTypeSha256": "589d0ce0487bbfe786f44d7dda73b8a5819c1ade460b40989ed284365c6f181e",
+      "compiledArtifactSha256": "aad019334675d08e550b73888d977ce82e66e822d0284ef8e0489115fbde8b00",
+      "nativeCompileReceiptSha256": "ba78727f9ad4b4b691e384e46897c7de6f0c81f5c9eaf0808e7161f060e849da",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ZetaContinuationAndFunctionalEquation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ZetaNonvanishingOnOne": {
+      "source": "Proofs/ZetaNonvanishingOnOne.lean",
+      "sourceSha256": "74bae7d48743080c6813816aa4567233358f0ede8ae5bf1e6b3a58d564211085",
+      "reviewedTypeSha256": "29272dd1a9993d3a9b3e1d9ac46cf7b5e971b06f5fe312aba8a41a2542dd412b",
+      "compiledArtifactSha256": "2ad6c14d65254ad4bc22fe75777186a6cc85a78421dfbd7a2ac5511a746a6702",
+      "nativeCompileReceiptSha256": "7ec43f92204741474d9d6d687412c4fe7e531b1007de2e1efa70f7916efdb419",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ZetaNonvanishingOnOne' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SpectralCompactnessAndFlattenings": {
+      "source": "Proofs/SpectralCompactnessAndFlattenings.lean",
+      "sourceSha256": "5addd0ff524ce4b834be1e937917fbfee8a5f005fdc74c1069027f582fa2eeb1",
+      "reviewedTypeSha256": "1e79c9e64c0ac3c0f1076f719a76968b8510d86fdc02b47f966adcba36b776a9",
+      "compiledArtifactSha256": "54982794d8be1114b6dbbba257b714edca842950ec0046f783913a6941946b53",
+      "nativeCompileReceiptSha256": "361d2e2cab6c393eb9e82188fe1e2132bf601d067de57d2b34d33011cf0bd726",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SpectralCompactnessAndFlattenings' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DirectSumsOnASubset": {
+      "source": "Proofs/DirectSumsOnASubset.lean",
+      "sourceSha256": "11e022506fccef777fea5f519a2df5f3805ba2262b8b8f7e56089b867149275a",
+      "reviewedTypeSha256": "f4baae8b2f702e75ab7b7334528759bf26f2f2b7531ceac1ab76bf747434f33f",
+      "compiledArtifactSha256": "475cba7cbb9141bcc6ec3819bcc1e46d47192b43675eaf740a16095a04998a42",
+      "nativeCompileReceiptSha256": "463f5f036bc6c55aef7c0de01704282ec0852fffa2322396fd5df23c5ddbc607",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'DirectSumsOnASubset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SectorPressureRepetitionAndAdditivity": {
+      "source": "Proofs/SectorPressureRepetitionAndAdditivity.lean",
+      "sourceSha256": "d9d65d6530a76bb2a2aba4d11bbf793ed31f61c70450d4421c080c4e46b5de2c",
+      "reviewedTypeSha256": "81e4714ac66653b2b4d1c967fd27ad6c2cdbd36b10a9e61529a3aee3ab305ba5",
+      "compiledArtifactSha256": "b4c1e3b28c3cd5369c24ccf3ed0161fd447b060c5e13f441d5e08d0d55895cec",
+      "nativeCompileReceiptSha256": "c2da7d568651de605199a804c0ecfa964806f70286655828c27e8c2ec99feef4",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SectorPressureRepetitionAndAdditivity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ShiftedCrossingIdentity": {
+      "source": "Proofs/ShiftedCrossingIdentity.lean",
+      "sourceSha256": "c644fead8efea81bffbdfb4e96865c0ddaf2c9652907579e7c5cde4915be34c4",
+      "reviewedTypeSha256": "51234e9e7e817fa8693915da2a7b90954dbdc8a56f12ab9b54847e27db3e0c60",
+      "compiledArtifactSha256": "4ce3a65a208478c7b7fd43663e1373254c1b14a6942583dcfdc89e35ce256961",
+      "nativeCompileReceiptSha256": "b4e70f6931699af7877fbd5826733096eddc11895734f4c30891f8f894df68be",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ShiftedCrossingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "PolygonDifferenceBody": {
+      "source": "Proofs/PolygonDifferenceBody.lean",
+      "sourceSha256": "1a28c4107779eea7fe08d07ac00de9d78269c71f000c6e7546cc13680da126e9",
+      "reviewedTypeSha256": "e4d64ff2f39dc2723647b39b3ed69a31be96f2f32e5751a1eb597fe853d4b6ab",
+      "compiledArtifactSha256": "8541f364532d3e792d16493674f537f485f3846f3ba17d0a5bf39a83c48c5347",
+      "nativeCompileReceiptSha256": "ad553c966accfc5624c2ea1b6f29e1eb75d20238d77e63f3e38cc24eebb4f83b",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'PolygonDifferenceBody' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ModularIdentityRankObstruction": {
+      "source": "Proofs/ModularIdentityRankObstruction.lean",
+      "sourceSha256": "660c3ef0dc6d7bae0c4a3e65fcd2ce18cbbb9fd35dafa65acb530e1b04dd1582",
+      "reviewedTypeSha256": "14a9bfde06c2c79cd67a139fc34067c655c31f0697b4efa172eb25ef7c21df8b",
+      "compiledArtifactSha256": "e7b89ce4296c9dec338cb36ad1f66cc03171978b077482af81d08346413dfccc",
+      "nativeCompileReceiptSha256": "3105dfba93f0aaa4a01eda60f05cb9214359265a412ed12b433c6ece0461fe0b",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ModularIdentityRankObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SignedTraceVerification": {
+      "source": "Proofs/SignedTraceVerification.lean",
+      "sourceSha256": "d391719f9fe7b4afce18e479fede1acb42140fb45340cdcf1b97f5e93699e69b",
+      "reviewedTypeSha256": "8a7881afe30d2dd70ec55f5dea5a29424340e73925f1af55afa8e5d392a72f20",
+      "compiledArtifactSha256": "d7ebdd6b949735754e1a3cee46f8e9fe39cef91cb0e11aa5d498225db2d0c0e4",
+      "nativeCompileReceiptSha256": "d3dd4dbe22ff6a9ed3fda38621f78cf1eef0d6e3aaf14758cd117ae5220c5a6f",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SignedTraceVerification' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SparseCompaction": {
+      "source": "Proofs/SparseCompaction.lean",
+      "sourceSha256": "e32b1d4997553273a11d5d87ffc007e4826a41d0a07a53120e3e7b7ee4213a97",
+      "reviewedTypeSha256": "bec634ca47889ac308c1ec8be714365ef4f23be54f46e8fbc16bdc0c294a2022",
+      "compiledArtifactSha256": "5640e3894f12b254998a7834bc285223740dd6d19c2fe1aabda25a51dfb874a9",
+      "nativeCompileReceiptSha256": "a3fe1701ff2a285abc744e8d7474bc566e80b8a4e033f5051242b3afdf5efe90",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SparseCompaction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BenesSlotPermutationNetwork": {
+      "source": "Proofs/BenesSlotPermutationNetwork.lean",
+      "sourceSha256": "d616be0a4651fcd52d4715628d400dec6c58cb9be5a61f28884d68768b7792a5",
+      "reviewedTypeSha256": "66d6717343102dd948d753991f72bfbf687e028a2821cc44f1952e5ca5af09f2",
+      "compiledArtifactSha256": "b13e3f7068b5bb79c3104e7e846621ca6d29ea68e412b9967ed0e2f4dc3bc895",
+      "nativeCompileReceiptSha256": "303ffd6bc5f2218859f86d7a58b4471b4e993cd001e4497d67545c21b4f514bf",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'BenesSlotPermutationNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BlockedComparisonRationalMapRounding": {
+      "source": "Proofs/BlockedComparisonRationalMapRounding.lean",
+      "sourceSha256": "f13ea980eab0f134706a1ffbb90067422e49346276d4b0a7722271cecb99334b",
+      "reviewedTypeSha256": "3f82065d6dae0c8587122783185d2ea35fd1de6eae9ec5e6c422985479b0643d",
+      "compiledArtifactSha256": "d3ad6cacc862f9e3c0cf0abf450fdc72a5b7d94a1f81080a358c6bea31c468c2",
+      "nativeCompileReceiptSha256": "ec99750616a243994902e07aadf1532f07ddad953c84132596207b3f05f564ff",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'BlockedComparisonRationalMapRounding' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "WittProductAndGhostLaws": {
+      "source": "Proofs/WittProductAndGhostLaws.lean",
+      "sourceSha256": "12fb000cd4351aaf8db17cbf3129a5842fdf13eb8a815f838c18e2cc9a6f794f",
+      "reviewedTypeSha256": "5c365cda40b36ef5d5059b9e6645edddb4da6eb0af6ca13f14b738ee4d7942d9",
+      "compiledArtifactSha256": "35d0ad6d727cb9fa89d4b974589e5f3930801f89bb57e006061bbe5a727f7f9c",
+      "nativeCompileReceiptSha256": "772b14d960d77606016a11ea3614a8b23d1fdbc92f92dd5b6985abc631718648",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'WittProductAndGhostLaws' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ArtinHasseEneProjector": {
+      "source": "Proofs/ArtinHasseEneProjector.lean",
+      "sourceSha256": "91a649616c42f8da6df39e7d9cfac257d9a8059c496ea21f6a5a8262c62de3b9",
+      "reviewedTypeSha256": "9acc89961d217287a5c994ee184b69cbc1f8d57448020aade8aab05b87d55bd5",
+      "compiledArtifactSha256": "ccbf46776ce1d5a1114f22890b0254864f2367d96758359276e829dc0a12c390",
+      "nativeCompileReceiptSha256": "37b9e14eea9b783554a760c5bc6f8c41b15f516fb40864471f3c467d361a3197",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ArtinHasseEneProjector' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SlopeFiltration": {
+      "source": "Proofs/SlopeFiltration.lean",
+      "sourceSha256": "6a0c3199592a0449da41d30957382d876fb2d124ef6fbca16c00d08ea75f9f8b",
+      "reviewedTypeSha256": "d15fce2e0e12d8e8fd210349326197de555ea7154c5649c5cf9c36fe4caeba8b",
+      "compiledArtifactSha256": "8732b1f0006fe29c5424198b2e3570dfb4c5159be75035b8720a7ee0ff63c674",
+      "nativeCompileReceiptSha256": "21850c10df1e6aa9c5fd8e60050fe614b1db996ae012db344e58fe056c0cb7e7",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SlopeFiltration' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ZetaContourBounds": {
+      "source": "Proofs/ZetaContourBounds.lean",
+      "sourceSha256": "0c7a6e20701dee6cf8bc118129d1d1c14987e959b794c6d7dafc03d1752d5a48",
+      "reviewedTypeSha256": "08e6821e2cd76f510a7bcd9403bd51714ecace1300ad265e01975f3a54f797f6",
+      "compiledArtifactSha256": "8b021e71b505596ff7719fd4ee97a3ca915ff6e45113cd0c31100bc5fbb96f7a",
+      "nativeCompileReceiptSha256": "ac0ca87e244103397663c3249bd5088a58af1234ad975ccda1189f1088820b0b",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ZetaContourBounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "NonrealZerosInOpenStrip": {
+      "source": "Proofs/NonrealZerosInOpenStrip.lean",
+      "sourceSha256": "a0f8d1170cfc91f8a9738587ad749e6edfbf35b1eae7585bcec6632732718c91",
+      "reviewedTypeSha256": "273a83d5ed190cecaf479c68b866f6efaf123ebb9ac048c4d2691450f22b94f1",
+      "compiledArtifactSha256": "51c8318dd342dfb604fe6bce00dc4e0d7c110ba6ab503c58cd2cfdf41d1936e4",
+      "nativeCompileReceiptSha256": "5e779bcd46a5e0699608ee88f7271ff25fbc1addaed4be8b7a5a54f34b0198d0",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'NonrealZerosInOpenStrip' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "Separation": {
+      "source": "Proofs/Separation.lean",
+      "sourceSha256": "3486c197128918ffe9faec4f059a824caebe2749ee8b6390e88c4e802865249a",
+      "reviewedTypeSha256": "5a918a656d97b05666e8cfe869e9dccafc4e2cdc87e272c2b6a269d9446db5bf",
+      "compiledArtifactSha256": "728c8f061c72adcefb8216553c6cf72e2ace02f478121d9369386e2034a1670a",
+      "nativeCompileReceiptSha256": "0bc58d4a56735b0b85cbc10fae1b11c0dc130bc33840a7fee063b636964baf54",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'Separation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SpectralSubsetWidths": {
+      "source": "Proofs/SpectralSubsetWidths.lean",
+      "sourceSha256": "0fb0ac60b359334be86f1edf830c3445635a3015cfeccab80824c437c93ed432",
+      "reviewedTypeSha256": "ab062cea592eda147afa315da0860848f8af2f768dff94d8be2e9b6aacce402e",
+      "compiledArtifactSha256": "54495b3fe8d38aefb11bc4ee9e9eb4eb8ebcc5ef02ee44f988db11ac981d3b7d",
+      "nativeCompileReceiptSha256": "e7200492618d65a144c5cc271eeaf5f050af5ed35f178d71d2306f383f1b3e72",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SpectralSubsetWidths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SectorComparison": {
+      "source": "Proofs/SectorComparison.lean",
+      "sourceSha256": "34dca82401260c590b49af9dff8547ffdc606597c79835d7d29604a15b0f0f0b",
+      "reviewedTypeSha256": "90d1c9d19fb6d567eddbe6b820777da64a4d11754b2621fc814c8631d3a9d9b1",
+      "compiledArtifactSha256": "816b9a2d05974b71971b097877e9073b5ab020081541f7dfecbbff0c0067c7f2",
+      "nativeCompileReceiptSha256": "a0e9080c40c4f3d2cf108cdf58bc2f89fa966bf76311aa6e7aa7cdefcdce940d",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SectorComparison' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "PolynomialFirstTruncationAndFrobenius": {
+      "source": "Proofs/PolynomialFirstTruncationAndFrobenius.lean",
+      "sourceSha256": "864553a5c458ca00fabd0474a7f56a06da9d0dbc0dcdda6fab7b44fe6ac2db11",
+      "reviewedTypeSha256": "2487cf2cf6c2f7e795a5fe62c0ae2213873399143b61a7656b1776676cdc3367",
+      "compiledArtifactSha256": "7c8c83985c59e13b08c1f6aa70dbfb9f5c94b1c9f3a03140a1eb8333804bce37",
+      "nativeCompileReceiptSha256": "e88ae0c58eb84260e0cb1e17603ce81c32ce30f4a736a16f13e9372127c05adb",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'PolynomialFirstTruncationAndFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CrossingRationalExpansions": {
+      "source": "Proofs/CrossingRationalExpansions.lean",
+      "sourceSha256": "0960e03a260a385a46205bb660fb8e0251808ce8f1e470d47c76ff56194a6977",
+      "reviewedTypeSha256": "27a1e8213cefdd196945154b77a7202a99e0e092ab1d438fb5bf1f48ca03bd8e",
+      "compiledArtifactSha256": "b362ca0d026c496fd8e27de4f5fa80ab010cb98189759b29b26f434b2c3beed6",
+      "nativeCompileReceiptSha256": "e9c0f9396f0c4b0ae761aab573b97f2a053e527932d3dea564495540ee1e3316",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'CrossingRationalExpansions' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SortingLongerLists": {
+      "source": "Proofs/SortingLongerLists.lean",
+      "sourceSha256": "99847ed4cd2b3c17c47ab9d540a2fe143d401d6df53c9436f77b956f684935ef",
+      "reviewedTypeSha256": "1bccc6696a5a2f5061d9e7ddda0ca8521e9e609dd02205ceb9371b9516e1a691",
+      "compiledArtifactSha256": "4eafb151360115e3790cf053d724631f4d5d6e26e6578056e9dd9278bb47c2ba",
+      "nativeCompileReceiptSha256": "71f8b887a8ada6df6ee947dd0cf3f7275efb81f94618dfbe68301cb6d4a5010e",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SortingLongerLists' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "LinearControlRoutingLayout": {
+      "source": "Proofs/LinearControlRoutingLayout.lean",
+      "sourceSha256": "1a61f30dc3ddacda5b253dc1cc3c9cd6b5db736842b62849f72838d34e8c3c23",
+      "reviewedTypeSha256": "2a7703acfa959740888f9765d932c6fe434a3f3edbef57ab0c58584f2697d520",
+      "compiledArtifactSha256": "75bae4bce25f7779c3e8a8108d76722dbf638fe4f7d276332aab7ce4c997891b",
+      "nativeCompileReceiptSha256": "85307bd2c96c1cbca67d2895ba66328af4d3d36c694a0feb5c1fb1b5ab5f2978",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'LinearControlRoutingLayout' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "MatrixDirectSumTensorProductAndGhostTrace": {
+      "source": "Proofs/MatrixDirectSumTensorProductAndGhostTrace.lean",
+      "sourceSha256": "ca4ab36c92323415163e61fe71fabea28542720508d552093808c2d9067aa66b",
+      "reviewedTypeSha256": "b9ce983a0585e33de0050d84f4fa7e64448f20d65434070ecb1276b2538c8b74",
+      "compiledArtifactSha256": "2b771aa26e56c999bc9734bf4ee2e02f47886748c800c6029fae0b104269ec9a",
+      "nativeCompileReceiptSha256": "f787cf76a9cd62b56b70a58e161676b17c481fde1cec12e50689641b02705d3d",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'MatrixDirectSumTensorProductAndGhostTrace' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "LargestBasisWeightFromGhosts": {
+      "source": "Proofs/LargestBasisWeightFromGhosts.lean",
+      "sourceSha256": "487eada5c1c514eb70edf8c9dc12efb8b7aa187de44274fe2650dbc40c1433e5",
+      "reviewedTypeSha256": "0d648101906dd9e560435d192fea40635fc251c29bf1a60e1eccdde15cc236f4",
+      "compiledArtifactSha256": "6587aca9d6d763ebc5238c3070a4e49a5ea742fa69fe706b7f1c5d7dde0aab92",
+      "nativeCompileReceiptSha256": "79971ffbdde4edde5f9d718fc56bc961d5720574ffa195f29532a094a366931c",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'LargestBasisWeightFromGhosts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "UniformGhostDistanceBound": {
+      "source": "Proofs/UniformGhostDistanceBound.lean",
+      "sourceSha256": "bdb799d2b78116e42763378e75ceb72faa69e2b7f4b95e2dcc9ef0c649fa44a6",
+      "reviewedTypeSha256": "48d8ba72a3b29392229d6435d1d6a90950fcfcc5595ab774cfc3b55fa8108618",
+      "compiledArtifactSha256": "88db8a85b3a9cd4ae7771cf56cf741af57fff5a8cae78358a21f845220858ac8",
+      "nativeCompileReceiptSha256": "f63682e2cbb47fcc2031ccf33746e3b856bc07cbc5330c8afdae40d471768121",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'UniformGhostDistanceBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TwoCorrectionGhosts": {
+      "source": "Proofs/TwoCorrectionGhosts.lean",
+      "sourceSha256": "6c52418b0af5c0de1abbcb5a6c93f3c870a7966ad7629672bf976548dfe6ddcc",
+      "reviewedTypeSha256": "586c8e6e281e297efef42d9ab2c2aea21128e1311a3fa06c58c37300fe8ddb62",
+      "compiledArtifactSha256": "fd8785759dfe9c9dcb372306f70b3a86fa2dbe78f99415f996c1da11a13b5394",
+      "nativeCompileReceiptSha256": "c7fb8d08f6a83bd5829ee7cff3a26fe81770437f6f313d6a33eaa4fe85b4c053",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'TwoCorrectionGhosts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DigitSummandCoefficientDetermination": {
+      "source": "Proofs/DigitSummandCoefficientDetermination.lean",
+      "sourceSha256": "9b7d6e5df3560b9e9ad7d6a82fe2bc67a8a8ebc848255c865061f9f624cdd584",
+      "reviewedTypeSha256": "5eb797b483b7332eca63eb1dd8c45f46fa21de20f8077331a1693ee033e3dd89",
+      "compiledArtifactSha256": "bc4fa42dba95a323de35cb4cc480234bba582f286bc199cee33960314ae2ab84",
+      "nativeCompileReceiptSha256": "bdfa68f333c77766c8e53a82a99b5633971ab8e7690e575fbe06910dda9945a4",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'DigitSummandCoefficientDetermination' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "PrimeWeightFirstGhost": {
+      "source": "Proofs/PrimeWeightFirstGhost.lean",
+      "sourceSha256": "b7eddc611580bfbf73f060591bc8840b0ad34174b45a4a6ee3b34e50a03821f4",
+      "reviewedTypeSha256": "ecc652703f5b4f5ad3cbb24ea981df47bf967fdaf92e95c3ac1493264982ead0",
+      "compiledArtifactSha256": "653ec4d1c6867e020a7f4f1e740e729cd6b61a6a7023326b36e7c78e9d36183e",
+      "nativeCompileReceiptSha256": "bff8d2d82bb95dc0853cc1e79ebca3f047250ad14e39fee2c8163ef4c97a8b62",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'PrimeWeightFirstGhost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "StrictComparison": {
+      "source": "Proofs/StrictComparison.lean",
+      "sourceSha256": "e8546c04e0ee535df97dda159625536d2efdfaabb4c4b748d8be6dc8c7fd102f",
+      "reviewedTypeSha256": "53bc5c67891c57f61730dbbf62b3abe2ab8efb4b6509f9c03fa7e22c8bcc4db5",
+      "compiledArtifactSha256": "a83e3bcf215858c1b44fb17b4a694452b41e1f29ce67e0e96453d870b6753dc1",
+      "nativeCompileReceiptSha256": "14b08cd563597c7bbbf565a32886c76fb064d529ad9936290006bc555b108d78",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'StrictComparison' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "WittLiftOfEvaluations": {
+      "source": "Proofs/WittLiftOfEvaluations.lean",
+      "sourceSha256": "8d383bd58944785cca1a2a492ce6c3737958ae185899c671915633b48b758d0b",
+      "reviewedTypeSha256": "19aa3b927041293fbe2b58f921157c9f18fd44c00cd5c69b5876ded6645cafc3",
+      "compiledArtifactSha256": "ca7728ce3b0b5cdb75aa09309b03bc0cad2d7e90fa9fd57fef9bdd7bf2ed95ff",
+      "nativeCompileReceiptSha256": "c0a3bd2ec41d543298e7c3a050d62336cbcf0b2312c472fe3e50ae5b8e10232b",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'WittLiftOfEvaluations' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TapsAndProfiles": {
+      "source": "Proofs/TapsAndProfiles.lean",
+      "sourceSha256": "4599d41dc0328f37a6a72c6fb6eeb3c3cb949e816e1e5bc4950fc56b3440f93b",
+      "reviewedTypeSha256": "a2903d7f6e8ebc5af10578ae68d531f5c6ab8e8e6da0525b6f5e1d0bdbd2c15c",
+      "compiledArtifactSha256": "b5c5afcbabe179e59b562e540b9e91bb1abc65a7df60b09fdfb7419eb3fb197a",
+      "nativeCompileReceiptSha256": "a21dafce2fb296e34fcf4376105980200b0474dfa8132a214c73dd14915786d9",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'TapsAndProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TranslationOfIndependentVariables": {
+      "source": "Proofs/TranslationOfIndependentVariables.lean",
+      "sourceSha256": "d3a53c9c92d0c1dcb7a8c5f2822216027507213cbbb932e450e7065caa193dfb",
+      "reviewedTypeSha256": "6b54c8476bf9a872294a02b41ecdcd3dec6618981c454c53a7409c74430f7066",
+      "compiledArtifactSha256": "dab3d2b5b4b2dd8758b816f9cfb4913c6cca90d3f3b18b9474bcbbd9803b8320",
+      "nativeCompileReceiptSha256": "80017a9d5310fbf83c4c8a356cf998c8d6849088328042c3eceee1785e6fc732",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'TranslationOfIndependentVariables' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ExteriorGradingAsymptotic": {
+      "source": "Proofs/ExteriorGradingAsymptotic.lean",
+      "sourceSha256": "c08786e52891077826e7a5fd95d7ed4e46c5b8cf8d7e686a501abc321b4777ce",
+      "reviewedTypeSha256": "2a035eac669cc68fe2055368795607a9c12334c180d7ef3e40e357e3578209f5",
+      "compiledArtifactSha256": "a1e1840c68ab344f4463f2401db4540697034c1190359226a62b991269e4e641",
+      "nativeCompileReceiptSha256": "01963a5032c2138b6561a8e6d2fcaa43b47c547bf8da4e69c47f2253b1934f9a",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ExteriorGradingAsymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TaggedCallTraceVerification": {
+      "source": "Proofs/TaggedCallTraceVerification.lean",
+      "sourceSha256": "c456d94c6a015f88a55b4d80e59f10c8044e93550a5cf7b5ea670871a02f0ef7",
+      "reviewedTypeSha256": "3184721e6da6603e802b39a2c07d6a8de1a40786ee29abad3d8b42cf870c2ea2",
+      "compiledArtifactSha256": "22bc6c652baf183878eb3a3d06879bedda61ab89eb57dbe3b803c2c0d82fc585",
+      "nativeCompileReceiptSha256": "090d82162e37b3ca45f64dc5559b7dadca2cc4f0e259d67411ac197952d8ca9d",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'TaggedCallTraceVerification' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "OptimalSlopeAndLeastLogarithmicDegree": {
+      "source": "Proofs/OptimalSlopeAndLeastLogarithmicDegree.lean",
+      "sourceSha256": "a0a4edc81651cbdfa7be00a4885b7732297b0f82547c8bf3b3d4cf2134d4d452",
+      "reviewedTypeSha256": "f7d2af14e4a9ad5f02ab4e8aa9aa0e1c0c5ef31d0bbc065a94f85885123d5587",
+      "compiledArtifactSha256": "559d2fe8cfb624395b9d43a54add0274dbc965d9efffe4c497983708724b3aa8",
+      "nativeCompileReceiptSha256": "8a628ecdebef7dd69f1bc55febd7ff87f75718d9e4fb5e6be2e600b40f0dffc4",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'OptimalSlopeAndLeastLogarithmicDegree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DigitIdempotentSummand": {
+      "source": "Proofs/DigitIdempotentSummand.lean",
+      "sourceSha256": "cb9ba849be5c6a76abbcfdaf2502e1a4fdea4f50f99bbd3809171245d45f893a",
+      "reviewedTypeSha256": "8e1e9bf2c6c63473103ec3bbde9ba08cefcf8e0b27e4db9358057dabcd122d2b",
+      "compiledArtifactSha256": "6f7e84f6de6032f763854113ebdb9c654437477ba525a9a32d5acf2a005d6506",
+      "nativeCompileReceiptSha256": "41ce78f5837c212a8f02058fdce38c4ca2a63e22a87c3f4ca9deac7f646e585d",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'DigitIdempotentSummand' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "PrimeDirichletSeriesContinuation": {
+      "source": "Proofs/PrimeDirichletSeriesContinuation.lean",
+      "sourceSha256": "49e39bf465bb5d698ebbff3d4b0fbe90fcae40f9ce767dba5f73c163b4c415ab",
+      "reviewedTypeSha256": "275d2873d97681eedecd225d5393cd50b7c49bcc02ea002c2e0b86579ac66adb",
+      "compiledArtifactSha256": "3f5a82195a001c185712054001c8b0493c01f808aacd5b32a954449aca191d0c",
+      "nativeCompileReceiptSha256": "a92ff4c7d64453e5e22b29509c8cc2f9c3446c12660b4503742b3310034622c4",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'PrimeDirichletSeriesContinuation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "EneExactValueAndDistanceTest": {
+      "source": "Proofs/EneExactValueAndDistanceTest.lean",
+      "sourceSha256": "1b087d62cfcf99e700d562f3ebcea14e163202d1d61228702eb35127763ee529",
+      "reviewedTypeSha256": "93bf0f32e1f271d9d92ae825220a1d925f4ca106ca9a2a6fcea44b6e0e2ab4b2",
+      "compiledArtifactSha256": "843becc1305fccc407cda7fcda0942e37011d60383eedc397fe743fcef8dc90f",
+      "nativeCompileReceiptSha256": "58b741c41ea7c53c69a3631d3ad6ce72d717749d278272d855380fd41c9021b8",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'EneExactValueAndDistanceTest' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "OneWirePressure": {
+      "source": "Proofs/OneWirePressure.lean",
+      "sourceSha256": "fe8d479a12b75df6165229103b8afb939e59a7cb6ef37dd27de04f6d047f113b",
+      "reviewedTypeSha256": "8d7fc73227468c231e70cc1e2bcdee149ca63f63e645e9d26a5ac4c7193c4d69",
+      "compiledArtifactSha256": "090f472ad77568cad1ac9e06826cce6b2add7e588c1cc6c406479c3ac38acdd8",
+      "nativeCompileReceiptSha256": "839a4c345ec1074b9ce61aba83b8df86038df7ba89931e19469dcc009995084a",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'OneWirePressure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "EuclideanNormObstruction": {
+      "source": "Proofs/EuclideanNormObstruction.lean",
+      "sourceSha256": "38373023d0dfad71e2382a83066c423a3e687239888fb4dc963733b84d286573",
+      "reviewedTypeSha256": "b38ecd10d0c138d481e36a0afa8de39d7c7e961e2b34c0377d5b1a8ef0d50fff",
+      "compiledArtifactSha256": "fccd76f4bfdfdcf60de576b754ecf4a2fb819770465970833b407c12ac54830f",
+      "nativeCompileReceiptSha256": "55632ea6591ae6ca3715b08996549681790a729fba28c11668f6438499e7bc80",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'EuclideanNormObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ModularComparison": {
+      "source": "Proofs/ModularComparison.lean",
+      "sourceSha256": "f00ffc30ddac2f0aca61f602fa0821d1505a364983088abb7d5ac46a724ab52f",
+      "reviewedTypeSha256": "80f0cdd130faf8bfd8e46107fe9bf47ed53c7c6b281c61c7f992fc8e852d8e3c",
+      "compiledArtifactSha256": "ec8fc5aa68240102e2d52afc82931aa1ba6fef9ea3cf2112c2ca695f71d6543d",
+      "nativeCompileReceiptSha256": "83b0ba4266327140900ad2ffb27f4011dbc445fc1316e76609796b1679f2753a",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'ModularComparison' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CarryInvisibleToGhosts": {
+      "source": "Proofs/CarryInvisibleToGhosts.lean",
+      "sourceSha256": "f4fd8467d048f4f47cea8bed8eeebe512af79743bb0719e69064141ef101263b",
+      "reviewedTypeSha256": "9c73312573add1553791a88624d703a5640dda98621db60dbc98fea49a93862e",
+      "compiledArtifactSha256": "b6e76cb3839e0a9bca60d3bf252b95cb3cc448ac6d88f34bf3e9c0d2e36a2be2",
+      "nativeCompileReceiptSha256": "a3224b003451e055a46c05dd95c9a9ff8e5564ab64b0181ae2f20ebf9b30aed8",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'CarryInvisibleToGhosts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "Selection": {
+      "source": "Proofs/Selection.lean",
+      "sourceSha256": "de57ed83f0062178e91e67af76c78ebc7b1d2c2f0be2901c9d21545dabe10db2",
+      "reviewedTypeSha256": "0cc94fcebc1d267b0a582d5a75a95d16c3ff3b86df66250e768642d8fc989093",
+      "compiledArtifactSha256": "effbcef8e475972f16a7c00fa0131beeaa5b530a9863e13267c318cf37f65f5b",
+      "nativeCompileReceiptSha256": "77aa4adefaa6fd89a685d028ec0bff0bb83d67c014bb49b4a64df88ae36d37d7",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'Selection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SpectralIndexMotion": {
+      "source": "Proofs/SpectralIndexMotion.lean",
+      "sourceSha256": "87155eaf8603bc67d90fc37b3a30175084a72c8d587a89a2d0dd3bdec7abddc5",
+      "reviewedTypeSha256": "6ed5f673c0f1ee305090bf86e8d957de8a91ca87eb25dc79e184eb917c86f174",
+      "compiledArtifactSha256": "9df8d395bf027daaf86c96df0cfad864e61994e42fe3d77c9241109bb86a2c78",
+      "nativeCompileReceiptSha256": "807f0bcd5466e1459b2b8d0cd44302aa4d60db7fd420cdd8f625f3db666f208a",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SpectralIndexMotion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "WirePressureMeasure": {
+      "source": "Proofs/WirePressureMeasure.lean",
+      "sourceSha256": "55b2de1abe409669b4212dd1e861b57f745ede2fd703014199dbffbb5226f101",
+      "reviewedTypeSha256": "4b7e657d0f0d9ba98ea645d5a9f9ae10f149b4607be79c70db24492a5446b277",
+      "compiledArtifactSha256": "64f59b50822d50e3e92c5b90584084df7fc282a335bc68525da6d84ba17727bf",
+      "nativeCompileReceiptSha256": "e716cae153f7ae81f378bf568f9826bd4febac78b9deba7847f4100b0efe3115",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'WirePressureMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DigitMomentBasis": {
+      "source": "Proofs/DigitMomentBasis.lean",
+      "sourceSha256": "6b47127ede65cafe1a491da0cb0636dc6d6c3c9325099f9ccf4985121ad2c680",
+      "reviewedTypeSha256": "d1c19d0ebcf5691842a1535b495f37e70765e851042a240949c709857e08507b",
+      "compiledArtifactSha256": "b9a6f8c1a4cddabc5a65e96bc3d60c207dd84924c1d5217ae294cfbe96fed017",
+      "nativeCompileReceiptSha256": "b0e57c2d67000a5ef36351559d21bd5181312b368aead39e78abd49d2d1d13ea",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'DigitMomentBasis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "FieldChangeAndClosure": {
+      "source": "Proofs/FieldChangeAndClosure.lean",
+      "sourceSha256": "b1fbb9e8d108640eaccc3779e6e957435a5d2873f80463efa81e274b1d3267f4",
+      "reviewedTypeSha256": "cbac16d12ed53048db103a8885ea76f2bf990e41e2db11b63f3d28bb829bd6b5",
+      "compiledArtifactSha256": "88f76b9adb7b78f275a03d7fbbb9dfe2b0d84ea817ccd1d7bb03fe5247b97c3b",
+      "nativeCompileReceiptSha256": "30e9e8a1cb2e9c96f68077a289acdecc33a39b391eee2d66a3b2b6a51923f3ee",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'FieldChangeAndClosure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SpectralMetricLimits": {
+      "source": "Proofs/SpectralMetricLimits.lean",
+      "sourceSha256": "84aa2f561b0765c1bf6901565e42186e27e6fa657ea38929d9b65abd03d19c1f",
+      "reviewedTypeSha256": "d0df07edf69619d72ffbbedf1d5448daec4397d9b4eb62457a31f8a72b13d0e8",
+      "compiledArtifactSha256": "8692d74c89b13e7241dd08af31fbf4d6850d69013e79725702325302112b563b",
+      "nativeCompileReceiptSha256": "4f6369c0b516584dce973511a9d0fb19382f56a4ad5f33e6c018db075f62b877",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'SpectralMetricLimits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TensorMoveFoldAndCoincidence": {
+      "source": "Proofs/TensorMoveFoldAndCoincidence.lean",
+      "sourceSha256": "ec9a71d66758db200e9b168603eabc6d1dc4633793b15ade463ee3f026a1ee4a",
+      "reviewedTypeSha256": "5af8e79508bc0fc625f026dc3556c081cbd68d7afdcee53671aca773f654024d",
+      "compiledArtifactSha256": "21c4f0e77211baf0f6c5cc1aa10ee4981bd5121b73a85dfeb7fa0fc41b91e1ea",
+      "nativeCompileReceiptSha256": "f6eeef2371bd7f21befa18cbfff014a8a56be60ba2ea9a220b100361a9b90eb2",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'TensorMoveFoldAndCoincidence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "MidpointInsertionCriterion": {
+      "source": "Proofs/MidpointInsertionCriterion.lean",
+      "sourceSha256": "3d21b74ac76aaa5a6495bb4ad225c16e0b1a559ecddc98a5536883765afa53b9",
+      "reviewedTypeSha256": "76b14088a2f4f5225eeea3a93d9e8a2bfc89ef108ffb73aec13708353ee87141",
+      "compiledArtifactSha256": "4d3bcf53a5edaad9a154186c3e649837fa6dc9d81ae7724d06258649f7a41450",
+      "nativeCompileReceiptSha256": "2a9c9d1b76c49c07385d0722158fb3413ed82381c08fb033d6b3e3fb0e57084b",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'MidpointInsertionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "InsertingFormBasisWeight": {
+      "source": "Proofs/InsertingFormBasisWeight.lean",
+      "sourceSha256": "e6614e4ee06dfb53bb2e5640c4c841a21f89042802e52cc96dfe0db5bc6b0231",
+      "reviewedTypeSha256": "68d08982353afcc2d3553cf77261047e9a56cc688d1e77a270f4d04657377312",
+      "compiledArtifactSha256": "08200428fc1fe9a7bd3813b1164cdfa95746f39c10d3acb4c022e13012447786",
+      "nativeCompileReceiptSha256": "65a4e577db48fc6c8a3c59ba2e1329862dbea224bc518759512b68afe6b7e771",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'InsertingFormBasisWeight' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CommonPrimeExplicitFormula": {
+      "source": "Proofs/CommonPrimeExplicitFormula.lean",
+      "sourceSha256": "3778409771c032323a63cec07793fba2882046edd61ddf09d9e07b3f5b1ab896",
+      "reviewedTypeSha256": "dc22fcc44e77af067272658ab22f2927378cf92636419b1181fd65f54f7e4f67",
+      "compiledArtifactSha256": "9f38311c8882f787517ee5ddb039f96265bfea5889d3dc89cabffd39af5f90af",
+      "nativeCompileReceiptSha256": "a29b867b7afbeb2d95dcb0b2d2e308c93eaaaee36e39feff80d01d4dc3416d80",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'CommonPrimeExplicitFormula' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "JointMotion": {
+      "source": "Proofs/JointMotion.lean",
+      "sourceSha256": "f6641cefe8bf031772297ac8e6701ed466f7dc1f8f5983ebd00092d630c439f4",
+      "reviewedTypeSha256": "d2290c3eb1f7c95c6ef9fdd6b7556c666378827c5547c71cac712585a2394e45",
+      "compiledArtifactSha256": "f350c8240de1d4820c10f294de3e576cb942cee1287f8505837064e2ef64173a",
+      "nativeCompileReceiptSha256": "c7f0508fdaa22a013de8d0ee262b6c5cd60fc1159177badad7a72d14bdf3dca8",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'JointMotion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "MidpointPowerRestriction": {
+      "source": "Proofs/MidpointPowerRestriction.lean",
+      "sourceSha256": "89be1f854334bbbeaa173c8db066007d968252877f565e5e7360bc4afe7da277",
+      "reviewedTypeSha256": "78c81549f34e818275fb598408f83d5a6a5ffa3bf07cbb5d6a805fad93e80f80",
+      "compiledArtifactSha256": "35c3b6fbc9670b3811b9400abc657104a8521e76e5a6eb3133802ee4ab9e0f0c",
+      "nativeCompileReceiptSha256": "1cb4a7a15996c1703cd57f014597ca74b4f7578a3f7897c52262dca40eee93b3",
+      "buildExitCode": 0,
+      "axiomExitCode": 0,
+      "standardAxiomAudit": [
+        "'MidpointPowerRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "EnePaperRiemannHypothesis",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "PrimeExcess",
+        "FinitePrimeComparison",
+        "Reduction",
+        "ArithmeticUpperBound",
+        "AssembledFamilyAdmissibility",
+        "GeometricLowerBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "WittProductAndGhostLaws",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MatrixDirectSumTensorProductAndGhostTrace",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "CarryInvisibleToGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "LargestBasisWeightFromGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "UniformGhostDistanceBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EneRingOverArbitraryBase",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ArtinHasseEneProjector",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SlopeFiltration",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TwoCorrectionGhosts",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "ArtinHasseEneProjector",
+        "SlopeFiltration"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OptimalSlopeAndLeastLogarithmicDegree",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ArtinHasseEneProjector",
+        "SlopeFiltration",
+        "TwoCorrectionGhosts"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DigitIdempotentSummand",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase",
+        "ArtinHasseEneProjector",
+        "DigitSummandCoefficientDetermination"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DigitSummandCoefficientDetermination",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase",
+        "ArtinHasseEneProjector"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaContinuationAndFunctionalEquation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaContourBounds",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeWeightFirstGhost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeDirichletSeriesContinuation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "PrimeWeightFirstGhost"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "CommonPrimeExplicitFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "ZetaContourBounds",
+        "PrimeDirichletSeriesContinuation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PrimeExcess",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation",
+        "CommonPrimeExplicitFormula",
+        "NonrealZerosInOpenStrip",
+        "ZetaNonvanishingOnOne"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "NonrealZerosInOpenStrip",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContinuationAndFunctionalEquation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ZetaNonvanishingOnOne",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "FixedWeightPrimeEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ZetaContourBounds",
+        "CommonPrimeExplicitFormula",
+        "ZetaNonvanishingOnOne"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RiemannHypothesisBoundOnPrimeExcess",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FixedWeightPrimeEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SpectralCompactnessAndFlattenings",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "Separation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralCompactnessAndFlattenings"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "StrictComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralCompactnessAndFlattenings",
+        "Separation"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "DirectSumsOnASubset",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralSubsetWidths",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EneExactValueAndDistanceTest",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "UniformGhostDistanceBound",
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "Selection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "EneExactValueAndDistanceTest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "FieldChangeAndClosure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralIndexMotion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths",
+        "EneExactValueAndDistanceTest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SpectralMetricLimits",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "FinitePrimeComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularPlane",
+        "BlockedSemiringPreorder",
+        "MinimalHomogeneousBlockedPlane",
+        "FinitePrimeHeightBound",
+        "FreeBinaryLabels",
+        "LabelledHeightInequality",
+        "SimultaneousSelection",
+        "SimultaneousLocalWidthCalibration"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TensorMoveFoldAndCoincidence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "JointMotion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "TensorMoveFoldAndCoincidence",
+        "TapsAndProfiles"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "WittLiftOfEvaluations",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "Reduction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FinitePrimeComparison",
+        "TensorMoveFoldAndCoincidence"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AdmissibleLocalSupremumBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FinitePrimeComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TwoPoints",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "AdmissibleLocalSupremumBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "WittAdelicComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittLiftOfEvaluations",
+        "AdmissibleLocalSupremumBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Reveal",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "JointMotion"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RevealCorollaries",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FirstGhostSummandForMultiplicity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "PrimeExcess"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HowAProductAccumulatesTags",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CountingTagsAlongAPath",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "HowAProductAccumulatesTags"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TagOriginIdempotentCounterexample",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "CountingTagsAlongAPath"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SectorPressureRepetitionAndAdditivity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SectorComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorPressureRepetitionAndAdditivity"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TapsAndProfiles",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "TranslationOfIndependentVariables",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OneWirePressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "WirePressureMeasure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneWirePressure"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "SymmetricAlgebraPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "LargestBasisWeightFromGhosts",
+        "Reduction",
+        "SectorComparison",
+        "TapsAndProfiles",
+        "WirePressureMeasure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CommonTranslateBasisAndPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "TranslationOfIndependentVariables",
+        "WirePressureMeasure",
+        "JointMotion"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "InsertingFormBasisWeight",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "TranslationOfIndependentVariables",
+        "WirePressureMeasure"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MaskEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TranslationOfIndependentVariables",
+        "SymmetricAlgebraPressure",
+        "CommonTranslateBasisAndPressure",
+        "InsertingFormBasisWeight"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MaskBasisSeriesQuotient",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "SymmetricAlgebraPressure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Envelopes",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaskEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "APrimeFieldRead",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reduction",
+        "SectorComparison",
+        "MaskEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PressureAtTheFullSlope",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TwoCorrectionGhosts",
+        "MarkedRowExchange",
+        "PairedRowsPressure"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MarkedRowExchange",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WirePressureMeasure",
+        "APrimeFieldRead"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PairedRowsPressure",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorComparison",
+        "TapsAndProfiles",
+        "SymmetricAlgebraPressure",
+        "APrimeFieldRead",
+        "MarkedRowExchange"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ArbitraryMaskEnvelopeComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "MaskEstimate",
+        "Envelopes",
+        "PressureAtTheFullSlope"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Transfer",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "FirstGhostSummandForMultiplicity",
+        "WirePressureMeasure",
+        "APrimeFieldRead"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousTransfer",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Transfer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SensorActivationHeight",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WirePressureMeasure",
+        "Envelopes"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ActivationOnAnInterval",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "AdmissibleLocalSupremumBound",
+        "WittAdelicComparison",
+        "RevealCorollaries",
+        "MaskEstimate",
+        "Envelopes",
+        "ArbitraryMaskEnvelopeComparison",
+        "SimultaneousTransfer",
+        "SensorActivationHeight"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "EligibleCoordinateCertificate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrimeExcess",
+        "FixedWeightPrimeEstimates",
+        "Reduction",
+        "RevealCorollaries",
+        "FirstGhostSummandForMultiplicity",
+        "SectorComparison",
+        "MaskEstimate",
+        "APrimeFieldRead",
+        "Transfer",
+        "ActivationOnAnInterval"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ArithmeticUpperBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrimeExcess",
+        "FixedWeightPrimeEstimates",
+        "WittAdelicComparison",
+        "ActivationOnAnInterval",
+        "EligibleCoordinateCertificate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SharingFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "JointMotion",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FreeOperationsOnFiniteReads",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TapsAndProfiles",
+        "SharingFormula"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DigitMomentBasis",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "LinearFormMarginalCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FieldChangeAndClosure",
+        "Reveal",
+        "FreeOperationsOnFiniteReads",
+        "DigitMomentBasis"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MaximumOfTwoReadProfiles",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "LinearFormMarginalCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PolynomialFirstTruncationAndFrobenius",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneRingOverArbitraryBase"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ProbeComparisons",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TagOriginIdempotentCounterexample",
+        "TapsAndProfiles",
+        "WirePressureMeasure",
+        "PolynomialFirstTruncationAndFrobenius"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RealizationOfDerivedDepths",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TagOriginIdempotentCounterexample",
+        "MaskEstimate",
+        "SharingFormula",
+        "PolynomialFirstTruncationAndFrobenius",
+        "ProbeComparisons"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CopyRecoveryFromShell",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaskEstimate",
+        "APrimeFieldRead",
+        "ProbeComparisons",
+        "RealizationOfDerivedDepths"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ExactCostForOneIndependentLabel",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneExactValueAndDistanceTest",
+        "ProbeComparisons",
+        "CopyRecoveryFromShell"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MirrorBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "Reveal",
+        "SelectedVectorCost",
+        "PermutedTensorLimit",
+        "PermutedWireCost",
+        "ReflectedSpectralStrip"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MidpointInsertionCriterion",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "EneExactValueAndDistanceTest",
+        "Selection"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "MidpointPowerRestriction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "GeodesicSpectralExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "SpectralMetricLimits",
+        "JointMotion",
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ShiftedCrossingIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "CrossingRationalExpansions",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ShiftedCrossingIdentity"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ExteriorGradingAsymptotic",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CrossingRationalExpansions"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EuclideanNormObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ShiftedCrossingIdentity",
+        "CrossingRationalExpansions",
+        "ExteriorGradingAsymptotic"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "GeodesicDistanceConvexity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "GeodesicSpectralExtension"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SectorsAndCurvature",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EuclideanNormObstruction",
+        "GeodesicDistanceConvexity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PlanarWidthFormula",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FieldChangeAndClosure",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PolygonDifferenceBody",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SelectedVectorCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "GeodesicSpectralExtension",
+        "SectorsAndCurvature",
+        "PlanarWidthFormula",
+        "PolygonDifferenceBody"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PermutedTensorLimit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "SpectralMetricLimits",
+        "SelectedVectorCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PermutedWireCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PolygonDifferenceBody",
+        "PermutedTensorLimit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReflectedSpectralStrip",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Selection",
+        "GeodesicSpectralExtension",
+        "PermutedTensorLimit",
+        "PermutedWireCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IndividualDigitAtReducedPrecision",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand",
+        "Reveal",
+        "RevealCorollaries",
+        "FilteredPowerResidueEstimate",
+        "HighDigitCorrectionKnown",
+        "HighDigitCorrectionSize"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReadIncrementChangeOfOrder",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BinarySplit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "ReadIncrementChangeOfOrder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousFanSplit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "SharingFormula",
+        "BinarySplit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredCircuitWidthAndError",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BinarySplit",
+        "SimultaneousFanSplit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SeedComparisonAndMirrorEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MirrorBound",
+        "SimultaneousFanSplit",
+        "FilteredCircuitWidthAndError"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighSeedPacketBounds",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimultaneousFanSplit",
+        "FilteredCircuitWidthAndError",
+        "SeedComparisonAndMirrorEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RetainedPacketFractionBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimultaneousFanSplit",
+        "HighSeedPacketBounds"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HorizontalBandPropagation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "SharingFormula",
+        "LinearFormMarginalCost",
+        "MaximumOfTwoReadProfiles",
+        "SimultaneousFanSplit",
+        "RetainedPacketFractionBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredPowerTangentDepth",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MaximumOfTwoReadProfiles",
+        "PolynomialFirstTruncationAndFrobenius"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DisjointSlopeSubalgebras",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "HorizontalBandPropagation",
+        "FilteredPowerTangentDepth"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredProductIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ProbeComparisons",
+        "MirrorBound",
+        "SimultaneousFanSplit",
+        "SeedComparisonAndMirrorEstimate",
+        "RetainedPacketFractionBound",
+        "HorizontalBandPropagation",
+        "FilteredPowerTangentDepth",
+        "DisjointSlopeSubalgebras"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FilteredPowerResidueEstimate",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RevealCorollaries",
+        "ProbeComparisons",
+        "SimultaneousFanSplit",
+        "SeedComparisonAndMirrorEstimate",
+        "HighSeedPacketBounds",
+        "FilteredProductIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OrderedSlopeFactorization",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FilteredPowerResidueEstimate"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OneSlotCancellation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OrderedSlopeFactorization"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BitPolynomialIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneSlotCancellation"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DividedPowerExponentialLaw",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BitPolynomialIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompactifiedMomentumDirection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SeedComparisonAndMirrorEstimate",
+        "OrderedSlopeFactorization"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IntegralLinearCircuitAgreement",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BitPolynomialIdentity",
+        "CompactifiedMomentumDirection"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FewerThanMPadsTagBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CountingTagsAlongAPath",
+        "FilteredPowerResidueEstimate",
+        "DividedPowerExponentialLaw",
+        "IntegralLinearCircuitAgreement"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LocalUniqueness",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OrderedSlopeFactorization",
+        "FewerThanMPadsTagBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ConfinedGateQuotientVanishing",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LocalUniqueness"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PadDisplacementBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FilteredPowerResidueEstimate",
+        "LocalUniqueness",
+        "ConfinedGateQuotientVanishing"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CancellationWithoutAuxiliarySplits",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DividedPowerExponentialLaw",
+        "IntegralLinearCircuitAgreement",
+        "FewerThanMPadsTagBound",
+        "LocalUniqueness",
+        "ConfinedGateQuotientVanishing",
+        "PadDisplacementBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitCorrectionKnown",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "CancellationWithoutAuxiliarySplits"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitSplitCount",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ReflectedSpectralStrip",
+        "SimultaneousFanSplit",
+        "PadDisplacementBound",
+        "HighDigitCorrectionKnown"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HighDigitCorrectionSize",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ReflectedSpectralStrip",
+        "SeedComparisonAndMirrorEstimate",
+        "DividedPowerExponentialLaw",
+        "HighDigitCorrectionKnown",
+        "HighDigitSplitCount"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundedExactCarry",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Reveal",
+        "IndividualDigitAtReducedPrecision",
+        "HighDigitCorrectionSize"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AssembledFamilyAdmissibility",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FirstGhostSummandForMultiplicity",
+        "HighDigitCorrectionSize",
+        "BoundedExactCarry"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SuccessiveCarryReadEquivalence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DigitIdempotentSummand",
+        "IndividualDigitAtReducedPrecision",
+        "BoundedExactCarry"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CostOfAPerturbedDigit",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SharingFormula",
+        "FreeOperationsOnFiniteReads",
+        "MaximumOfTwoReadProfiles"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "GeometricLowerBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "IndividualDigitAtReducedPrecision",
+        "HighDigitCorrectionSize",
+        "AssembledFamilyAdmissibility",
+        "SuccessiveCarryReadEquivalence",
+        "CostOfAPerturbedDigit"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Separation",
+        "StrictComparison"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "EvenRadixModularComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion",
+        "SpectralMetricLimits",
+        "ModularComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularGeodesicExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction",
+        "GeodesicSpectralExtension",
+        "ModularComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularPlane",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "ModularIdentityRankObstruction",
+        "AccelerationIfThePlaneIsAbsent",
+        "ControllerIdentityDecomposition"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularTreeObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorsAndCurvature",
+        "ModularGeodesicExtension"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ModularIdentityRankObstruction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "AccelerationIfThePlaneIsAbsent",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "SignedTraceVerification",
+        "Compression",
+        "SparseCompaction",
+        "SortingLongerLists",
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations",
+        "OneDescent",
+        "SubstitutedCellRankCut",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SignedTraceVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "WireSubstitutions",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularComparison",
+        "ModularTreeObstruction"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PrecisionForASimultaneousSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "Compression",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution",
+        "SixVertexEnergyInequality",
+        "CompressionEnergyDecrease",
+        "TreePortGraph",
+        "IteratedCompressionBlock",
+        "CompressionLoadHalving"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DistanceToWireWidthSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SixVertexEnergyInequality",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompressionEnergyDecrease",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SixVertexEnergyInequality"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TreePortGraph",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DistanceToWireWidthSubstitution",
+        "CompressionEnergyDecrease"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "IteratedCompressionBlock",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TreePortGraph"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "CompressionLoadHalving",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrecisionForASimultaneousSubstitution",
+        "IteratedCompressionBlock"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SparseCompaction",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "SortingLongerLists",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SparseCompaction"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "OneCompressionStep",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "SortingLongerLists",
+        "TaggedCallTraceVerification",
+        "PackedTaskVerification"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "TaggedCallTraceVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SortingLongerLists"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "PackedTaskVerification",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "TaggedCallTraceVerification"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ReductionOfTaggedPermutations",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LinearControlRoutingLayout",
+        "ConstrainedColumnCoordinates",
+        "ParallelLineDistanceIdentity",
+        "RoutingProbeDivergenceBound",
+        "FailingBallWireSubstitution",
+        "RoutingPotentialVariation",
+        "RoutingProbeRoundSaving",
+        "BoundedRoutingRoundsAndCost",
+        "DelayedTaggedCallVolume"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LinearControlRoutingLayout",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SignedTraceVerification"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ConstrainedColumnCoordinates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularTreeObstruction",
+        "LinearControlRoutingLayout"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ParallelLineDistanceIdentity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ConstrainedColumnCoordinates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingProbeDivergenceBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ConstrainedColumnCoordinates",
+        "ParallelLineDistanceIdentity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FailingBallWireSubstitution",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WireSubstitutions",
+        "RoutingProbeDivergenceBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingPotentialVariation",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RoutingProbeDivergenceBound",
+        "FailingBallWireSubstitution"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "RoutingProbeRoundSaving",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "RoutingProbeDivergenceBound",
+        "RoutingPotentialVariation"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundedRoutingRoundsAndCost",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "PrecisionForASimultaneousSubstitution",
+        "SparseCompaction",
+        "RoutingProbeRoundSaving"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DelayedTaggedCallVolume",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SortingLongerLists",
+        "OneCompressionStep",
+        "BoundedRoutingRoundsAndCost"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OneDescent",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "SparseCompaction",
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations",
+        "SubstitutedCellRankCut",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SubstitutedCellRankCut",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "OneCompressionStep",
+        "ReductionOfTaggedPermutations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BenesSlotPermutationNetwork",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "ControllerReplacementErrorBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "AccelerationIfThePlaneIsAbsent",
+        "SignedTraceVerification",
+        "OneDescent"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LinearSelectedPortRouter",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Compression",
+        "BenesSlotPermutationNetwork"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "JointTaskLoadBalancing",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LinearSelectedPortRouter"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ControllerIdentityDecomposition",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularIdentityRankObstruction",
+        "ControllerReplacementErrorBound",
+        "LinearSelectedPortRouter",
+        "JointTaskLoadBalancing"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparisonRationalMapRounding",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [],
+      "status": "verified"
+    },
+    {
+      "id": "BlockedSemiringPreorder",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ModularComparison",
+        "BlockedComparisonRationalMapRounding"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparisonBatching",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "BlockedSemiringPreorder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "Separation",
+        "StrictComparison",
+        "ModularComparison",
+        "BlockedSemiringPreorder",
+        "BlockedComparisonBatching"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BlockedGeodesicExtension",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MidpointInsertionCriterion",
+        "MidpointPowerRestriction",
+        "GeodesicSpectralExtension",
+        "SectorsAndCurvature",
+        "ModularGeodesicExtension",
+        "BlockedComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "MinimalHomogeneousBlockedPlane",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "PlanarWidthFormula",
+        "ModularPlane",
+        "BlockedSemiringPreorder"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FinitePrimeHeightBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "JointMotion",
+        "PlanarWidthFormula",
+        "MinimalHomogeneousBlockedPlane",
+        "BoundaryComparison",
+        "SimulationOnBoundedBlocks",
+        "SmallTileTermNormBound",
+        "SimultaneousRounding"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SquareEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "SectorsAndCurvature",
+        "BarycenterConvexity",
+        "SmoothedPlacementConvergence",
+        "ShortDisplacementEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BarycenterConvexity",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SectorsAndCurvature"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SmoothedPlacementConvergence",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralIndexMotion",
+        "BarycenterConvexity"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ShortDisplacementEstimates",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SpectralSubsetWidths",
+        "SpectralIndexMotion",
+        "SpectralMetricLimits",
+        "SmoothedPlacementConvergence"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "BoundaryComparison",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "EneExactValueAndDistanceTest",
+        "BlockedComparison",
+        "MinimalHomogeneousBlockedPlane",
+        "SquareEstimates"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimulationOnBoundedBlocks",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "StrictComparison",
+        "BoundaryComparison"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SmallTileTermNormBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "SimulationOnBoundedBlocks"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousRounding",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "ControllerIdentityDecomposition",
+        "BlockedComparison",
+        "BoundaryComparison",
+        "SimulationOnBoundedBlocks",
+        "SmallTileTermNormBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "DirectionalBinaryCodeBound",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "JointMotion",
+        "Reveal"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "FreeBinaryLabels",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "MinimalHomogeneousBlockedPlane",
+        "FinitePrimeHeightBound",
+        "DirectionalBinaryCodeBound",
+        "ParityCodeExactPrice"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ParityCodeExactPrice",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "TensorMoveFoldAndCoincidence",
+        "MinimalHomogeneousBlockedPlane",
+        "DirectionalBinaryCodeBound"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LocalDecompositionEnvelope",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "WittProductAndGhostLaws",
+        "MinimalHomogeneousBlockedPlane"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "LabelledHeightInequality",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "FreeBinaryLabels",
+        "LocalDecompositionEnvelope"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousSelection",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "LocalDecompositionEnvelope",
+        "LabelledHeightInequality"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "SimultaneousLocalWidthCalibration",
+      "kind": "theorem",
+      "main": true,
+      "dependencies": [
+        "DirectSumsOnASubset",
+        "SpectralSubsetWidths",
+        "SimultaneousSelection"
+      ],
+      "status": "pending"
+    }
+  ],
+  "note": "Partial native checkpoint: these exact individual sources passed native compilation and standard-axiom auditing. This is not Step 5, a completed library audit or a proof of RH. Raw native receipts and logs are retained separately; hashes and audit results are supplied for verifiability."
+}
